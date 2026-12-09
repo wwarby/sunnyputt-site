@@ -1,0 +1,257 @@
+meta:
+  locale: vi_VN
+  title: "{app}: bảng điểm golf mini cho iPhone, Android và Apple Watch"
+  description: "Ghi điểm golf mini không cần bút chì. Nút to thân thiện, tối đa 6 người chơi, bạn bè tham gia bằng cách quét mã trên bất kỳ điện thoại nào, ghi điểm trên Apple Watch và bảng điểm để chia sẻ khi chơi xong."
+  og_title: "{app}: bảng điểm golf mini"
+  og_description: "Chạm để ghi điểm, quét để tham gia, chia sẻ người thắng. Bảng điểm golf mini đơn giản nhất cho iPhone, Android, iPad và Apple Watch."
+  og_image_alt: "Bảng điểm {app} trên điện thoại, cùng một quả bóng golf đang cười"
+
+nav:
+  skip: "Đến nội dung"
+  home: "Trang chủ {app}"
+  sections: "Mục"
+  play: "Dùng thử"
+  friends: "Chơi cùng nhau"
+  features: "Tính năng"
+  pricing: "Giá"
+  faq: "Câu hỏi"
+  get: "Tải {app}"
+
+store:
+  badge_alt: "Tải về trên App Store"
+  play_badge_alt: "Tải nội dung trên Google Play"
+  platform: "iPhone, iPad, Apple Watch và Android"
+  language: "Ngôn ngữ"
+
+hero:
+  eyebrow: "Golf mini · Crazy golf · Putt putt"
+  tagline: "Chạm. Gạt. Thắng."
+  lede: "Bảng điểm golf mini nhanh hơn cây bút chì nhỏ. Nút to thân thiện, điểm của mọi người ở một chỗ, và một người thắng đáng để reo hò."
+  free_note: "Tải về và tham gia miễn phí. {price} một lần để tự tổ chức trận đấu."
+  scroll: "Dùng thử"
+
+demo:
+  eyebrow: "Thử ngay tại đây"
+  title: "Ghi điểm vài lỗ"
+  intro: "Đây là bảng điểm {app} thật. Chạm cộng và trừ cho từng người chơi, rồi sang lỗ tiếp theo."
+  hole: "Lỗ"
+  of: "/"
+  par: "Par"
+  next: "Lỗ tiếp theo"
+  prev: "Lỗ trước"
+  finish: "Xem kết quả"
+  more: "Thêm một gậy cho {name}"
+  fewer: "Bớt một gậy cho {name}"
+  leader: "{name} đang dẫn đầu"
+  tie: "Đang hòa ở vị trí đầu"
+  winner: "{name} thắng!"
+  tie_winner: "Hòa rồi!"
+  hole_in_one: "Hole in one!"
+  score_total: "Tổng"
+  score_under: "dưới {n}"
+  score_over: "trên {n}"
+  score_even: "bằng"
+  again: "Chơi lại"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Trong ứng dụng, giờ bạn sẽ chia sẻ bảng điểm này vào nhóm chat."
+
+friends:
+  eyebrow: "Chơi cùng nhau"
+  title: "Bạn bè tham gia trong vài giây"
+  intro: "Một người bắt đầu trận đấu. Mọi người khác có thể giúp ghi điểm trên điện thoại hoặc đồng hồ của mình, và không ai cần tài khoản."
+  step1_title: "Đưa mã ra"
+  step1_body: "Chạm Mời và {app} hiện một mã cùng mã QR. Các điện thoại gần đó tự thấy trận đấu của bạn."
+  step2_title: "Bạn bè quét mã"
+  step2_body: "Họ hướng camera điện thoại vào mã. Trên iPhone {app} mở ngay, còn trên Android họ ghi điểm thẳng trong trình duyệt. Không cần cài gì, và tham gia luôn miễn phí."
+  step3_title: "Ai cũng ghi điểm"
+  step3_body: "Ai cũng có thể nhập điểm và mọi người thấy ngay, kể cả khi đã tản ra các lỗ khác nhau."
+  note: "Trận đấu trực tiếp đi qua một máy chủ {app} nhỏ chỉ thấy tên và điểm, và quên chúng vài ngày sau trận."
+
+features:
+  eyebrow: "Mọi thứ bạn cần"
+  title: "Ứng dụng nhỏ, nhiều tâm huyết"
+  items:
+    - icon: tap
+      title: "Không bao giờ phải gõ"
+      body: "Nút cộng trừ to, hoặc chạm vào số để chọn từ bánh xe. Rất tiện khi tay kia cầm gậy."
+    - icon: cap
+      title: "Giới hạn số gậy"
+      body: "Hầu hết sân dừng ở 6 hoặc 9 gậy mỗi lỗ. {app} hiện 9+ rồi đi tiếp, và bạn có thể đổi hoặc tắt giới hạn."
+    - icon: kids
+      title: "Điểm chấp cho trẻ em"
+      body: "Cho người chơi nhỏ tuổi một hai gậy thưởng mỗi lỗ, để ai cũng có cơ hội thắng."
+    - icon: flag
+      title: "Par nếu bạn thích"
+      body: "Bật par để xem ai dưới hay trên. Một par cho mọi lỗ, hoặc chỉnh riêng từng lỗ."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Ghi điểm từ cổ tay và để điện thoại trong túi. Xoay Digital Crown để đổi lỗ."
+    - icon: ipad
+      title: "Bảng lớn trên máy tính bảng"
+      body: "Đặt iPad hoặc máy tính bảng Android ở quầy và xem mọi điểm của mọi lỗ cùng lúc."
+    - icon: share
+      title: "Chia sẻ người thắng"
+      body: "Chơi xong, {app} tạo một ảnh bảng điểm rực rỡ, với giải thưởng như Ace Machine và Hot Streak, sẵn sàng cho nhóm chat."
+    - icon: history
+      title: "Lưu mọi trận"
+      body: "Các trận cũ được giữ trên điện thoại. Sửa điểm sau khi chơi xong, hoặc bắt đầu trận tái đấu với cùng người chơi."
+    - icon: lock
+      title: "Riêng tư từ thiết kế"
+      body: "Không tài khoản, không đăng ký, không quảng cáo và không vị trí. Trận đấu của bạn ở lại trên thiết bị của bạn."
+
+pricing:
+  eyebrow: "Giá đơn giản"
+  title: "Chơi cùng miễn phí. {price} để tổ chức."
+  free_title: "Miễn phí"
+  free_price: "$0"
+  free_items:
+    - "Tham gia trận của bất kỳ người bạn nào"
+    - "Ghi điểm trên iPhone, Android, iPad và Apple Watch"
+    - "Lưu và chia sẻ kết quả"
+  host_title: "Tự tổ chức trận đấu"
+  host_price: "{price} một lần"
+  host_items:
+    - "Bắt đầu bao nhiêu trận tùy thích, mãi mãi"
+    - "Mời bạn bè chơi cùng miễn phí"
+    - "Chia sẻ với gia đình qua Chia sẻ trong gia đình trên iPhone"
+  promise: "Không quảng cáo. Không thuê bao. Không tài khoản. Trả một lần là của bạn."
+
+faq:
+  title: "Câu hỏi"
+  items:
+    - q: "{app} có miễn phí không?"
+      a: "Tải {app} và tham gia trận của bạn bè là miễn phí. Để tự bắt đầu trận đấu, có một lần mua {price}, chỉ một lần, không thuê bao và không quảng cáo."
+    - q: "Bạn bè tôi có cần tải gì không?"
+      a: "Không. Họ quét mã của bạn bằng camera điện thoại. Trên iPhone {app} mở ngay dưới dạng App Clip, còn trên Android một bảng điểm mở trong trình duyệt. Dù cách nào cũng không cần cài đặt. Nếu muốn ứng dụng, nó miễn phí."
+    - q: "Người dùng iPhone và Android có chơi chung được không?"
+      a: "Được. Mọi người thấy cùng một bảng điểm trực tiếp, dù dùng điện thoại nào, và ai có điện thoại và trình duyệt đều tham gia được."
+    - q: "Chúng tôi có phải ở gần nhau không?"
+      a: "Chỉ khi tham gia. Sau đó điểm của mọi người được đồng bộ qua internet, nên có thể tản ra các lỗ khác nhau."
+    - q: "Nếu sân không có sóng thì sao?"
+      a: "Cứ tiếp tục ghi. {app} lưu mọi lần chạm trên điện thoại và cập nhật cho mọi người khi có sóng trở lại."
+    - q: "Có dùng được cho crazy golf, putt putt và golf phiêu lưu không?"
+      a: "Có. {app} được làm cho mọi loại golf mini: 9, 18 hoặc 36 lỗ, hoặc bất kỳ số nào đến 36."
+    - q: "Bao nhiêu người chơi được?"
+      a: "Tối đa 6 người chơi mỗi trận. Mỗi người có màu riêng."
+    - q: "Điểm chấp hoạt động thế nào?"
+      a: "Cho một người chơi gậy thưởng và chừng ấy gậy được trừ khỏi điểm của họ ở mỗi lỗ, nhưng không bao giờ dưới 1. Một cách công bằng để các bé thắng người lớn."
+    - q: "Tôi đã mua trên thiết bị khác. Làm sao lấy lại?"
+      a: "Mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Miễn phí trên mọi thiết bị dùng cùng Tài khoản Apple hoặc Tài khoản Google, và trên iPhone cho gia đình qua Chia sẻ trong gia đình."
+
+cta:
+  title: "Vòng chơi tới để chúng tôi lo"
+  body: "Tải {app} trước khi đến sân. Bắt đầu một trận chỉ mất mười giây."
+
+footer:
+  privacy: "Quyền riêng tư"
+  support: "Trợ giúp và góp ý"
+  more_by: "Ứng dụng khác của {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, logo Apple, iPhone, iPad và Apple Watch là nhãn hiệu của Apple Inc. App Store là nhãn hiệu dịch vụ của Apple Inc. Google Play và logo Google Play là nhãn hiệu của Google LLC."
+
+support:
+  title: "Trợ giúp và góp ý"
+  meta_description: "Nhận trợ giúp với {app}, góp ý cải tiến hoặc báo lỗi. Chúng tôi đọc mọi tin nhắn."
+  intro: "Bị kẹt, gặp lỗi hay có ý tưởng? Gửi tin nhắn và chúng tôi sẽ trả lời, thường trong vòng một ngày."
+  form_title: "Gửi tin nhắn cho chúng tôi"
+  kind_label: "Về việc gì?"
+  kind_question: "Một câu hỏi"
+  kind_idea: "Ý tưởng để {app} tốt hơn"
+  kind_bug: "Có gì đó không hoạt động"
+  message_label: "Tin nhắn của bạn"
+  message_placeholder: "Kể bao nhiêu tùy bạn. Nếu có lỗi, lúc đó bạn đang làm gì?"
+  email_label: "Địa chỉ email của bạn"
+  email_hint: "Để chúng tôi trả lời. Chúng tôi không dùng vào việc gì khác."
+  send: "Gửi tin nhắn"
+  sending: "Đang gửi…"
+  sent: "Cảm ơn! Tin nhắn đã được gửi. Chúng tôi sẽ sớm trả lời."
+  failed: "Xin lỗi, không gửi được. Kiểm tra kết nối và thử lại."
+  too_short: "Vui lòng viết thêm một chút."
+  bad_email: "Địa chỉ email đó có vẻ chưa đúng."
+  in_app_title: "Từ ứng dụng"
+  in_app_body: "Trong {app}, chạm Cài đặt, rồi Trợ giúp và góp ý. Phiên bản ứng dụng được tự động thêm vào, giúp chúng tôi sửa lỗi nhanh hơn."
+  restore_title: "Khôi phục giao dịch mua"
+  restore_body: "Trên điện thoại mới, mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Đảm bảo bạn đã đăng nhập cùng Tài khoản Apple hoặc Tài khoản Google đã dùng để mua."
+  join_title: "Tham gia một trận"
+  join_body: "Nhờ chủ trận chạm Mời, rồi hướng camera vào mã QR, nhập mã 6 chữ cái ở Tham gia trận của bạn bè, hoặc chỉ cần mở {app} ở gần và chờ trận của họ xuất hiện."
+
+privacy:
+  title: "Quyền riêng tư"
+  meta_description: "{app} làm gì với thông tin của bạn, nói đơn giản: rất ít."
+  updated: "Cập nhật lần cuối {date}"
+  body: |
+    <p class="doc__lede">Tóm lại: {app} không có tài khoản, không quảng cáo và không bao giờ hỏi bạn ở đâu. Trận đấu của bạn nằm trên thiết bị của bạn.</p>
+    <h2>Trận đấu trên thiết bị của bạn</h2>
+    <p>Tên trận, tên người chơi và điểm được lưu trên điện thoại, máy tính bảng hoặc Apple Watch của bạn. Chúng không rời thiết bị trừ khi bạn chia sẻ một trận.</p>
+    <h2>Chia sẻ trận đấu trực tiếp</h2>
+    <p>Khi bạn mời bạn bè, trận đấu (tên trận, tên và điểm, không có chi tiết nào khác) đi qua một máy chủ {app} nhỏ để thiết bị của mọi người luôn đồng bộ. Máy chủ không có tài khoản và không giữ gì khác về bạn. Trận đấu tự động bị xóa khỏi máy chủ ba ngày sau lần thay đổi cuối.</p>
+    <p>Để mỗi người bạn giữ được người chơi mình đã chọn, ứng dụng, App Clip và trang trình duyệt còn gửi một mã ngẫu nhiên, được tạo trên thiết bị của bạn lần đầu và không liên kết với bạn. Máy chủ chỉ lưu dạng đã xáo trộn của mã đó, bên trong trận đấu, và xóa nó cùng với trận đấu.</p>
+    <h2>Trận đấu gần đây</h2>
+    <p>Để hiện trận của bạn cho các điện thoại gần đó, {app} dùng Bluetooth. Nó chỉ phát mã tham gia sáu ký tự, và chỉ khi lời mời đang mở. Nó không bao giờ dùng vị trí của bạn.</p>
+    <h2>Tham gia không cần ứng dụng</h2>
+    <p>Nếu bạn tham gia bằng App Clip trên iPhone, hoặc trong trình duyệt trên bất kỳ điện thoại nào, không có gì được thu thập ngoài chính trận đấu được chia sẻ và mã ngẫu nhiên đó. Trình duyệt giữ một bản sao trận đấu trên điện thoại để tải lại không mất gì.</p>
+    <p>Một ngoại lệ: nếu có lỗi trên một trang của trang web này, trang đó sẽ gửi báo cáo lỗi đến Sentry gồm địa chỉ trang, lỗi và loại trình duyệt của bạn, không bao giờ gửi tên, điểm số hay bất cứ thứ gì nhận dạng bạn.</p>
+    <h2>Báo cáo sự cố và thống kê ẩn danh</h2>
+    <p>Ứng dụng đầy đủ gửi báo cáo sự cố đến Sentry để chúng tôi sửa lỗi, và số liệu sử dụng ẩn danh đến TelemetryDeck (ví dụ bao nhiêu trận được bắt đầu). Không cái nào chứa tên, điểm, thông tin liên hệ hay bất cứ gì nhận dạng bạn.</p>
+    <h2>Tin nhắn bạn gửi cho chúng tôi</h2>
+    <p>Nếu bạn liên hệ từ ứng dụng hoặc trang web này, chúng tôi nhận tin nhắn, địa chỉ email bạn cung cấp, phiên bản ứng dụng và loại thiết bị. Chúng tôi chỉ dùng chúng để trả lời bạn.</p>
+    <h2>Mua hàng</h2>
+    <p>Giao dịch mua do Apple hoặc Google xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn.</p>
+    <h2>Trẻ em</h2>
+    <p>{app} phù hợp với mọi lứa tuổi và không thu thập thông tin cá nhân nào từ trẻ em.</p>
+
+join:
+  title: "Tham gia trận đấu"
+  meta_description: "Tham gia trận golf mini {app} của bạn bè."
+  heading: "Bạn được mời chơi golf mini"
+  holes: "{n} lỗ"
+  with_players: "Cùng {names}"
+  app_title: "Thích dùng ứng dụng hơn?"
+  app_body: "Tải {app} miễn phí, rồi nhập mã này ở Tham gia trận của bạn bè."
+  copy: "Sao chép mã trận"
+  copied: "Đã sao chép!"
+  code_label: "Mã trận"
+  no_code: "Nhờ chủ trận chạm Mời và cho bạn xem mã."
+
+play:
+  button: "Chơi trên trình duyệt"
+  button_note: "Không cần cài gì. Dùng được trên mọi điện thoại."
+  loading: "Đang tìm trận…"
+  not_found: "Không tìm thấy trận đó. Hãy kiểm tra mã với chủ trận. Trận đấu bị xóa ba ngày sau khi kết thúc."
+  failed: "Hiện không kết nối được với trận. Kiểm tra kết nối và thử lại."
+  retry: "Thử lại"
+  live: "Trực tiếp"
+  offline: "Ngoại tuyến: điểm đã lưu và sẽ đồng bộ"
+  standings: "Điểm hiện tại"
+  back: "Quay lại ghi điểm"
+  finished: "Chủ trận đã kết thúc trận này."
+  who: "Bạn là ai?"
+  who_note: "Chạm vào tên của bạn, hoặc tự thêm mình vào trận."
+  your_name: "Tên của bạn"
+  add: "Thêm tôi"
+  full: "Trận này đã có sáu người chơi."
+  watch: "Tôi chỉ ghi điểm thôi"
+  you: "Bạn"
+  playing_as: "Đang chơi với tên {name}"
+  watching: "Đang ghi điểm"
+  change: "Đổi"
+  same_title: "{name} đã có trong trận"
+  same_body: "Có phải bạn không?"
+  same_yes: "Đúng, là tôi"
+  cancel: "Hủy"
+  taken: "Đã có người chọn"
+  watch_only: "Tôi chỉ xem thôi"
+  watching_only: "Đang xem"
+  who_note_own: "Chọn tên bạn để tự ghi điểm của mình. Bạn sẽ thấy điểm của mọi người."
+  whos_here: "Ai đang ở đây"
+  is_online: "Trực tuyến"
+  is_offline: "Ngoại tuyến"
+  role_host: "Chủ trò"
+  role_cohost: "Đồng chủ trò"
+  role_own: "Tự ghi điểm"
+  pick_taken: "{name} đã có người chọn. Hãy chọn tên khác."
+
+notfound:
+  title: "Không tìm thấy trang"
+  body: "Quả này rơi xuống nước rồi. Quay lại sân nào."
+  back: "Về lỗ đầu tiên"

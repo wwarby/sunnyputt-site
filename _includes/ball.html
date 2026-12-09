@@ -1,0 +1,20 @@
+{%- comment -%} Sunny Putt the ball, drawn exactly as on the app icon (Tools/IconArt/gen.mjs in the app repo, scaled 1:5). include.class sizes and places it; include.mood="wink" winks. {%- endcomment -%}
+<svg class="ball {{ include.class }}" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="sp-ball" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F6F3EC"/><stop offset=".85" stop-color="#DCD5C6"/><stop offset="1" stop-color="#C8BFAD"/></radialGradient>
+    <radialGradient id="sp-dimple" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#CFC7B6"/><stop offset="1" stop-color="#EDE8DE"/></radialGradient>
+    <filter id="sp-gloss" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <ellipse cx="60" cy="112" rx="34" ry="6" fill="#0B2E1D" opacity=".18"/>
+  <circle cx="60" cy="58" r="50" fill="url(#sp-ball)"/>
+  <g fill="url(#sp-dimple)"><circle cx="40.7" cy="41.4" r="3.4"/><circle cx="64.6" cy="34.1" r="3.4"/><circle cx="83.0" cy="45.1" r="3.4"/><circle cx="23.2" cy="55.7" r="3.4"/><circle cx="96.8" cy="58.9" r="3.4"/><circle cx="49.0" cy="92.0" r="3.4"/><circle cx="73.8" cy="91.1" r="3.4"/></g>
+  {%- if include.mood == 'wink' %}
+  <path d="M40.6 56q6.4-6 12.8 0" fill="none" stroke="#1B1A33" stroke-width="5.2" stroke-linecap="round"/>
+  {%- else %}
+  <ellipse cx="47.0" cy="55.0" rx="6.4" ry="8.8" fill="#1B1A33"/><circle cx="49.4" cy="51.6" r="2.2" fill="#fff"/>
+  {%- endif %}
+  <ellipse cx="73.0" cy="55.0" rx="6.4" ry="8.8" fill="#1B1A33"/><circle cx="75.4" cy="51.6" r="2.2" fill="#fff"/>
+  <path d="M46.4 73.2Q60.0 86.0 73.6 73.2" fill="none" stroke="#1B1A33" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="35.0" cy="71.6" rx="6.8" ry="4.4" fill="#FF8FB3" opacity=".7"/><ellipse cx="85.0" cy="71.6" rx="6.8" ry="4.4" fill="#FF8FB3" opacity=".7"/>
+  <ellipse cx="44.0" cy="26.0" rx="18" ry="10" fill="#fff" opacity=".7" filter="url(#sp-gloss)" transform="rotate(-28 44.0 26.0)"/>
+</svg>

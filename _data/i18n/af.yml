@@ -1,0 +1,257 @@
+meta:
+  locale: af_ZA
+  title: "{app}: die mini-gholf-telkaart vir iPhone, Android en Apple Watch"
+  description: "Hou telling by mini-gholf en crazy golf sonder die potlood. Groot, vriendelike knoppies, tot 6 spelers, vriende sluit aan deur 'n kode met enige foon te skandeer, tellings op Apple Watch, en 'n telkaart om te deel as julle klaar is."
+  og_title: "{app}: die mini-gholf-telkaart"
+  og_description: "Tik om te tel, skandeer om aan te sluit, deel die wenner. Die eenvoudigste mini-gholf-telkaart vir iPhone, Android, iPad en Apple Watch."
+  og_image_alt: "Die {app}-telkaart op 'n foon, met 'n glimlaggende gholfbal"
+
+nav:
+  skip: "Gaan na inhoud"
+  home: "{app} tuis"
+  sections: "Afdelings"
+  play: "Probeer dit"
+  friends: "Speel saam"
+  features: "Kenmerke"
+  pricing: "Prys"
+  faq: "Vrae"
+  get: "Kry {app}"
+
+store:
+  badge_alt: "Laai af in die App Store"
+  play_badge_alt: "Kry dit op Google Play"
+  platform: "iPhone, iPad, Apple Watch en Android"
+  language: "Taal"
+
+hero:
+  eyebrow: "Mini-gholf · Crazy golf · Putt-putt"
+  tagline: "Tik. Put. Wen."
+  lede: "Die mini-gholf-telkaart wat vinniger is as die klein potloodjie. Groot, vriendelike knoppies, almal se tellings op een plek, en 'n wenner om voor te juig."
+  free_note: "Gratis om af te laai en aan te sluit. {price} een keer om jou eie spelle te begin."
+  scroll: "Probeer dit"
+
+demo:
+  eyebrow: "Probeer dit hier"
+  title: "Tel 'n paar putjies"
+  intro: "Dit is die regte {app}-telkaart. Tik plus en minus vir elke speler, en gaan dan na die volgende putjie."
+  hole: "Putjie"
+  of: "van"
+  par: "Par"
+  next: "Volgende putjie"
+  prev: "Vorige putjie"
+  finish: "Sien die uitslae"
+  more: "Nog een hou vir {name}"
+  fewer: "Een hou minder vir {name}"
+  leader: "{name} is voor"
+  tie: "Dis gelykop bo"
+  winner: "{name} wen!"
+  tie_winner: "Dis gelykop!"
+  hole_in_one: "Hole-in-one!"
+  score_total: "Totaal"
+  score_under: "{n} onder"
+  score_over: "{n} oor"
+  score_even: "gelyk"
+  again: "Speel weer"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "In die app sou jy nou hierdie telkaart in die groepklets deel."
+
+friends:
+  eyebrow: "Speel saam"
+  title: "Vriende sluit binne sekondes aan"
+  intro: "Een persoon begin die spel. Almal anders kan help tel op hul eie foon of horlosie, en niemand het 'n rekening nodig nie."
+  step1_title: "Wys die kode"
+  step1_body: "Tik Nooi uit en {app} wys 'n kode en 'n QR-kode. Fone naby sien jou spel vanself opspring."
+  step2_title: "Vriende skandeer dit"
+  step2_body: "Hulle rig hul foonkamera op die kode. Op iPhone maak {app} dadelik oop, en op Android tel hulle reguit in die blaaier. Niks om te installeer nie, en aansluit is altyd gratis."
+  step3_title: "Almal tel"
+  step3_body: "Enigiemand kan 'n telling intik en almal sien dit dadelik, selfs as julle na verskillende putjies gestap het."
+  note: "Regstreekse spelle gaan deur 'n klein {app}-bediener wat net voorname en tellings sien en dit 'n paar dae na die spel vergeet."
+
+features:
+  eyebrow: "Alles wat jy nodig het"
+  title: "Klein app, baie gedagte"
+  items:
+    - icon: tap
+      title: "Nooit tik nie"
+      body: "Groot plus- en minusknoppies, of tik die getal om van 'n wiel te kies. Perfek met 'n putter in jou ander hand."
+    - icon: cap
+      title: "'n Houlimiet"
+      body: "Die meeste bane stop by 6 of 9 houe per putjie. {app} wys 9+ en gaan aan, en jy kan die limiet verander of afskakel."
+    - icon: kids
+      title: "Voorgee vir kinders"
+      body: "Gee jonger spelers 'n bonushou of twee op elke putjie, sodat almal 'n kans het om te wen."
+    - icon: flag
+      title: "Par as jy wil"
+      body: "Skakel par aan om te sien wie onder of oor is. Een par vir elke putjie, of verander enige putjie op sy eie."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Hou telling van jou pols af en los jou foon in jou sak. Draai die Digital Crown om putjies te verander."
+    - icon: ipad
+      title: "Groot tabel op tablette"
+      body: "Sit 'n iPad of Android-tablet by die klubhuis neer en sien elke telling vir elke putjie gelyk."
+    - icon: share
+      title: "Deel die wenner"
+      body: "Klaar, en {app} maak 'n helder telkaartprent, met toekennings soos Ace Machine en Hot Streak, gereed vir die groepklets."
+    - icon: history
+      title: "Elke spel bewaar"
+      body: "Vorige spelle bly op jou foon. Maak 'n telling reg nadat jy klaar is, of begin 'n herkansing met dieselfde spelers."
+    - icon: lock
+      title: "Privaat van die begin af"
+      body: "Geen rekening, geen registrasie, geen advertensies en geen ligging nie. Jou spelle bly op jou toestel."
+
+pricing:
+  eyebrow: "Eenvoudige prys"
+  title: "Gratis om saam te speel. {price} om te begin."
+  free_title: "Gratis"
+  free_price: "$0"
+  free_items:
+    - "Sluit by enige vriend se spel aan"
+    - "Tel op iPhone, Android, iPad en Apple Watch"
+    - "Hou en deel jou uitslae"
+  host_title: "Begin jou eie spelle"
+  host_price: "{price} een keer"
+  host_items:
+    - "Begin soveel spelle as wat jy wil, vir altyd"
+    - "Nooi vriende uit om gratis saam te speel"
+    - "Gedeel met jou gesin deur Gesinsdeling op iPhone"
+  promise: "Geen advertensies. Geen intekening. Geen rekening. Betaal een keer en dis joune."
+
+faq:
+  title: "Vrae"
+  items:
+    - q: "Is {app} gratis?"
+      a: "Om {app} af te laai en by 'n vriend se spel aan te sluit is gratis. Om jou eie spelle te begin, is daar 'n enkele aankoop van {price}, een keer, sonder intekening en sonder advertensies."
+    - q: "Moet my vriende iets aflaai?"
+      a: "Nee. Hulle skandeer jou kode met hul foonkamera. Op iPhone maak {app} dadelik oop as 'n App Clip, en op Android maak 'n telkaart in die blaaier oop. Niks om te installeer nie. As hulle die app wil hê, is dit gratis."
+    - q: "Kan iPhone- en Android-spelers saam speel?"
+      a: "Ja. Almal sien dieselfde telkaart regstreeks, watter foon hulle ook al het, en enigiemand met 'n foon en 'n blaaier kan aansluit."
+    - q: "Moet ons naby mekaar bly?"
+      a: "Net om aan te sluit. Daarna bly almal se tellings oor die internet gelyk, so julle kan na verskillende putjies wegstap."
+    - q: "Wat as daar geen sein op die baan is nie?"
+      a: "Hou aan tel. {app} stoor elke tik op jou foon en bring almal op datum wanneer die sein terugkom."
+    - q: "Werk dit vir crazy golf, putt-putt en avontuurgholf?"
+      a: "Ja. {app} is gemaak vir elke soort mini-gholf: 9, 18 of 36 putjies, of enige getal tot 36."
+    - q: "Hoeveel spelers kan speel?"
+      a: "Tot 6 spelers in 'n spel. Elkeen kry hul eie kleur."
+    - q: "Hoe werk voorgee?"
+      a: "Gee 'n speler bonushoue en soveel word op elke putjie van hul telling afgetrek, maar nooit onder 1 nie. Dis 'n regverdige manier vir kleintjies om die grootmense te klop."
+    - q: "Ek het dit op 'n ander toestel gekoop. Hoe kry ek dit terug?"
+      a: "Maak {app} oop, gaan na Instellings en tik Herstel aankoop. Dis gratis op elke toestel met dieselfde Apple-rekening of Google-rekening, en op iPhone vir jou gesin met Gesinsdeling."
+
+cta:
+  title: "Jou volgende rondte is op ons"
+  body: "Laai {app} af voor jy by die baan kom. Dit vat tien sekondes om 'n spel te begin."
+
+footer:
+  privacy: "Privaatheid"
+  support: "Hulp en terugvoer"
+  more_by: "Meer apps deur {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, die Apple-logo, iPhone, iPad en Apple Watch is handelsmerke van Apple Inc. App Store is 'n diensmerk van Apple Inc. Google Play en die Google Play-logo is handelsmerke van Google LLC."
+
+support:
+  title: "Hulp en terugvoer"
+  meta_description: "Kry hulp met {app}, stel 'n verbetering voor of rapporteer 'n probleem. Ons lees elke boodskap."
+  intro: "Vas, 'n fout raakgesien of 'n idee? Stuur vir ons 'n boodskap en ons antwoord jou, gewoonlik binne 'n dag."
+  form_title: "Stuur vir ons 'n boodskap"
+  kind_label: "Waaroor gaan dit?"
+  kind_question: "'n Vraag"
+  kind_idea: "'n Idee om {app} beter te maak"
+  kind_bug: "Iets werk nie"
+  message_label: "Jou boodskap"
+  message_placeholder: "Vertel ons soveel as wat jy wil. As iets verkeerd geloop het, wat was jy besig om te doen?"
+  email_label: "Jou e-posadres"
+  email_hint: "Sodat ons kan antwoord. Ons gebruik dit vir niks anders nie."
+  send: "Stuur boodskap"
+  sending: "Stuur tans…"
+  sent: "Dankie! Jou boodskap is op pad. Ons antwoord gou."
+  failed: "Jammer, dit het nie gestuur nie. Kontroleer jou verbinding en probeer weer."
+  too_short: "Skryf asseblief 'n bietjie meer."
+  bad_email: "Daardie e-posadres lyk nie heeltemal reg nie."
+  in_app_title: "Uit die app"
+  in_app_body: "Tik in {app} op Instellings, dan Hulp en terugvoer. Jou app-weergawe word bygevoeg, wat ons help om probleme vinniger reg te maak."
+  restore_title: "Herstel jou aankoop"
+  restore_body: "Maak {app} op 'n nuwe foon oop, gaan na Instellings en tik Herstel aankoop. Maak seker jy is aangemeld met dieselfde Apple-rekening of Google-rekening waarmee jy dit gekoop het."
+  join_title: "By 'n spel aansluit"
+  join_body: "Vra die gasheer om Nooi uit te tik, rig dan jou kamera op die QR-kode, tik die kode van 6 letters by Sluit by 'n vriend se spel aan, of maak net {app} naby oop en wag dat hul spel verskyn."
+
+privacy:
+  title: "Privaatheid"
+  meta_description: "Wat {app} met jou inligting doen, in gewone woorde: baie min."
+  updated: "Laas bygewerk {date}"
+  body: |
+    <p class="doc__lede">Die kort weergawe: {app} het geen rekeninge, geen advertensies nie en vra nooit waar jy is nie. Jou spelle bly op jou toestel.</p>
+    <h2>Spelle op jou toestel</h2>
+    <p>Spelname, spelersname en tellings word op jou foon, tablet of Apple Watch gestoor. Hulle verlaat nie jou toestel nie, tensy jy 'n spel deel.</p>
+    <h2>'n Regstreekse spel deel</h2>
+    <p>Wanneer jy vriende uitnooi, gaan die spel (sy naam, voorname en tellings, sonder enige ander besonderhede) deur 'n klein {app}-bediener sodat almal se toestelle gelyk bly. Die bediener het geen rekeninge nie en hou niks anders oor jou nie. 'n Spel word drie dae na sy laaste verandering outomaties daarvan verwyder.</p>
+    <p>Sodat elke vriend die speler hou wat hy gekies het, stuur die app, die App Clip en die blaaierbladsy ook 'n ewekansige kode, wat die eerste keer op jou toestel gemaak word en nie aan jou gekoppel is nie. Die bediener hou slegs 'n deurmekaar vorm daarvan, binne die spel, en vee dit saam met die spel uit.</p>
+    <h2>Spelle naby</h2>
+    <p>Om jou spel aan fone naby te wys, gebruik {app} Bluetooth. Dit saai net die aansluitkode van ses karakters uit, en net terwyl die uitnodiging oop is. Dit gebruik nooit jou ligging nie.</p>
+    <h2>Aansluit sonder die app</h2>
+    <p>As jy met die App Clip op iPhone aansluit, of in jou blaaier op enige foon, word niks buiten die gedeelde spel en daardie ewekansige kode ingesamel nie. Die blaaier hou 'n kopie van die spel op jou foon sodat herlaai niks verloor nie.</p>
+    <p>Een uitsondering: as iets op 'n bladsy van hierdie webwerf verkeerd loop, stuur dit 'n foutverslag aan Sentry met die bladsyadres, die fout en jou blaaiertipe, nooit name, tellings of enigiets wat jou identifiseer nie.</p>
+    <h2>Omvalverslae en anonieme statistiek</h2>
+    <p>Die volle app stuur omvalverslae na Sentry sodat ons foute kan regmaak, en anonieme gebruikstellings na TelemetryDeck (byvoorbeeld hoeveel spelle begin word). Nie een sluit name, tellings, kontakbesonderhede of enigiets wat jou identifiseer in nie.</p>
+    <h2>Boodskappe wat jy vir ons stuur</h2>
+    <p>As jy ons uit die app of hierdie webwerf kontak, ontvang ons jou boodskap, die e-posadres wat jy gee, en jou app-weergawe en toesteltipe. Ons gebruik dit net om jou te antwoord.</p>
+    <h2>Aankope</h2>
+    <p>Aankope word deur Apple of Google hanteer. Ons sien nooit jou betaalbesonderhede nie.</p>
+    <h2>Kinders</h2>
+    <p>{app} is geskik vir alle ouderdomme en samel geen persoonlike inligting van kinders in nie.</p>
+
+join:
+  title: "Sluit by 'n spel aan"
+  meta_description: "Sluit by 'n vriend se {app}-mini-gholfspel aan."
+  heading: "Jy is genooi na 'n spel mini-gholf"
+  holes: "{n} putjies"
+  with_players: "Met {names}"
+  app_title: "Verkies jy die app?"
+  app_body: "Kry {app} gratis en tik hierdie kode in by Sluit by 'n vriend se spel aan."
+  copy: "Kopieer die spelkode"
+  copied: "Gekopieer!"
+  code_label: "Spelkode"
+  no_code: "Vra die gasheer om Nooi uit te tik en jou hul kode te wys."
+
+play:
+  button: "Speel in jou blaaier"
+  button_note: "Niks om te installeer nie. Werk op enige foon."
+  loading: "Soek tans die spel…"
+  not_found: "Ons kon nie daardie spel kry nie. Kontroleer die kode by die gasheer. Spelle word drie dae nadat hulle klaar is uitgevee."
+  failed: "Ons kan nie nou by die spel uitkom nie. Kontroleer jou verbinding en probeer weer."
+  retry: "Probeer weer"
+  live: "Regstreeks"
+  offline: "Vanlyn: tellings is gestoor en sal sinkroniseer"
+  standings: "Tellings tot dusver"
+  back: "Terug na tel"
+  finished: "Die gasheer het hierdie spel klaargemaak."
+  who: "Wie is jy?"
+  who_note: "Tik jou naam, of voeg jouself by die spel."
+  your_name: "Jou naam"
+  add: "Voeg my by"
+  full: "Hierdie spel het reeds ses spelers."
+  watch: "Ek hou net telling"
+  you: "Jy"
+  playing_as: "Speel as {name}"
+  watching: "Hou telling"
+  change: "Verander"
+  same_title: "{name} speel reeds"
+  same_body: "Is dit jy?"
+  same_yes: "Ja, dis ek"
+  cancel: "Kanselleer"
+  taken: "Gekies"
+  watch_only: "Ek kyk net"
+  watching_only: "Kyk"
+  who_note_own: "Kies jou naam om jou eie telling by te hou. Jy sien almal s'n."
+  whos_here: "Wie is hier"
+  is_online: "Aanlyn"
+  is_offline: "Vanlyn"
+  role_host: "Gasheer"
+  role_cohost: "Medegasheer"
+  role_own: "Eie telling"
+  pick_taken: "{name} is reeds gekies. Kies 'n ander naam."
+
+notfound:
+  title: "Bladsy nie gevind nie"
+  body: "Daardie een het in die water beland. Kom ons kry jou terug op die baan."
+  back: "Terug na die eerste putjie"

@@ -1,0 +1,125 @@
+{%- include i18n.html -%}
+{%- comment -%}
+  Invite links (sunnyputt.wwarby.com/join?c=CODE) open the App Clip or the app on an
+  iPhone and the app on Android when it's installed. Everywhere else they land
+  here, where friends play straight away in the browser (assets/js/play.js):
+  pick their name or add themselves, then score live with everyone else.
+  The app is the second choice, with the code to type in.
+{%- endcomment -%}
+<section class="invite" data-join>
+  <div class="invite__sky" aria-hidden="true"><span class="cloud cloud--a"></span><span class="cloud cloud--b"></span>{% include sun.html class="sun--invite" %}</div>
+
+  <header class="wrap invite__head" data-invite-head>
+    <p class="eyebrow invite__eyebrow">{{ t.join.title }}</p>
+    <h1 class="invite__title">{{ t.join.heading }}</h1>
+    <p class="invite__game" data-invite-game hidden></p>
+    <p class="invite__meta" data-invite-meta hidden></p>
+  </header>
+
+  <div class="invite__turf">
+    <div class="invite__stage" aria-hidden="true">
+      {% include ball.html class="ball--invite" %}
+      {% include flag.html class="flag--invite" %}
+    </div>
+
+    <div class="wrap invite__body">
+      <section class="play" data-play data-relay="{{ site.relay }}" aria-live="polite">
+        <div class="play__panel" data-screen="nocode" hidden>
+          <p class="play__msg">{{ t.join.no_code }}</p>
+        </div>
+
+        <div class="play__panel" data-screen="start" hidden>
+          <button class="btn btn--sun play__go" type="button" data-start>{{ t.play.button }}</button>
+          <p class="play__hint">{{ t.play.button_note }}</p>
+        </div>
+
+        <div class="play__panel" data-screen="loading" hidden>
+          <p class="play__msg">{{ t.play.loading }}</p>
+        </div>
+
+        <div class="play__panel" data-screen="error" hidden>
+          <p class="play__msg" data-error></p>
+          <button class="btn btn--sun btn--sm" type="button" data-retry>{{ t.play.retry }}</button>
+        </div>
+
+        <div class="play__panel play__who" data-screen="who" hidden>
+          <h2 class="play__title">{{ t.play.who }}</h2>
+          <p class="play__hint" data-who-note>{{ t.play.who_note_own }}</p>
+          <ul class="play__pick" data-pick></ul>
+          <form class="play__add" data-add-form>
+            <label class="visually-hidden" for="play-name">{{ t.play.your_name }}</label>
+            <input id="play-name" type="text" maxlength="24" autocomplete="given-name" autocapitalize="words" enterkeyhint="done" placeholder="{{ t.play.your_name }}" data-add-name>
+            <button class="btn btn--turf btn--sm" type="submit" data-add>{{ t.play.add }}</button>
+          </form>
+          <p class="play__msg play__full" data-full hidden>{{ t.play.full }}</p>
+          <button class="play__link" type="button" data-watch>{{ t.play.watch_only }}</button>
+        </div>
+
+        <div class="play__card" data-screen="scorer" hidden>
+          <div class="play__top">
+            <span class="play__game" data-game-name></span>
+            <span class="play__status" data-play-status></span>
+          </div>
+          <div class="scorer__hole">
+            <button class="scorer__arrow" type="button" data-prev aria-label="{{ t.demo.prev }}">‹</button>
+            <div class="scorer__holetext">
+              <span class="scorer__label">{{ t.demo.hole }}</span>
+              <b class="scorer__num" data-hole>1</b>
+              <span class="scorer__of">{{ t.demo.of }} <span data-holes>18</span><span data-par-wrap hidden> · {{ t.demo.par }} <span data-par></span></span></span>
+            </div>
+            <button class="scorer__arrow" type="button" data-next aria-label="{{ t.demo.next }}">›</button>
+          </div>
+          <div class="scorer__dots" data-dots aria-hidden="true"></div>
+          <div class="people" data-people hidden>
+            <span class="people__title">{{ t.play.whos_here }}</span>
+            <ul class="people__list"></ul>
+          </div>
+          <ul class="scorer__players" data-players></ul>
+          <p class="scorer__leader" data-leader></p>
+          <div class="play__foot">
+            <button class="btn btn--sm btn--ghost" type="button" data-show-results>{{ t.play.standings }}</button>
+            <button class="play__link play__me" type="button" data-change><span data-me></span> · <u>{{ t.play.change }}</u></button>
+          </div>
+          <div class="scorer__toast" data-toast hidden>{{ t.demo.hole_in_one }}</div>
+        </div>
+
+        <div class="play__card" data-screen="results" hidden>
+          <h2 class="scorer__winner" data-winner></h2>
+          <p class="play__msg" data-finished hidden>{{ t.play.finished }}</p>
+          <ol class="scorer__table" data-table></ol>
+          <button class="btn btn--sm btn--ghost" type="button" data-back>{{ t.play.back }}</button>
+        </div>
+        <canvas class="play__confetti" data-confetti aria-hidden="true"></canvas>
+      </section>
+
+      <section class="invite__apps" data-apps hidden>
+        <h2 class="invite__apps-title">{{ t.join.app_title }}</h2>
+        <p>{{ t.join.app_body }}</p>
+        <button class="invite__code" type="button" data-copy hidden aria-label="{{ t.join.copy }}">
+          <span class="invite__code-label">{{ t.join.code_label }}</span>
+          <b class="invite__code-value" data-code></b>
+          <svg class="invite__copy-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+          <span class="invite__copied" data-copied role="status"></span>
+        </button>
+        {% include store-button.html %}
+      </section>
+    </div>
+  </div>
+
+  <dialog class="sheet" data-same aria-labelledby="same-title">
+    <form method="dialog" class="sheet__inner">
+      {% include ball.html class="ball--sheet" mood="wink" %}
+      <h2 class="sheet__title" id="same-title" data-same-title></h2>
+      <p class="sheet__body">{{ t.play.same_body }}</p>
+      <div class="sheet__buttons">
+        <button class="btn btn--ghost btn--sm" value="cancel" type="submit">{{ t.play.cancel }}</button>
+        <button class="btn btn--turf btn--sm" value="yes" type="submit">{{ t.play.same_yes }}</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="application/json" id="play-text">{{ t.play | jsonify }}</script>
+  <script type="application/json" id="play-join-text">{{ t.join | jsonify }}</script>
+  <script type="application/json" id="play-demo-text">{{ t.demo | jsonify }}</script>
+</section>
+<script src="/assets/js/play.js?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,0 +1,21 @@
+{%- comment -%} Apple's localised badge (English where Apple has none), linking to the App Store. {%- endcomment -%}
+{%- assign badge = '/assets/img/badges/app-store-en.svg' -%}
+{%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
+{%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- endfor -%}
+<span class="store-badges">
+<a class="store-badge" href="{{ site.store.url }}" rel="noopener" data-store-link>
+  <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="56">
+</a>
+{%- comment -%} Google's localised badge (English where Google has none, cropped to the badge), linking to Google Play. {%- endcomment -%}
+{%- if site.store.play_url -%}
+{%- assign gbadge = '' -%}
+{%- assign gen = '/assets/img/badges/google-play-en.png' -%}
+{%- assign gloc = '/assets/img/badges/google-play-' | append: page.lang | append: '.png' -%}
+{%- for f in site.static_files -%}{%- if f.path == gen and gbadge == '' -%}{%- assign gbadge = gen -%}{%- endif -%}{%- if f.path == gloc -%}{%- assign gbadge = gloc -%}{%- endif -%}{%- endfor -%}
+{%- if gbadge != '' %}
+<a class="store-badge store-badge--play" href="{{ site.store.play_url }}" rel="noopener">
+  <img src="{{ gbadge }}" alt="{{ t.store.play_badge_alt }}" height="56">
+</a>
+{%- endif -%}
+{%- endif -%}
+</span>

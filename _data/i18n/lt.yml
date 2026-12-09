@@ -1,0 +1,257 @@
+meta:
+  locale: lt_LT
+  title: "{app}: minigolfo rezultatų kortelė iPhone, Android ir Apple Watch"
+  description: "Skaičiuokite minigolfo taškus be pieštuko. Dideli draugiški mygtukai, iki 6 žaidėjų, draugai prisijungia nuskenavę kodą bet kuriuo telefonu, rezultatai Apple Watch ir kortelė, kuria pasidalinsite pabaigoje."
+  og_title: "{app}: minigolfo rezultatų kortelė"
+  og_description: "Bakstelėkite ir užrašykite, nuskenuokite ir prisijunkite, pasidalinkite nugalėtoju. Paprasčiausia minigolfo rezultatų kortelė iPhone, Android, iPad ir Apple Watch."
+  og_image_alt: "{app} rezultatų kortelė telefone su besišypsančiu golfo kamuoliuku"
+
+nav:
+  skip: "Pereiti prie turinio"
+  home: "{app} pradžia"
+  sections: "Skyriai"
+  play: "Išbandykite"
+  friends: "Žaiskite kartu"
+  features: "Funkcijos"
+  pricing: "Kaina"
+  faq: "Klausimai"
+  get: "Gauti {app}"
+
+store:
+  badge_alt: "Atsisiųskite iš App Store"
+  play_badge_alt: "Gaukite „Google Play“"
+  platform: "iPhone, iPad, Apple Watch ir Android"
+  language: "Kalba"
+
+hero:
+  eyebrow: "Minigolfas · Crazy golf · Putt putt"
+  tagline: "Bakst. Smūgis. Pergalė."
+  lede: "Minigolfo rezultatų kortelė, greitesnė už mažą pieštukelį. Dideli draugiški mygtukai, visų rezultatai vienoje vietoje ir nugalėtojas, kuriam verta ploti."
+  free_note: "Atsisiųsti ir prisijungti nemokama. {price} vieną kartą, kad galėtumėte rengti savo žaidimus."
+  scroll: "Išbandykite"
+
+demo:
+  eyebrow: "Išbandykite čia pat"
+  title: "Sužaiskite kelias duobutes"
+  intro: "Tai tikra {app} rezultatų kortelė. Bakstelėkite pliusą ir minusą kiekvienam žaidėjui, tada eikite prie kitos duobutės."
+  hole: "Duobutė"
+  of: "iš"
+  par: "Par"
+  next: "Kita duobutė"
+  prev: "Ankstesnė duobutė"
+  finish: "Žiūrėti rezultatus"
+  more: "Dar vienas smūgis: {name}"
+  fewer: "Vienu smūgiu mažiau: {name}"
+  leader: "Pirmauja {name}"
+  tie: "Viršuje lygiosios"
+  winner: "Laimėjo {name}!"
+  tie_winner: "Lygiosios!"
+  hole_in_one: "Vienu smūgiu!"
+  score_total: "Iš viso"
+  score_under: "{n} žemiau"
+  score_over: "{n} virš"
+  score_even: "lygiai"
+  again: "Žaisti dar kartą"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Programėlėje dabar pasidalintumėte šia kortele grupės pokalbyje."
+
+friends:
+  eyebrow: "Žaiskite kartu"
+  title: "Draugai prisijungia per kelias sekundes"
+  intro: "Vienas žmogus pradeda žaidimą. Visi kiti gali padėti skaičiuoti savo telefone ar laikrodyje, ir niekam nereikia paskyros."
+  step1_title: "Parodykite kodą"
+  step1_body: "Bakstelėkite Pakviesti ir {app} parodys kodą bei QR kodą. Netoliese esantys telefonai jūsų žaidimą pamato patys."
+  step2_title: "Draugai nuskenuoja"
+  step2_body: "Jie nukreipia telefono kamerą į kodą. iPhone {app} atsidaro iš karto, o Android jie skaičiuoja tiesiai naršyklėje. Nieko diegti nereikia, o prisijungti visada nemokama."
+  step3_title: "Visi skaičiuoja"
+  step3_body: "Bet kas gali įvesti rezultatą ir visi jį mato iš karto, net jei išsiskirstėte prie skirtingų duobučių."
+  note: "Tiesioginiai žaidimai eina per mažą {app} serverį, kuris mato tik vardus ir rezultatus ir juos pamiršta praėjus kelioms dienoms po žaidimo."
+
+features:
+  eyebrow: "Viskas, ko reikia"
+  title: "Maža programėlė, daug minčių"
+  items:
+    - icon: tap
+      title: "Jokio rašymo"
+      body: "Dideli pliuso ir minuso mygtukai arba bakstelėkite skaičių ir pasirinkite iš ratuko. Puiku, kai kitoje rankoje lazda."
+    - icon: cap
+      title: "Smūgių riba"
+      body: "Daugelyje aikštynų duobutei skiriama 6 ar 9 smūgiai. {app} rodo 9+ ir eina toliau, o ribą galima pakeisti arba išjungti."
+    - icon: kids
+      title: "Pranašumas vaikams"
+      body: "Duokite jaunesniems žaidėjams vieną ar du papildomus smūgius kiekvienoje duobutėje, kad visi turėtų galimybę laimėti."
+    - icon: flag
+      title: "Par, jei norite"
+      body: "Įjunkite par ir matysite, kas žemiau ar aukščiau. Vienas par visoms duobutėms arba pakeiskite bet kurią atskirai."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Skaičiuokite nuo riešo, o telefoną palikite kišenėje. Pasukite Digital Crown, kad pakeistumėte duobutę."
+    - icon: ipad
+      title: "Didelė lentelė planšetėse"
+      body: "Padėkite iPad ar Android planšetę prie prekystalio ir matykite visus visų duobučių rezultatus iškart."
+    - icon: share
+      title: "Pasidalinkite nugalėtoju"
+      body: "Pabaigoje {app} sukuria ryškų kortelės paveikslėlį su apdovanojimais, tokiais kaip Ace Machine ir Hot Streak, paruoštą grupės pokalbiui."
+    - icon: history
+      title: "Kiekvienas žaidimas išsaugomas"
+      body: "Ankstesni žaidimai lieka jūsų telefone. Pataisykite rezultatą po žaidimo arba pradėkite revanšą su tais pačiais žaidėjais."
+    - icon: lock
+      title: "Privatu iš principo"
+      body: "Jokios paskyros, registracijos, reklamų ir vietos. Jūsų žaidimai lieka jūsų įrenginyje."
+
+pricing:
+  eyebrow: "Paprasta kaina"
+  title: "Žaisti kartu nemokama. {price} rengti."
+  free_title: "Nemokamai"
+  free_price: "$0"
+  free_items:
+    - "Prisijunkite prie bet kurio draugo žaidimo"
+    - "Skaičiuokite iPhone, Android, iPad ir Apple Watch"
+    - "Saugokite ir dalinkitės rezultatais"
+  host_title: "Rengkite savo žaidimus"
+  host_price: "{price} vieną kartą"
+  host_items:
+    - "Pradėkite tiek žaidimų, kiek norite, visam laikui"
+    - "Kvieskite draugus žaisti nemokamai"
+    - "Dalinamasi su šeima per Šeimos bendrinimą iPhone"
+  promise: "Jokių reklamų. Jokios prenumeratos. Jokios paskyros. Sumokate kartą ir jis jūsų."
+
+faq:
+  title: "Klausimai"
+  items:
+    - q: "Ar {app} nemokamas?"
+      a: "Atsisiųsti {app} ir prisijungti prie draugo žaidimo nemokama. Norint pradėti savo žaidimus, yra vienas {price} pirkimas, vieną kartą, be prenumeratos ir be reklamų."
+    - q: "Ar mano draugams reikia ką nors atsisiųsti?"
+      a: "Ne. Jie nuskenuoja jūsų kodą telefono kamera. iPhone {app} atsidaro iš karto kaip App Clip, o Android naršyklėje atsidaro rezultatų kortelė. Bet kuriuo atveju nieko diegti nereikia. Jei nori programėlės, ji nemokama."
+    - q: "Ar iPhone ir Android žaidėjai gali žaisti kartu?"
+      a: "Taip. Visi tiesiogiai mato tą pačią kortelę, kad ir koks jų telefonas, ir prisijungti gali bet kas, turintis telefoną ir naršyklę."
+    - q: "Ar turime likti arti vienas kito?"
+      a: "Tik prisijungiant. Vėliau visų rezultatai sinchronizuojami internetu, tad galite išsiskirstyti prie skirtingų duobučių."
+    - q: "O jei aikštyne nėra ryšio?"
+      a: "Skaičiuokite toliau. {app} išsaugo kiekvieną bakstelėjimą jūsų telefone ir atnaujina visus, kai ryšys grįžta."
+    - q: "Ar tinka crazy golf, putt putt ir nuotykių golfui?"
+      a: "Taip. {app} sukurtas bet kokiam minigolfui: 9, 18 ar 36 duobutės arba bet koks skaičius iki 36."
+    - q: "Kiek žaidėjų gali žaisti?"
+      a: "Iki 6 žaidėjų viename žaidime. Kiekvienas turi savo spalvą."
+    - q: "Kaip veikia pranašumas?"
+      a: "Duokite žaidėjui papildomų smūgių ir tiek bus atimta iš jo rezultato kiekvienoje duobutėje, bet niekada ne mažiau nei 1. Teisingas būdas mažiesiems įveikti suaugusiuosius."
+    - q: "Pirkau kitame įrenginyje. Kaip jį susigrąžinti?"
+      a: "Atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Tai nemokama kiekviename įrenginyje su ta pačia Apple ar Google paskyra, o iPhone ir šeimai per Šeimos bendrinimą."
+
+cta:
+  title: "Kitas raundas mūsų sąskaita"
+  body: "Atsisiųskite {app} dar prieš atvykdami į aikštyną. Žaidimą pradėti užtrunka dešimt sekundžių."
+
+footer:
+  privacy: "Privatumas"
+  support: "Pagalba ir atsiliepimai"
+  more_by: "Daugiau {developer} programėlių"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple logotipas, iPhone, iPad ir Apple Watch yra Apple Inc. prekių ženklai. App Store yra Apple Inc. paslaugų ženklas. „Google Play“ ir „Google Play“ logotipas yra Google LLC prekių ženklai."
+
+support:
+  title: "Pagalba ir atsiliepimai"
+  meta_description: "Gaukite pagalbos dėl {app}, pasiūlykite patobulinimą ar praneškite apie problemą. Skaitome kiekvieną žinutę."
+  intro: "Užstrigote, radote klaidą ar turite idėją? Parašykite mums ir atsakysime, dažniausiai per dieną."
+  form_title: "Parašykite mums"
+  kind_label: "Dėl ko rašote?"
+  kind_question: "Klausimas"
+  kind_idea: "Idėja, kaip pagerinti {app}"
+  kind_bug: "Kažkas neveikia"
+  message_label: "Jūsų žinutė"
+  message_placeholder: "Papasakokite tiek, kiek norite. Jei kažkas nepavyko, ką tuo metu darėte?"
+  email_label: "Jūsų el. pašto adresas"
+  email_hint: "Kad galėtume atsakyti. Niekam kitam jo nenaudosime."
+  send: "Siųsti žinutę"
+  sending: "Siunčiama…"
+  sent: "Ačiū! Žinutė išsiųsta. Netrukus atsakysime."
+  failed: "Atsiprašome, nepavyko išsiųsti. Patikrinkite ryšį ir bandykite dar kartą."
+  too_short: "Parašykite šiek tiek daugiau."
+  bad_email: "Šis el. pašto adresas atrodo netinkamas."
+  in_app_title: "Iš programėlės"
+  in_app_body: "{app} bakstelėkite Nustatymai, tada Pagalba ir atsiliepimai. Programėlės versija pridedama automatiškai, todėl problemas taisome greičiau."
+  restore_title: "Pirkinio atkūrimas"
+  restore_body: "Naujame telefone atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Įsitikinkite, kad esate prisijungę ta pačia Apple ar Google paskyra, kuria pirkote."
+  join_title: "Prisijungimas prie žaidimo"
+  join_body: "Paprašykite rengėjo bakstelėti Pakviesti ir nukreipkite kamerą į QR kodą, įveskite 6 raidžių kodą skiltyje Prisijungti prie draugo žaidimo arba tiesiog atidarykite {app} šalia ir palaukite, kol žaidimas atsiras."
+
+privacy:
+  title: "Privatumas"
+  meta_description: "Ką {app} daro su jūsų informacija, paprastais žodžiais: labai mažai."
+  updated: "Paskutinį kartą atnaujinta {date}"
+  body: |
+    <p class="doc__lede">Trumpai: {app} neturi paskyrų, reklamų ir niekada neklausia, kur esate. Jūsų žaidimai gyvena jūsų įrenginyje.</p>
+    <h2>Žaidimai jūsų įrenginyje</h2>
+    <p>Žaidimų pavadinimai, žaidėjų vardai ir rezultatai saugomi jūsų telefone, planšetėje ar Apple Watch. Jie nepalieka įrenginio, nebent pasidalinate žaidimu.</p>
+    <h2>Tiesioginio žaidimo bendrinimas</h2>
+    <p>Kai pakviečiate draugus, žaidimas (jo pavadinimas, vardai ir rezultatai, be jokių kitų duomenų) eina per mažą {app} serverį, kad visų įrenginiai būtų sinchronizuoti. Serveris neturi paskyrų ir nesaugo nieko kito apie jus. Žaidimas iš jo automatiškai ištrinamas praėjus trims dienoms po paskutinio pakeitimo.</p>
+    <p>Kad kiekvienas draugas išsaugotų pasirinktą žaidėją, programa, App Clip ir naršyklės puslapis taip pat siunčia atsitiktinį kodą, sukurtą jūsų įrenginyje pirmą kartą ir su jumis nesusietą. Serveris saugo tik sumaišytą jo formą, žaidimo viduje, ir ištrina ją kartu su žaidimu.</p>
+    <h2>Netoliese esantys žaidimai</h2>
+    <p>Kad parodytų jūsų žaidimą netoliese esantiems telefonams, {app} naudoja Bluetooth. Jis transliuoja tik šešių simbolių prisijungimo kodą ir tik tol, kol kvietimas atviras. Jūsų vietos jis niekada nenaudoja.</p>
+    <h2>Prisijungimas be programėlės</h2>
+    <p>Jei prisijungiate per App Clip iPhone arba bet kurio telefono naršyklėje, nerenkama nieko, išskyrus patį bendrinamą žaidimą ir tą atsitiktinį kodą. Naršyklė laiko žaidimo kopiją jūsų telefone, kad perkrovus nieko neprarastumėte.</p>
+    <p>Viena išimtis: jei šios svetainės puslapyje kas nors nepavyksta, jis siunčia Sentry klaidos ataskaitą su puslapio adresu, klaida ir jūsų naršyklės tipu, niekada vardų, rezultatų ar ko nors, kas jus identifikuotų.</p>
+    <h2>Strigčių ataskaitos ir anoniminė statistika</h2>
+    <p>Pilna programėlė siunčia strigčių ataskaitas į Sentry, kad galėtume taisyti klaidas, ir anoniminius naudojimo skaičius į TelemetryDeck (pavyzdžiui, kiek žaidimų pradėta). Nė viena neapima vardų, rezultatų, kontaktų ar ko nors, kas jus identifikuotų.</p>
+    <h2>Jūsų siunčiamos žinutės</h2>
+    <p>Jei susisiekiate su mumis iš programėlės ar šios svetainės, gauname jūsų žinutę, nurodytą el. pašto adresą, programėlės versiją ir įrenginio tipą. Naudojame juos tik tam, kad jums atsakytume.</p>
+    <h2>Pirkiniai</h2>
+    <p>Pirkinius tvarko Apple arba Google. Jūsų mokėjimo duomenų niekada nematome.</p>
+    <h2>Vaikai</h2>
+    <p>{app} tinka visų amžių žmonėms ir nerenka jokios asmeninės vaikų informacijos.</p>
+
+join:
+  title: "Prisijunkite prie žaidimo"
+  meta_description: "Prisijunkite prie draugo {app} minigolfo žaidimo."
+  heading: "Esate pakviesti žaisti minigolfą"
+  holes: "Duobučių: {n}"
+  with_players: "Žaidžia {names}"
+  app_title: "Mieliau programėlę?"
+  app_body: "Atsisiųskite {app} nemokamai ir įveskite šį kodą skiltyje Prisijungti prie draugo žaidimo."
+  copy: "Kopijuoti žaidimo kodą"
+  copied: "Nukopijuota!"
+  code_label: "Žaidimo kodas"
+  no_code: "Paprašykite rengėjo bakstelėti Pakviesti ir parodyti savo kodą."
+
+play:
+  button: "Žaiskite naršyklėje"
+  button_note: "Nieko diegti nereikia. Veikia bet kuriame telefone."
+  loading: "Ieškoma žaidimo…"
+  not_found: "Šio žaidimo neradome. Pasitikrinkite kodą pas rengėją. Žaidimai ištrinami praėjus trims dienoms po pabaigos."
+  failed: "Šiuo metu nepavyksta pasiekti žaidimo. Patikrinkite ryšį ir bandykite dar kartą."
+  retry: "Bandyti dar kartą"
+  live: "Tiesiogiai"
+  offline: "Neprisijungus: rezultatai išsaugoti ir bus sinchronizuoti"
+  standings: "Rezultatai iki šiol"
+  back: "Atgal prie skaičiavimo"
+  finished: "Rengėjas baigė šį žaidimą."
+  who: "Kas jūs?"
+  who_note: "Bakstelėkite savo vardą arba prisidėkite prie žaidimo."
+  your_name: "Jūsų vardas"
+  add: "Pridėti mane"
+  full: "Šiame žaidime jau šeši žaidėjai."
+  watch: "Aš tik skaičiuoju taškus"
+  you: "Jūs"
+  playing_as: "Žaidžiate kaip {name}"
+  watching: "Skaičiuojate taškus"
+  change: "Keisti"
+  same_title: "{name} jau žaidžia"
+  same_body: "Ar tai jūs?"
+  same_yes: "Taip, tai aš"
+  cancel: "Atšaukti"
+  taken: "Užimta"
+  watch_only: "Aš tik žiūriu"
+  watching_only: "Žiūri"
+  who_note_own: "Pasirink savo vardą, kad rašytum savo rezultatą. Matysi visų rezultatus."
+  whos_here: "Kas čia"
+  is_online: "Prisijungęs"
+  is_offline: "Neprisijungęs"
+  role_host: "Šeimininkas"
+  role_cohost: "Bendrašeimininkis"
+  role_own: "Savo rezultatas"
+  pick_taken: "{name} jau pasirinktas. Pasirink kitą vardą."
+
+notfound:
+  title: "Puslapis nerastas"
+  body: "Šis įkrito į vandenį. Grįžkime į aikštyną."
+  back: "Atgal prie pirmos duobutės"

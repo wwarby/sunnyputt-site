@@ -1,0 +1,58 @@
+# Sunny Putt marketing site, served by GitHub Pages at sunnyputt.wwarby.com.
+# GitHub Pages builds this with Jekyll on every push to main. Local preview:
+#   bundle install && bundle exec jekyll serve
+
+url: https://sunnyputt.wwarby.com
+
+# The product name and price appear in every language through the {app} and
+# {price} placeholders, so changing either is a one-line change here.
+app:
+  name: Sunny Putt
+  developer: William Warby
+  developer_url: https://wwarby.com
+  bundle_id: com.wwarby.sunnyputt
+  team_id: 57KPKGV2SY
+  launched: 2026
+
+# Error reporting: Sentry project sunnyputt-site (william-warby, EU). The loader key is the
+# project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
+sentry:
+  loader_key: 297e055ae45d88b7e627d01e95663d4f
+
+# Store details. The download buttons link to store.url and play_url. Set
+# app_id (6843992344, turns on Safari's Smart App Banner) once the app is live.
+store:
+  url: https://apps.apple.com/app/id6843992344   # the app's Apple ID; the link works once the app is released
+  app_id:                      # numeric Apple ID
+  currency: GBP
+  play_url: https://play.google.com/store/apps/details?id=com.wwarby.sunnyputt   # works once the Play listing is live
+  host_price: "$0.99"          # shown as {price}: the default when JavaScript is off or the country is unknown.
+                               # site.js swaps in the visitor's own App Store price from _data/prices.json,
+                               # which the app repo's Tools/Release/iap-prices.mjs writes from App Store Connect.
+
+# The date the privacy policy last changed (shown on every language's privacy page).
+privacy_updated: 2026-12-07
+
+# The relay that carries live games and support messages (see the app repo's relay/ folder).
+relay: https://sunnyputt-relay.wwarby.com
+
+# Languages live in _data/languages.yml and their text in _data/i18n/<code>.yml.
+default_lang: en
+
+include:
+  - .well-known
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }
+
+# Android app links: SHA-256 fingerprints of the signing keys (Play app signing key, and the upload key for testing).
+android:
+  sha256: []

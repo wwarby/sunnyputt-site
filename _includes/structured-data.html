@@ -1,0 +1,31 @@
+{%- assign enabled_langs = site.data.languages | where: "enabled", true | map: "hreflang" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "{app}",
+  "description": {{ t.meta.description | jsonify }},
+  "applicationCategory": "SportsApplication",
+  "applicationSubCategory": "Mini golf scorecard",
+  "operatingSystem": "iOS 17.0 or later, watchOS 10.0 or later, Android 8.0 or later",
+  "url": "{{ site.url }}{{ base }}/",
+  "image": "{{ site.url }}/assets/img/og.png",
+  "inLanguage": {{ enabled_langs | jsonify }},
+  "author": { "@type": "Person", "name": "{{ site.app.developer }}" },
+  "downloadUrl": "{{ site.store.url }}",
+  "installUrl": "{{ site.store.url }}",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ site.store.currency }}" },
+  "featureList": {{ t.features.items | map: "title" | jsonify }}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in t.faq.items %}
+    { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
+</script>

@@ -1,0 +1,257 @@
+meta:
+  locale: id_ID
+  title: "{app}: kartu skor mini golf untuk iPhone, Android, dan Apple Watch"
+  description: "Catat skor mini golf tanpa pensil. Tombol besar yang ramah, hingga 6 pemain, teman bergabung dengan memindai kode dari ponsel apa pun, skor di Apple Watch, dan kartu skor untuk dibagikan di akhir."
+  og_title: "{app}: kartu skor mini golf"
+  og_description: "Ketuk untuk mencatat, pindai untuk bergabung, bagikan pemenangnya. Kartu skor mini golf paling sederhana untuk iPhone, Android, iPad, dan Apple Watch."
+  og_image_alt: "Kartu skor {app} di ponsel, dengan bola golf yang tersenyum"
+
+nav:
+  skip: "Lompat ke konten"
+  home: "Beranda {app}"
+  sections: "Bagian"
+  play: "Coba"
+  friends: "Main bersama"
+  features: "Fitur"
+  pricing: "Harga"
+  faq: "Pertanyaan"
+  get: "Dapatkan {app}"
+
+store:
+  badge_alt: "Unduh di App Store"
+  play_badge_alt: "Temukan di Google Play"
+  platform: "iPhone, iPad, Apple Watch, dan Android"
+  language: "Bahasa"
+
+hero:
+  eyebrow: "Mini golf · Crazy golf · Putt putt"
+  tagline: "Ketuk. Putt. Menang."
+  lede: "Kartu skor mini golf yang lebih cepat dari pensil kecil. Tombol besar yang ramah, skor semua orang di satu tempat, dan pemenang yang layak disoraki."
+  free_note: "Gratis diunduh dan untuk bergabung. {price} sekali untuk menjadi tuan rumah permainan sendiri."
+  scroll: "Coba"
+
+demo:
+  eyebrow: "Coba di sini"
+  title: "Catat beberapa hole"
+  intro: "Ini kartu skor {app} yang asli. Ketuk plus dan minus untuk tiap pemain, lalu lanjut ke hole berikutnya."
+  hole: "Hole"
+  of: "dari"
+  par: "Par"
+  next: "Hole berikutnya"
+  prev: "Hole sebelumnya"
+  finish: "Lihat hasil"
+  more: "Satu pukulan lagi untuk {name}"
+  fewer: "Satu pukulan lebih sedikit untuk {name}"
+  leader: "{name} memimpin"
+  tie: "Seri di puncak"
+  winner: "{name} menang!"
+  tie_winner: "Seri!"
+  hole_in_one: "Hole in one!"
+  score_total: "Total"
+  score_under: "{n} di bawah"
+  score_over: "{n} di atas"
+  score_even: "tepat"
+  again: "Main lagi"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Di aplikasi, kamu sekarang akan membagikan kartu skor ini ke grup chat."
+
+friends:
+  eyebrow: "Main bersama"
+  title: "Teman bergabung dalam hitungan detik"
+  intro: "Satu orang memulai permainan. Semua orang bisa ikut mencatat skor di ponsel atau jam mereka sendiri, dan tidak perlu akun."
+  step1_title: "Tunjukkan kodenya"
+  step1_body: "Ketuk Undang dan {app} menampilkan kode serta kode QR. Ponsel di dekatmu otomatis melihat permainanmu."
+  step2_title: "Teman memindainya"
+  step2_body: "Mereka mengarahkan kamera ponsel ke kode. Di iPhone {app} langsung terbuka, dan di Android mereka bisa mencatat skor langsung dari browser. Tidak ada yang perlu dipasang, dan bergabung selalu gratis."
+  step3_title: "Semua mencatat"
+  step3_body: "Siapa pun bisa memasukkan skor dan semua orang langsung melihatnya, bahkan setelah kalian berpencar ke hole berbeda."
+  note: "Permainan langsung melewati server {app} kecil yang hanya melihat nama depan dan skor, lalu melupakannya beberapa hari setelah permainan."
+
+features:
+  eyebrow: "Semua yang kamu butuhkan"
+  title: "Aplikasi kecil, penuh pemikiran"
+  items:
+    - icon: tap
+      title: "Tanpa mengetik"
+      body: "Tombol plus dan minus besar, atau ketuk angkanya untuk memilih dari roda. Pas sambil memegang putter di tangan lain."
+    - icon: cap
+      title: "Batas pukulan"
+      body: "Sebagian besar lapangan berhenti di 6 atau 9 pukulan per hole. {app} menampilkan 9+ lalu lanjut, dan batasnya bisa diubah atau dimatikan."
+    - icon: kids
+      title: "Handicap untuk anak"
+      body: "Beri pemain yang lebih kecil satu atau dua pukulan bonus di tiap hole, supaya semua punya kesempatan menang."
+    - icon: flag
+      title: "Par kalau mau"
+      body: "Nyalakan par untuk melihat siapa di bawah atau di atas. Satu par untuk semua hole, atau ubah hole tertentu saja."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Catat skor dari pergelangan tangan dan biarkan ponsel di saku. Putar Digital Crown untuk ganti hole."
+    - icon: ipad
+      title: "Tabel besar di tablet"
+      body: "Letakkan iPad atau tablet Android di meja depan dan lihat semua skor dari semua hole sekaligus."
+    - icon: share
+      title: "Bagikan pemenangnya"
+      body: "Selesai, dan {app} membuat gambar kartu skor yang cerah, dengan penghargaan seperti Ace Machine dan Hot Streak, siap untuk grup chat."
+    - icon: history
+      title: "Semua permainan tersimpan"
+      body: "Permainan lama tetap di ponselmu. Perbaiki skor setelah selesai, atau mulai tanding ulang dengan pemain yang sama."
+    - icon: lock
+      title: "Privat sejak awal"
+      body: "Tanpa akun, tanpa daftar, tanpa iklan, dan tanpa lokasi. Permainanmu tetap di perangkatmu."
+
+pricing:
+  eyebrow: "Harga sederhana"
+  title: "Gratis untuk ikut main. {price} untuk jadi tuan rumah."
+  free_title: "Gratis"
+  free_price: "$0"
+  free_items:
+    - "Bergabung ke permainan teman mana pun"
+    - "Catat skor di iPhone, Android, iPad, dan Apple Watch"
+    - "Simpan dan bagikan hasilmu"
+  host_title: "Jadi tuan rumah permainanmu"
+  host_price: "{price} sekali"
+  host_items:
+    - "Mulai permainan sebanyak yang kamu mau, selamanya"
+    - "Undang teman untuk ikut main gratis"
+    - "Dibagikan ke keluarga lewat Berbagi Keluarga di iPhone"
+  promise: "Tanpa iklan. Tanpa langganan. Tanpa akun. Bayar sekali dan jadi milikmu."
+
+faq:
+  title: "Pertanyaan"
+  items:
+    - q: "Apakah {app} gratis?"
+      a: "Mengunduh {app} dan bergabung ke permainan teman itu gratis. Untuk memulai permainan sendiri, ada satu pembelian {price}, sekali saja, tanpa langganan dan tanpa iklan."
+    - q: "Apakah temanku perlu mengunduh sesuatu?"
+      a: "Tidak. Mereka memindai kodemu dengan kamera ponsel. Di iPhone {app} langsung terbuka sebagai App Clip, dan di Android kartu skor terbuka di browser. Tidak ada yang perlu dipasang. Kalau mau aplikasinya, gratis."
+    - q: "Bisakah pemain iPhone dan Android main bersama?"
+      a: "Bisa. Semua melihat kartu skor yang sama secara langsung, apa pun ponselnya, dan siapa pun yang punya ponsel dan browser bisa bergabung."
+    - q: "Apakah kami harus tetap berdekatan?"
+      a: "Hanya untuk bergabung. Setelah itu skor semua orang tetap sinkron lewat internet, jadi kalian bisa berpencar ke hole berbeda."
+    - q: "Bagaimana kalau tidak ada sinyal di lapangan?"
+      a: "Terus catat skor. {app} menyimpan setiap ketukan di ponselmu dan memperbarui semua orang saat sinyal kembali."
+    - q: "Apakah bisa untuk crazy golf, putt putt, dan adventure golf?"
+      a: "Bisa. {app} dibuat untuk semua jenis mini golf: 9, 18, atau 36 hole, atau jumlah berapa pun hingga 36."
+    - q: "Berapa banyak pemain yang bisa main?"
+      a: "Hingga 6 pemain dalam satu permainan. Masing-masing punya warna sendiri."
+    - q: "Bagaimana cara kerja handicap?"
+      a: "Beri pemain pukulan bonus dan sebanyak itu dikurangi dari skornya di setiap hole, tapi tidak pernah di bawah 1. Cara adil bagi si kecil untuk mengalahkan orang dewasa."
+    - q: "Aku membelinya di perangkat lain. Bagaimana mengembalikannya?"
+      a: "Buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Gratis di setiap perangkat dengan Akun Apple atau Akun Google yang sama, dan di iPhone untuk keluargamu lewat Berbagi Keluarga."
+
+cta:
+  title: "Ronde berikutnya kami yang traktir"
+  body: "Unduh {app} sebelum tiba di lapangan. Memulai permainan cuma sepuluh detik."
+
+footer:
+  privacy: "Privasi"
+  support: "Bantuan dan masukan"
+  more_by: "Aplikasi lain dari {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, logo Apple, iPhone, iPad, dan Apple Watch adalah merek dagang Apple Inc. App Store adalah merek layanan Apple Inc. Google Play dan logo Google Play adalah merek dagang Google LLC."
+
+support:
+  title: "Bantuan dan masukan"
+  meta_description: "Dapatkan bantuan untuk {app}, usulkan perbaikan, atau laporkan masalah. Kami membaca setiap pesan."
+  intro: "Bingung, menemukan bug, atau punya ide? Kirim pesan dan kami akan membalas, biasanya dalam sehari."
+  form_title: "Kirim pesan ke kami"
+  kind_label: "Tentang apa?"
+  kind_question: "Pertanyaan"
+  kind_idea: "Ide untuk membuat {app} lebih baik"
+  kind_bug: "Ada yang tidak berfungsi"
+  message_label: "Pesanmu"
+  message_placeholder: "Ceritakan sebanyak yang kamu mau. Kalau ada yang salah, apa yang sedang kamu lakukan saat itu?"
+  email_label: "Alamat email kamu"
+  email_hint: "Agar kami bisa membalas. Tidak kami pakai untuk hal lain."
+  send: "Kirim pesan"
+  sending: "Mengirim…"
+  sent: "Terima kasih! Pesanmu sudah terkirim. Kami akan segera membalas."
+  failed: "Maaf, pesan tidak terkirim. Periksa koneksi dan coba lagi."
+  too_short: "Tolong tulis sedikit lagi."
+  bad_email: "Alamat email itu sepertinya kurang tepat."
+  in_app_title: "Dari aplikasi"
+  in_app_body: "Di {app}, ketuk Pengaturan, lalu Bantuan dan masukan. Versi aplikasimu ditambahkan otomatis, sehingga kami bisa memperbaiki masalah lebih cepat."
+  restore_title: "Memulihkan pembelian"
+  restore_body: "Di ponsel baru, buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Pastikan kamu masuk dengan Akun Apple atau Akun Google yang sama dengan saat membeli."
+  join_title: "Bergabung ke permainan"
+  join_body: "Minta tuan rumah mengetuk Undang, lalu arahkan kamera ke kode QR, ketik kode 6 huruf di Gabung ke permainan teman, atau cukup buka {app} di dekatnya dan tunggu permainannya muncul."
+
+privacy:
+  title: "Privasi"
+  meta_description: "Apa yang dilakukan {app} dengan informasimu, dalam bahasa sederhana: sangat sedikit."
+  updated: "Terakhir diperbarui {date}"
+  body: |
+    <p class="doc__lede">Singkatnya: {app} tidak punya akun, tidak ada iklan, dan tidak pernah menanyakan lokasimu. Permainanmu tinggal di perangkatmu.</p>
+    <h2>Permainan di perangkatmu</h2>
+    <p>Nama permainan, nama pemain, dan skor disimpan di ponsel, tablet, atau Apple Watch kamu. Data itu tidak keluar dari perangkatmu kecuali kamu membagikan permainan.</p>
+    <h2>Membagikan permainan langsung</h2>
+    <p>Saat kamu mengundang teman, permainan (namanya, nama depan, dan skor, tanpa detail lain) melewati server {app} kecil agar semua perangkat tetap sinkron. Server tidak punya akun dan tidak menyimpan hal lain tentangmu. Permainan otomatis dihapus dari server tiga hari setelah perubahan terakhir.</p>
+    <p>Agar setiap teman tetap memegang pemain yang dipilihnya, aplikasi, App Clip, dan halaman browser juga mengirim kode acak, yang dibuat di perangkatmu saat pertama kali dan tidak terhubung denganmu. Server hanya menyimpan bentuk teracaknya, di dalam permainan, dan menghapusnya bersama permainan.</p>
+    <h2>Permainan di sekitar</h2>
+    <p>Untuk menampilkan permainanmu ke ponsel di sekitar, {app} memakai Bluetooth. Yang disiarkan hanya kode gabung enam karakter, dan hanya selama undangan terbuka. Lokasimu tidak pernah dipakai.</p>
+    <h2>Bergabung tanpa aplikasi</h2>
+    <p>Jika kamu bergabung lewat App Clip di iPhone, atau di browser ponsel apa pun, tidak ada yang dikumpulkan selain permainan yang dibagikan itu sendiri dan kode acak tersebut. Browser menyimpan salinan permainan di ponselmu agar tidak ada yang hilang saat dimuat ulang.</p>
+    <p>Satu pengecualian: jika ada yang salah di halaman situs ini, halaman itu mengirim laporan kesalahan ke Sentry berisi alamat halaman, kesalahannya, dan jenis browser kamu, tidak pernah nama, skor, atau apa pun yang mengenali kamu.</p>
+    <h2>Laporan crash dan statistik anonim</h2>
+    <p>Aplikasi lengkap mengirim laporan crash ke Sentry agar kami bisa memperbaiki bug, dan hitungan penggunaan anonim ke TelemetryDeck (misalnya berapa permainan dimulai). Keduanya tidak menyertakan nama, skor, kontak, atau apa pun yang mengidentifikasimu.</p>
+    <h2>Pesan yang kamu kirim</h2>
+    <p>Jika kamu menghubungi kami dari aplikasi atau situs ini, kami menerima pesanmu, alamat email yang kamu berikan, serta versi aplikasi dan jenis perangkat. Kami hanya memakainya untuk membalasmu.</p>
+    <h2>Pembelian</h2>
+    <p>Pembelian ditangani oleh Apple atau Google. Kami tidak pernah melihat detail pembayaranmu.</p>
+    <h2>Anak-anak</h2>
+    <p>{app} cocok untuk segala usia dan tidak mengumpulkan informasi pribadi dari anak-anak.</p>
+
+join:
+  title: "Gabung ke permainan"
+  meta_description: "Gabung ke permainan mini golf {app} milik teman."
+  heading: "Kamu diundang main mini golf"
+  holes: "{n} lubang"
+  with_players: "Bersama {names}"
+  app_title: "Lebih suka aplikasinya?"
+  app_body: "Dapatkan {app} gratis, lalu ketik kode ini di Gabung ke permainan teman."
+  copy: "Salin kode permainan"
+  copied: "Disalin!"
+  code_label: "Kode permainan"
+  no_code: "Minta tuan rumah mengetuk Undang dan menunjukkan kodenya."
+
+play:
+  button: "Main di browser"
+  button_note: "Tidak ada yang perlu dipasang. Bisa di ponsel apa pun."
+  loading: "Mencari permainan…"
+  not_found: "Permainan itu tidak ditemukan. Cek kodenya ke tuan rumah. Permainan dihapus tiga hari setelah selesai."
+  failed: "Saat ini permainan tidak bisa dijangkau. Periksa koneksi dan coba lagi."
+  retry: "Coba lagi"
+  live: "Langsung"
+  offline: "Offline: skor tersimpan dan akan disinkronkan"
+  standings: "Skor sejauh ini"
+  back: "Kembali mencatat"
+  finished: "Tuan rumah sudah menyelesaikan permainan ini."
+  who: "Siapa Anda?"
+  who_note: "Ketuk nama Anda, atau tambahkan diri Anda ke permainan."
+  your_name: "Nama Anda"
+  add: "Tambahkan saya"
+  full: "Permainan ini sudah punya enam pemain."
+  watch: "Saya cuma mencatat skor"
+  you: "Anda"
+  playing_as: "Bermain sebagai {name}"
+  watching: "Mencatat skor"
+  change: "Ganti"
+  same_title: "{name} sudah bermain"
+  same_body: "Apakah itu Anda?"
+  same_yes: "Ya, itu saya"
+  cancel: "Batal"
+  taken: "Sudah dipilih"
+  watch_only: "Saya cuma menonton"
+  watching_only: "Menonton"
+  who_note_own: "Pilih namamu untuk mencatat skormu sendiri. Kamu akan melihat skor semua orang."
+  whos_here: "Siapa yang ada"
+  is_online: "Online"
+  is_offline: "Offline"
+  role_host: "Tuan rumah"
+  role_cohost: "Wakil tuan rumah"
+  role_own: "Skor sendiri"
+  pick_taken: "{name} sudah dipilih. Pilih nama lain."
+
+notfound:
+  title: "Halaman tidak ditemukan"
+  body: "Yang ini masuk ke air. Ayo kembali ke lapangan."
+  back: "Kembali ke hole pertama"

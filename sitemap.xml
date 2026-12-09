@@ -1,0 +1,18 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign langs = site.data.languages | where: "enabled", true -%}
+{%- assign suffixes = ",privacy/,support/" | split: "," -%}
+{%- if suffixes.size < 3 -%}{%- assign suffixes = "" | split: "" | push: "" | push: "privacy/" | push: "support/" -%}{%- endif -%}
+{%- for l in langs -%}{%- for s in suffixes %}
+  <url>
+    <loc>{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ s }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    {%- for a in langs %}
+    <xhtml:link rel="alternate" hreflang="{{ a.hreflang }}" href="{{ site.url }}{% if a.slug != '' %}/{{ a.slug }}{% endif %}/{{ s }}"/>
+    {%- endfor %}
+  </url>
+{%- endfor -%}{%- endfor %}
+</urlset>

@@ -1,0 +1,10 @@
+{%- comment -%} The sun from the app icon (Tools/IconArt/gen.mjs in the app repo). include.class sizes and places it. {%- endcomment -%}
+<svg class="sun {{ include.class }}" viewBox="0 0 680 680" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="sp-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF3B0" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3B0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sp-sun" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#FFE98A"/><stop offset=".6" stop-color="#FFC83D"/><stop offset="1" stop-color="#FFA81F"/></radialGradient>
+  </defs>
+  <circle cx="340" cy="340" r="330" fill="url(#sp-glow)"/>
+  <path class="sun__rays" d="M554.8,349.7L659.1,375.2L551.7,377.4ZM529.3,441.9L612.2,510.2L514.5,465.6ZM466.4,514.0L511.4,611.4L442.7,528.9ZM378.4,551.5L376.6,658.9L350.6,554.7ZM282.8,547.2L234.6,643.2L256.4,538.1ZM198.5,501.9L113.5,567.5L178.7,482.2ZM142.3,424.5L37.2,446.7L133.0,398.1ZM125.2,330.3L20.9,304.8L128.3,302.6ZM150.7,238.1L67.8,169.8L165.5,214.4ZM213.6,166.0L168.6,68.6L237.3,151.1ZM301.6,128.5L303.4,21.1L329.4,125.3ZM397.2,132.8L445.4,36.8L423.6,141.9ZM481.5,178.1L566.5,112.5L501.3,197.8ZM537.7,255.5L642.8,233.3L547.0,281.9Z" fill="#FFC83D" stroke="#FFC83D" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="340" cy="340" r="200" fill="url(#sp-sun)"/>
+</svg>

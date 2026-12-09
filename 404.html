@@ -1,0 +1,13 @@
+---
+layout: page
+lang: en
+key: "404"
+path_suffix: 404.html
+noindex: true
+permalink: /404.html
+---
+{%- include i18n.html -%}
+<div class="notfound">
+  <p class="doc__lede">{{ t.notfound.body }}</p>
+  <p><a class="btn btn--turf" href="{{ base }}/">{{ t.notfound.back }}</a></p>
+</div>

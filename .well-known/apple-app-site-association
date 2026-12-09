@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /.well-known/apple-app-site-association
+---
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["{{ site.app.team_id }}.{{ site.app.bundle_id }}", "{{ site.app.team_id }}.{{ site.app.bundle_id }}.Clip"],
+        "components": [{ "/": "/join", "comment": "Invite links: /join?c=CODE" }, { "/": "/join/", "comment": "Invite links" }]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["{{ site.app.team_id }}.{{ site.app.bundle_id }}.Clip"]
+  }
+}

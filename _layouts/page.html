@@ -1,0 +1,15 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+    <article class="doc">
+      <div class="wrap wrap--narrow">
+        <header class="doc__head">
+          {% include ball.html class="ball--doc" %}
+          <h1 class="section__title">{{ page_title }}</h1>
+        </header>
+        <div class="doc__body card">
+{{ content }}
+        </div>
+      </div>
+    </article>

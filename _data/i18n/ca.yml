@@ -1,0 +1,257 @@
+meta:
+  locale: ca_ES
+  title: "{app}: la targeta de puntuació de minigolf per a iPhone, Android i Apple Watch"
+  description: "Porta la puntuació del minigolf sense llapis. Botons grans i amables, fins a 6 jugadors, els amics s'hi uneixen escanejant un codi amb qualsevol mòbil, punts a l'Apple Watch i una targeta per compartir al final."
+  og_title: "{app}: la targeta de minigolf"
+  og_description: "Toca per puntuar, escaneja per unir-te, comparteix el guanyador. La targeta de minigolf més senzilla per a iPhone, Android, iPad i Apple Watch."
+  og_image_alt: "La targeta de {app} en un mòbil, amb una pilota de golf somrient"
+
+nav:
+  skip: "Ves al contingut"
+  home: "Inici de {app}"
+  sections: "Seccions"
+  play: "Prova-ho"
+  friends: "Jugueu junts"
+  features: "Funcions"
+  pricing: "Preu"
+  faq: "Preguntes"
+  get: "Aconsegueix {app}"
+
+store:
+  badge_alt: "Baixa-la a l'App Store"
+  play_badge_alt: "Disponible a Google Play"
+  platform: "iPhone, iPad, Apple Watch i Android"
+  language: "Idioma"
+
+hero:
+  eyebrow: "Minigolf · Crazy golf · Putt putt"
+  tagline: "Toca. Colpeja. Guanya."
+  lede: "La targeta de minigolf més ràpida que el llapis petit. Botons grans i amables, la puntuació de tothom en un sol lloc i un guanyador per aplaudir."
+  free_note: "Baixar-la i unir-s'hi és gratis. {price} un sol cop per organitzar les teves partides."
+  scroll: "Prova-ho"
+
+demo:
+  eyebrow: "Prova-ho aquí mateix"
+  title: "Puntua uns quants forats"
+  intro: "Aquesta és la targeta real de {app}. Toca més i menys per a cada jugador i passa al forat següent."
+  hole: "Forat"
+  of: "de"
+  par: "Par"
+  next: "Forat següent"
+  prev: "Forat anterior"
+  finish: "Mira els resultats"
+  more: "Un cop més per a {name}"
+  fewer: "Un cop menys per a {name}"
+  leader: "{name} va guanyant"
+  tie: "Empat al capdavant"
+  winner: "{name} guanya!"
+  tie_winner: "Empat!"
+  hole_in_one: "Forat en un!"
+  score_total: "Total"
+  score_under: "{n} sota"
+  score_over: "{n} sobre"
+  score_even: "igual"
+  again: "Torna a jugar"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "A l'app ara compartiries aquesta targeta al xat del grup."
+
+friends:
+  eyebrow: "Jugueu junts"
+  title: "Els amics s'hi uneixen en segons"
+  intro: "Una persona comença la partida. Tothom pot ajudar a puntuar des del seu mòbil o rellotge, i ningú necessita cap compte."
+  step1_title: "Ensenya el codi"
+  step1_body: "Toca Convida i {app} mostra un codi i un codi QR. Els mòbils propers veuen la teva partida sola."
+  step2_title: "Els amics l'escanegen"
+  step2_body: "Apunten la càmera del mòbil al codi. A l'iPhone {app} s'obre a l'instant, i a Android puntuen directament al navegador. Res a instal·lar, i unir-s'hi sempre és gratis."
+  step3_title: "Tothom puntua"
+  step3_body: "Qualsevol pot posar una puntuació i tothom la veu a l'instant, encara que estigueu en forats diferents."
+  note: "Les partides en directe passen per un petit servidor de {app} que només veu noms de pila i puntuacions, i els oblida pocs dies després de la partida."
+
+features:
+  eyebrow: "Tot el que necessites"
+  title: "App petita, molt pensada"
+  items:
+    - icon: tap
+      title: "Mai no cal escriure"
+      body: "Botons grans de més i menys, o toca el número per triar-lo d'una roda. Perfecte amb el pal a l'altra mà."
+    - icon: cap
+      title: "Límit de cops"
+      body: "La majoria de camps s'aturen a 6 o 9 cops per forat. {app} mostra 9+ i continua, i pots canviar o desactivar el límit."
+    - icon: kids
+      title: "Avantatge per als nens"
+      body: "Dona als jugadors més petits un o dos cops de bonificació a cada forat, perquè tothom tingui opcions de guanyar."
+    - icon: flag
+      title: "Par si vols"
+      body: "Activa el par per veure qui està per sota o per sobre. Un par per a tots els forats, o canvia qualsevol forat per separat."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Puntua des del canell i deixa el mòbil a la butxaca. Gira la Digital Crown per canviar de forat."
+    - icon: ipad
+      title: "Taula gran a les tauletes"
+      body: "Posa un iPad o una tauleta Android al taulell i veu totes les puntuacions de tots els forats alhora."
+    - icon: share
+      title: "Comparteix el guanyador"
+      body: "En acabar, {app} crea una imatge de la targeta ben acolorida, amb premis com Ace Machine i Hot Streak, a punt per al xat del grup."
+    - icon: history
+      title: "Totes les partides guardades"
+      body: "Les partides anteriors es queden al mòbil. Corregeix una puntuació després d'acabar o comença la revenja amb els mateixos jugadors."
+    - icon: lock
+      title: "Privada per disseny"
+      body: "Sense compte, sense registre, sense anuncis i sense ubicació. Les teves partides es queden al teu dispositiu."
+
+pricing:
+  eyebrow: "Preu senzill"
+  title: "Jugar és gratis. {price} per organitzar."
+  free_title: "Gratis"
+  free_price: "$0"
+  free_items:
+    - "Uneix-te a la partida de qualsevol amic"
+    - "Puntua a l'iPhone, Android, iPad i Apple Watch"
+    - "Guarda i comparteix els resultats"
+  host_title: "Organitza les teves partides"
+  host_price: "{price} un sol cop"
+  host_items:
+    - "Comença totes les partides que vulguis, per sempre"
+    - "Convida amics a jugar gratis"
+    - "Compartida amb la família amb En família a l'iPhone"
+  promise: "Sense anuncis. Sense subscripció. Sense compte. Paga un cop i és teva."
+
+faq:
+  title: "Preguntes"
+  items:
+    - q: "{app} és gratis?"
+      a: "Baixar {app} i unir-te a la partida d'un amic és gratis. Per començar les teves partides hi ha una única compra de {price}, un sol cop, sense subscripció i sense anuncis."
+    - q: "Els meus amics han de baixar alguna cosa?"
+      a: "No. Escanegen el teu codi amb la càmera del mòbil. A l'iPhone {app} s'obre a l'instant com a App Clip, i a Android s'obre una targeta al navegador. En cap cas cal instal·lar res. Si volen l'app, és gratis."
+    - q: "Poden jugar junts jugadors amb iPhone i amb Android?"
+      a: "Sí. Tothom veu la mateixa targeta en directe, tingui el mòbil que tingui, i qualsevol amb un mòbil i un navegador s'hi pot unir."
+    - q: "Hem d'estar a prop?"
+      a: "Només per unir-vos. Després, les puntuacions de tothom es mantenen sincronitzades per internet, així que podeu anar a forats diferents."
+    - q: "I si no hi ha cobertura al camp?"
+      a: "Continua puntuant. {app} desa cada toc al mòbil i posa tothom al dia quan torna la cobertura."
+    - q: "Funciona per a crazy golf, putt putt i golf d'aventura?"
+      a: "Sí. {app} està fet per a tota mena de minigolf: 9, 18 o 36 forats, o qualsevol nombre fins a 36."
+    - q: "Quants jugadors poden jugar?"
+      a: "Fins a 6 jugadors per partida. Cadascú té el seu color."
+    - q: "Com funciona l'avantatge?"
+      a: "Dona cops de bonificació a un jugador i se li resten aquests cops a cada forat, però mai per sota d'1. És una manera justa que els petits guanyin als grans."
+    - q: "La vaig comprar en un altre dispositiu. Com la recupero?"
+      a: "Obre {app}, ves a Configuració i toca Restaura la compra. És gratis a tots els dispositius amb el mateix compte d'Apple o de Google, i a l'iPhone per a la família amb En família."
+
+cta:
+  title: "La propera ronda la paguem nosaltres"
+  body: "Baixa {app} abans d'arribar al camp. Començar una partida costa deu segons."
+
+footer:
+  privacy: "Privadesa"
+  support: "Ajuda i comentaris"
+  more_by: "Més apps de {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, el logotip d'Apple, iPhone, iPad i Apple Watch són marques comercials d'Apple Inc. App Store és una marca de servei d'Apple Inc. Google Play i el logotip de Google Play són marques comercials de Google LLC."
+
+support:
+  title: "Ajuda i comentaris"
+  meta_description: "Obtén ajuda amb {app}, suggereix una millora o informa d'un problema. Llegim tots els missatges."
+  intro: "T'has encallat, has trobat un error o tens una idea? Envia'ns un missatge i et respondrem, normalment en un dia."
+  form_title: "Envia'ns un missatge"
+  kind_label: "De què es tracta?"
+  kind_question: "Una pregunta"
+  kind_idea: "Una idea per millorar {app}"
+  kind_bug: "Alguna cosa no funciona"
+  message_label: "El teu missatge"
+  message_placeholder: "Explica'ns tot el que vulguis. Si alguna cosa ha fallat, què feies quan ha passat?"
+  email_label: "La teva adreça electrònica"
+  email_hint: "Per poder respondre't. No la farem servir per a res més."
+  send: "Envia el missatge"
+  sending: "S'està enviant…"
+  sent: "Gràcies! El missatge és de camí. Et respondrem aviat."
+  failed: "Ho sentim, no s'ha enviat. Comprova la connexió i torna-ho a provar."
+  too_short: "Escriu una mica més, si us plau."
+  bad_email: "Aquesta adreça electrònica no sembla correcta."
+  in_app_title: "Des de l'app"
+  in_app_body: "A {app}, toca Configuració i després Ajuda i comentaris. S'hi afegeix la versió de l'app, cosa que ens ajuda a resoldre els problemes més de pressa."
+  restore_title: "Restaurar la compra"
+  restore_body: "En un mòbil nou, obre {app}, ves a Configuració i toca Restaura la compra. Comprova que has iniciat la sessió amb el mateix compte d'Apple o de Google amb què la vas comprar."
+  join_title: "Unir-se a una partida"
+  join_body: "Demana a l'amfitrió que toqui Convida i apunta la càmera al codi QR, escriu el codi de 6 lletres a Uneix-te a la partida d'un amic, o simplement obre {app} a prop i espera que hi aparegui la partida."
+
+privacy:
+  title: "Privadesa"
+  meta_description: "Què fa {app} amb la teva informació, en paraules senzilles: molt poca cosa."
+  updated: "Última actualització: {date}"
+  body: |
+    <p class="doc__lede">En resum: {app} no té comptes ni anuncis i mai no et pregunta on ets. Les teves partides viuen al teu dispositiu.</p>
+    <h2>Partides al teu dispositiu</h2>
+    <p>Els noms de les partides, dels jugadors i les puntuacions es desen al mòbil, la tauleta o l'Apple Watch. No surten del dispositiu tret que comparteixis una partida.</p>
+    <h2>Compartir una partida en directe</h2>
+    <p>Quan convides amics, la partida (el seu nom, els noms de pila i les puntuacions, sense cap altra dada) passa per un petit servidor de {app} perquè els dispositius de tothom estiguin sincronitzats. El servidor no té comptes i no guarda res més sobre tu. Una partida s'hi esborra automàticament tres dies després de l'últim canvi.</p>
+    <p>Perquè cada amic conservi el jugador que ha triat, l'app, l'App Clip i la pàgina del navegador també envien un codi aleatori, creat al teu dispositiu la primera vegada i no vinculat a tu. El servidor només en guarda una forma embrollada, dins de la partida, i l'elimina amb la partida.</p>
+    <h2>Partides properes</h2>
+    <p>Per mostrar la teva partida als mòbils propers, {app} fa servir el Bluetooth. Només emet el codi de sis caràcters, i només mentre la invitació és oberta. Mai no fa servir la teva ubicació.</p>
+    <h2>Unir-se sense l'app</h2>
+    <p>Si t'hi uneixes amb l'App Clip a l'iPhone, o al navegador de qualsevol mòbil, no es recull res més enllà de la partida compartida i aquest codi aleatori. El navegador en guarda una còpia al mòbil perquè no es perdi res en recarregar.</p>
+    <p>Una excepció: si alguna cosa falla en una pàgina d'aquest web, envia un informe d'error a Sentry amb l'adreça de la pàgina, l'error i el tipus de navegador, mai noms, puntuacions ni res que t'identifiqui.</p>
+    <h2>Informes d'errors i estadístiques anònimes</h2>
+    <p>L'app completa envia informes d'errors a Sentry perquè puguem corregir-los, i recomptes d'ús anònims a TelemetryDeck (per exemple, quantes partides es comencen). Cap no inclou noms, puntuacions, dades de contacte ni res que t'identifiqui.</p>
+    <h2>Missatges que ens envies</h2>
+    <p>Si ens contactes des de l'app o des d'aquest web, rebem el teu missatge, l'adreça electrònica que ens donis, la versió de l'app i el tipus de dispositiu. Només els fem servir per respondre't.</p>
+    <h2>Compres</h2>
+    <p>Les compres les gestiona Apple o Google. Mai no veiem les teves dades de pagament.</p>
+    <h2>Infants</h2>
+    <p>{app} és apta per a totes les edats i no recull cap informació personal dels infants.</p>
+
+join:
+  title: "Uneix-te a una partida"
+  meta_description: "Uneix-te a la partida de minigolf d'un amic a {app}."
+  heading: "T'han convidat a una partida de minigolf"
+  holes: "{n} forats"
+  with_players: "Amb {names}"
+  app_title: "Prefereixes l'app?"
+  app_body: "Baixa {app} gratis i escriu aquest codi a Uneix-te a la partida d'un amic."
+  copy: "Copia el codi de la partida"
+  copied: "Copiat!"
+  code_label: "Codi de la partida"
+  no_code: "Demana a l'amfitrió que toqui Convida i t'ensenyi el codi."
+
+play:
+  button: "Juga al navegador"
+  button_note: "Res a instal·lar. Funciona en qualsevol mòbil."
+  loading: "Buscant la partida…"
+  not_found: "No hem trobat aquesta partida. Comprova el codi amb l'amfitrió. Les partides s'esborren tres dies després d'acabar."
+  failed: "Ara no podem connectar amb la partida. Comprova la connexió i torna-ho a provar."
+  retry: "Torna-ho a provar"
+  live: "En directe"
+  offline: "Sense connexió: les puntuacions estan desades i se sincronitzaran"
+  standings: "Puntuació fins ara"
+  back: "Torna a puntuar"
+  finished: "L'amfitrió ha acabat aquesta partida."
+  who: "Qui ets?"
+  who_note: "Toca el teu nom o afegeix-te a la partida."
+  your_name: "El teu nom"
+  add: "Afegeix-me"
+  full: "Aquesta partida ja té sis jugadors."
+  watch: "Només porto la puntuació"
+  you: "Tu"
+  playing_as: "Jugues com a {name}"
+  watching: "Portes la puntuació"
+  change: "Canvia"
+  same_title: "{name} ja juga"
+  same_body: "Ets tu?"
+  same_yes: "Sí, sóc jo"
+  cancel: "Cancel·la"
+  taken: "Ocupat"
+  watch_only: "Només miro"
+  watching_only: "Mirant"
+  who_note_own: "Tria el teu nom per apuntar la teva puntuació. Veuràs la de tothom."
+  whos_here: "Qui hi ha"
+  is_online: "En línia"
+  is_offline: "Fora de línia"
+  role_host: "Amfitrió"
+  role_cohost: "Coamfitrió"
+  role_own: "Puntuació pròpia"
+  pick_taken: "{name} ja està triat. Tria un altre nom."
+
+notfound:
+  title: "No s'ha trobat la pàgina"
+  body: "Aquesta ha caigut a l'aigua. Tornem al camp."
+  back: "Torna al primer forat"

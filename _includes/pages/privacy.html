@@ -1,0 +1,7 @@
+{%- include i18n.html -%}
+{%- comment -%} The date is site.privacy_updated in _config.yml; site.js writes it out in the page's language. {%- endcomment -%}
+{%- capture updated -%}<time datetime="{{ site.privacy_updated | date: '%Y-%m-%d' }}" data-local-date>{{ site.privacy_updated | date: '%Y-%m-%d' }}</time>{%- endcapture -%}
+<p class="doc__updated">{{ t.privacy.updated | replace: ph_date, updated }}</p>
+{{ t.privacy.body }}
+<h2>{{ t.support.form_title }}</h2>
+<p><a href="{{ support_url }}">{{ t.footer.support }} →</a></p>

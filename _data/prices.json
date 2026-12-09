@@ -1,0 +1,709 @@
+{
+ "updated": "2026-12-07",
+ "default": {
+  "currency": "USD",
+  "amount": 0.99
+ },
+ "prices": {
+  "AE": {
+   "currency": "AED",
+   "amount": 2.99
+  },
+  "AF": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AI": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AL": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "AT": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "AU": {
+   "currency": "AUD",
+   "amount": 1.99
+  },
+  "AZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BA": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "BB": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BE": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "BF": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BG": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "BH": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BJ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BR": {
+   "currency": "BRL",
+   "amount": 6.9
+  },
+  "BS": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BT": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "BZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CA": {
+   "currency": "CAD",
+   "amount": 0.99
+  },
+  "CD": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CH": {
+   "currency": "CHF",
+   "amount": 1
+  },
+  "CI": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CL": {
+   "currency": "CLP",
+   "amount": 990
+  },
+  "CM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CN": {
+   "currency": "CNY",
+   "amount": 8
+  },
+  "CO": {
+   "currency": "COP",
+   "amount": 3900
+  },
+  "CR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CV": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "CY": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "CZ": {
+   "currency": "CZK",
+   "amount": 29
+  },
+  "DE": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "DK": {
+   "currency": "DKK",
+   "amount": 9
+  },
+  "DM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "DO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "DZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "EC": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "EE": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "EG": {
+   "currency": "EGP",
+   "amount": 59.99
+  },
+  "ES": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "FI": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "FJ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "FM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "FR": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "GA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GB": {
+   "currency": "GBP",
+   "amount": 0.99
+  },
+  "GD": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GE": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GH": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GR": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "GT": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "GY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "HK": {
+   "currency": "HKD",
+   "amount": 8
+  },
+  "HN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "HR": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "HU": {
+   "currency": "HUF",
+   "amount": 499
+  },
+  "ID": {
+   "currency": "IDR",
+   "amount": 19000
+  },
+  "IE": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "IL": {
+   "currency": "ILS",
+   "amount": 2.9
+  },
+  "IN": {
+   "currency": "INR",
+   "amount": 99
+  },
+  "IQ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "IS": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "IT": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "JM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "JO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "JP": {
+   "currency": "JPY",
+   "amount": 150
+  },
+  "KE": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KH": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KR": {
+   "currency": "KRW",
+   "amount": 1100
+  },
+  "KW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "KZ": {
+   "currency": "KZT",
+   "amount": 499
+  },
+  "LA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "LB": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "LC": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "LK": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "LR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "LT": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "LU": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "LV": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "LY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MD": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "ME": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "MG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MK": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "ML": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MS": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MT": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "MU": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MV": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "MX": {
+   "currency": "MXN",
+   "amount": 19
+  },
+  "MY": {
+   "currency": "MYR",
+   "amount": 4.9
+  },
+  "MZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NE": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NG": {
+   "currency": "NGN",
+   "amount": 1500
+  },
+  "NI": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NL": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "NO": {
+   "currency": "NOK",
+   "amount": 9
+  },
+  "NP": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "NZ": {
+   "currency": "NZD",
+   "amount": 1.99
+  },
+  "OM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "PA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "PE": {
+   "currency": "PEN",
+   "amount": 4.9
+  },
+  "PG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "PH": {
+   "currency": "PHP",
+   "amount": 49
+  },
+  "PK": {
+   "currency": "PKR",
+   "amount": 300
+  },
+  "PL": {
+   "currency": "PLN",
+   "amount": 4.99
+  },
+  "PT": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "PW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "PY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "QA": {
+   "currency": "QAR",
+   "amount": 2.99
+  },
+  "RO": {
+   "currency": "RON",
+   "amount": 4.99
+  },
+  "RS": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "RU": {
+   "currency": "RUB",
+   "amount": 99
+  },
+  "RW": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SA": {
+   "currency": "SAR",
+   "amount": 4.99
+  },
+  "SB": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SC": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SE": {
+   "currency": "SEK",
+   "amount": 9
+  },
+  "SG": {
+   "currency": "SGD",
+   "amount": 0.98
+  },
+  "SI": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "SK": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "SL": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SR": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "ST": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SV": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "SZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TC": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TD": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TH": {
+   "currency": "THB",
+   "amount": 29
+  },
+  "TJ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TN": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TO": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TR": {
+   "currency": "TRY",
+   "amount": 59.99
+  },
+  "TT": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "TW": {
+   "currency": "TWD",
+   "amount": 30
+  },
+  "TZ": {
+   "currency": "TZS",
+   "amount": 2900
+  },
+  "UA": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "UG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "US": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "UY": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "UZ": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "VC": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "VE": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "VG": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "VN": {
+   "currency": "VND",
+   "amount": 29000
+  },
+  "VU": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "XK": {
+   "currency": "EUR",
+   "amount": 0.99
+  },
+  "YE": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "ZA": {
+   "currency": "ZAR",
+   "amount": 19.99
+  },
+  "ZM": {
+   "currency": "USD",
+   "amount": 0.99
+  },
+  "ZW": {
+   "currency": "USD",
+   "amount": 0.99
+  }
+ }
+}

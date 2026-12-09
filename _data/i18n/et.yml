@@ -1,0 +1,257 @@
+meta:
+  locale: et_EE
+  title: "{app}: minigolfi tulemuskaart iPhone'ile, Androidile ja Apple Watchile"
+  description: "Pea minigolfis arvet ilma pliiatsita. Suured sõbralikud nupud, kuni 6 mängijat, sõbrad liituvad koodi skannimisega mis tahes telefonist, tulemused Apple Watchis ja lõpus jagatav tulemuskaart."
+  og_title: "{app}: minigolfi tulemuskaart"
+  og_description: "Puuduta, et lugeda, skanni, et liituda, jaga võitjat. Kõige lihtsam minigolfi tulemuskaart iPhone'ile, Androidile, iPadile ja Apple Watchile."
+  og_image_alt: "{app}i tulemuskaart telefonis koos naeratava golfipalliga"
+
+nav:
+  skip: "Mine sisu juurde"
+  home: "{app} avaleht"
+  sections: "Jaotised"
+  play: "Proovi"
+  friends: "Mängige koos"
+  features: "Funktsioonid"
+  pricing: "Hind"
+  faq: "Küsimused"
+  get: "Hangi {app}"
+
+store:
+  badge_alt: "Laadi alla App Store'ist"
+  play_badge_alt: "Hangi see Google Playst"
+  platform: "iPhone, iPad, Apple Watch ja Android"
+  language: "Keel"
+
+hero:
+  eyebrow: "Minigolf · Crazy golf · Putt putt"
+  tagline: "Puuduta. Lööga. Võida."
+  lede: "Minigolfi tulemuskaart, mis on kiirem kui väike pliiats. Suured sõbralikud nupud, kõigi tulemused ühes kohas ja võitja, kellele kaasa elada."
+  free_note: "Allalaadimine ja liitumine on tasuta. {price} ühe korra, et oma mänge korraldada."
+  scroll: "Proovi"
+
+demo:
+  eyebrow: "Proovi siinsamas"
+  title: "Mängi paar rada"
+  intro: "See on päris {app}i tulemuskaart. Puuduta iga mängija juures plussi ja miinust ning liigu järgmisele rajale."
+  hole: "Rada"
+  of: "/"
+  par: "Par"
+  next: "Järgmine rada"
+  prev: "Eelmine rada"
+  finish: "Vaata tulemusi"
+  more: "Üks löök juurde: {name}"
+  fewer: "Üks löök vähem: {name}"
+  leader: "{name} on eespool"
+  tie: "Tipus on viik"
+  winner: "{name} võitis!"
+  tie_winner: "Viik!"
+  hole_in_one: "Ühe löögiga!"
+  score_total: "Kokku"
+  score_under: "{n} alla"
+  score_over: "{n} üle"
+  score_even: "täpselt"
+  again: "Mängi uuesti"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Äpis jagaksid nüüd selle tulemuskaardi grupivestlusse."
+
+friends:
+  eyebrow: "Mängige koos"
+  title: "Sõbrad liituvad sekunditega"
+  intro: "Üks inimene alustab mängu. Kõik teised saavad oma telefonis või kellas tulemusi märkida ja kellelgi pole kontot vaja."
+  step1_title: "Näita koodi"
+  step1_body: "Puuduta Kutsu ja {app} näitab koodi ja QR-koodi. Lähedal olevad telefonid näevad su mängu ise."
+  step2_title: "Sõbrad skannivad"
+  step2_body: "Nad suunavad telefoni kaamera koodile. iPhone'is avaneb {app} kohe ja Androidis märgivad nad tulemusi otse brauseris. Midagi pole vaja paigaldada ja liitumine on alati tasuta."
+  step3_title: "Kõik märgivad"
+  step3_body: "Igaüks saab tulemuse sisestada ja kõik näevad seda kohe, isegi kui olete eri radadel."
+  note: "Otsemängud käivad läbi väikese {app}i serveri, mis näeb ainult eesnimesid ja tulemusi ning unustab need paar päeva pärast mängu."
+
+features:
+  eyebrow: "Kõik vajalik"
+  title: "Väike äpp, palju mõtet"
+  items:
+    - icon: tap
+      title: "Ei mingit trükkimist"
+      body: "Suured pluss- ja miinusnupud või puuduta numbrit ja vali rattalt. Ideaalne, kui kepp on teises käes."
+    - icon: cap
+      title: "Löökide piirang"
+      body: "Enamikul radadel on piiriks 6 või 9 lööki. {app} näitab 9+ ja liigub edasi, ning piirangut saab muuta või välja lülitada."
+    - icon: kids
+      title: "Händikäp lastele"
+      body: "Anna noorematele mängijatele igal rajal üks-kaks boonuslööki, et kõigil oleks võiduvõimalus."
+    - icon: flag
+      title: "Par, kui soovid"
+      body: "Lülita par sisse ja vaata, kes on all või üle. Üks par kõigile radadele või muuda iga rada eraldi."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Märgi tulemusi randmelt ja jäta telefon taskusse. Keera Digital Crowni, et rada vahetada."
+    - icon: ipad
+      title: "Suur tabel tahvelarvutis"
+      body: "Pane iPad või Androidi tahvel leti peale ja näe kõiki tulemusi kõigil radadel korraga."
+    - icon: share
+      title: "Jaga võitjat"
+      body: "Lõpus teeb {app} ereda tulemuskaardi pildi, auhindadega nagu Ace Machine ja Hot Streak, valmis grupivestluseks."
+    - icon: history
+      title: "Iga mäng säilib"
+      body: "Varasemad mängud jäävad su telefoni. Paranda tulemust pärast mängu või alusta revanši samade mängijatega."
+    - icon: lock
+      title: "Privaatne algusest peale"
+      body: "Pole kontot, registreerumist, reklaame ega asukohta. Su mängud jäävad su seadmesse."
+
+pricing:
+  eyebrow: "Lihtne hind"
+  title: "Kaasa mängida on tasuta. {price} korraldamiseks."
+  free_title: "Tasuta"
+  free_price: "$0"
+  free_items:
+    - "Liitu iga sõbra mänguga"
+    - "Märgi tulemusi iPhone'is, Androidis, iPadis ja Apple Watchis"
+    - "Hoia ja jaga oma tulemusi"
+  host_title: "Korralda oma mänge"
+  host_price: "{price} ühe korra"
+  host_items:
+    - "Alusta nii palju mänge kui tahad, igaveseks"
+    - "Kutsu sõbrad tasuta kaasa mängima"
+    - "Jagatud perega Pere jagamise kaudu iPhone'is"
+  promise: "Pole reklaame. Pole tellimust. Pole kontot. Maksa korra ja see on sinu."
+
+faq:
+  title: "Küsimused"
+  items:
+    - q: "Kas {app} on tasuta?"
+      a: "{app}i allalaadimine ja sõbra mänguga liitumine on tasuta. Oma mängude alustamiseks on üks {price} ost, ühe korra, ilma tellimuse ja reklaamideta."
+    - q: "Kas mu sõbrad peavad midagi alla laadima?"
+      a: "Ei. Nad skannivad su koodi telefoni kaameraga. iPhone'is avaneb {app} kohe App Clipina ja Androidis avaneb tulemuskaart brauseris. Kummalgi juhul pole vaja midagi paigaldada. Kui nad äppi tahavad, on see tasuta."
+    - q: "Kas iPhone'i ja Androidi mängijad saavad koos mängida?"
+      a: "Jah. Kõik näevad sama tulemuskaarti reaalajas, ükskõik mis telefon neil on, ja liituda saab igaüks, kellel on telefon ja brauser."
+    - q: "Kas peame koos püsima?"
+      a: "Ainult liitumiseks. Pärast seda püsivad kõigi tulemused interneti kaudu sünkroonis, nii et võite minna eri radadele."
+    - q: "Mis siis, kui rajal pole levi?"
+      a: "Jätka märkimist. {app} salvestab iga puudutuse su telefoni ja viib kõik ajakohaseks, kui levi tagasi tuleb."
+    - q: "Kas see sobib crazy golfi, putt putti ja seiklusgolfi jaoks?"
+      a: "Jah. {app} on tehtud igat sorti minigolfi jaoks: 9, 18 või 36 rada või mis tahes arv kuni 36."
+    - q: "Mitu mängijat saab mängida?"
+      a: "Kuni 6 mängijat mängus. Igaühel on oma värv."
+    - q: "Kuidas händikäp töötab?"
+      a: "Anna mängijale boonuslööke ja nii palju lahutatakse tema tulemusest igal rajal, kuid mitte kunagi alla 1. Õiglane viis, kuidas pisikesed suuri võita saavad."
+    - q: "Ostsin selle teises seadmes. Kuidas see tagasi saada?"
+      a: "Ava {app}, mine Seadetesse ja puuduta Taasta ost. See on tasuta igas seadmes sama Apple'i konto või Google'i kontoga ning iPhone'is ka perele Pere jagamise kaudu."
+
+cta:
+  title: "Järgmine ring on meie kulul"
+  body: "Laadi {app} alla enne rajale jõudmist. Mängu alustamine võtab kümme sekundit."
+
+footer:
+  privacy: "Privaatsus"
+  support: "Abi ja tagasiside"
+  more_by: "Veel äppe arendajalt {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple'i logo, iPhone, iPad ja Apple Watch on Apple Inc. kaubamärgid. App Store on Apple Inc. teenusemärk. Google Play ja Google Play logo on Google LLC kaubamärgid."
+
+support:
+  title: "Abi ja tagasiside"
+  meta_description: "Saa {app}iga abi, soovita parendust või teata probleemist. Loeme iga sõnumit."
+  intro: "Jäid hätta, leidsid vea või on idee? Saada meile sõnum ja vastame, tavaliselt päeva jooksul."
+  form_title: "Saada meile sõnum"
+  kind_label: "Millest jutt?"
+  kind_question: "Küsimus"
+  kind_idea: "Idee, kuidas {app}i paremaks teha"
+  kind_bug: "Midagi ei tööta"
+  message_label: "Sinu sõnum"
+  message_placeholder: "Räägi nii palju kui tahad. Kui midagi läks valesti, mida sa parasjagu tegid?"
+  email_label: "Sinu e-posti aadress"
+  email_hint: "Et saaksime vastata. Me ei kasuta seda millekski muuks."
+  send: "Saada sõnum"
+  sending: "Saadan…"
+  sent: "Aitäh! Sõnum on teel. Vastame peagi."
+  failed: "Vabandust, saatmine ebaõnnestus. Kontrolli ühendust ja proovi uuesti."
+  too_short: "Palun kirjuta veidi rohkem."
+  bad_email: "See e-posti aadress ei tundu päris õige."
+  in_app_title: "Äpist"
+  in_app_body: "Puuduta {app}is Seaded ja siis Abi ja tagasiside. Äpi versioon lisatakse automaatselt, mis aitab meil probleeme kiiremini parandada."
+  restore_title: "Ostu taastamine"
+  restore_body: "Ava uues telefonis {app}, mine Seadetesse ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i konto või Google'i kontoga, millega ostsid."
+  join_title: "Mänguga liitumine"
+  join_body: "Palu korraldajal puudutada Kutsu, suuna kaamera QR-koodile, sisesta 6-täheline kood jaotises Liitu sõbra mänguga või ava lihtsalt {app} lähedal ja oota, kuni mäng ilmub."
+
+privacy:
+  title: "Privaatsus"
+  meta_description: "Mida {app} sinu andmetega teeb, lihtsate sõnadega: väga vähe."
+  updated: "Viimati uuendatud {date}"
+  body: |
+    <p class="doc__lede">Lühidalt: {app}is pole kontosid ega reklaame ja see ei küsi kunagi, kus sa oled. Su mängud elavad su seadmes.</p>
+    <h2>Mängud sinu seadmes</h2>
+    <p>Mängude nimed, mängijate nimed ja tulemused salvestatakse su telefoni, tahvelarvutisse või Apple Watchi. Need ei lahku su seadmest, kui sa mängu ei jaga.</p>
+    <h2>Otsemängu jagamine</h2>
+    <p>Kui kutsud sõpru, liigub mäng (selle nimi, eesnimed ja tulemused, ilma muude andmeteta) läbi väikese {app}i serveri, et kõigi seadmed oleksid sünkroonis. Serveril pole kontosid ja see ei hoia sinu kohta midagi muud. Mäng kustutatakse sealt automaatselt kolm päeva pärast viimast muudatust.</p>
+    <p>Et iga sõber säilitaks mängija, kelle ta valis, saadavad rakendus, App Clip ja brauseri leht ka juhusliku koodi, mis tehakse sinu seadmes esimesel korral ja mis pole sinuga seotud. Server hoiab sellest ainult segatud kuju, mängu sees, ja kustutab selle koos mänguga.</p>
+    <h2>Lähedal olevad mängud</h2>
+    <p>Et näidata su mängu lähedal olevatele telefonidele, kasutab {app} Bluetoothi. See edastab ainult kuuemärgilist liitumiskoodi ja ainult siis, kui kutse on avatud. See ei kasuta kunagi su asukohta.</p>
+    <h2>Liitumine ilma äpita</h2>
+    <p>Kui liitud iPhone'is App Clipiga või mis tahes telefoni brauseris, ei koguta midagi peale jagatud mängu enda ja selle juhuliku koodi. Brauser hoiab mängu koopiat su telefonis, et uuesti laadimisel midagi ei kaoks.</p>
+    <p>Üks erand: kui selle veebisaidi lehel midagi valesti läheb, saadab see Sentryle veateate lehe aadressi, vea ja sinu brauseri tüübiga, mitte kunagi nimesid, punkte ega midagi, mis sind tuvastaks.</p>
+    <h2>Krahhiaruanded ja anonüümne statistika</h2>
+    <p>Täisäpp saadab krahhiaruanded Sentryle, et saaksime vigu parandada, ja anonüümsed kasutusloendurid TelemetryDeckile (näiteks mitu mängu alustatakse). Kumbki ei sisalda nimesid, tulemusi, kontaktandmeid ega midagi, mis sind tuvastaks.</p>
+    <h2>Sõnumid, mida meile saadad</h2>
+    <p>Kui võtad meiega ühendust äpist või sellelt veebilehelt, saame su sõnumi, antud e-posti aadressi ning äpi versiooni ja seadme tüübi. Kasutame neid ainult sulle vastamiseks.</p>
+    <h2>Ostud</h2>
+    <p>Oste haldab Apple või Google. Me ei näe kunagi su makseandmeid.</p>
+    <h2>Lapsed</h2>
+    <p>{app} sobib igas vanuses inimestele ega kogu lastelt isikuandmeid.</p>
+
+join:
+  title: "Liitu mänguga"
+  meta_description: "Liitu sõbra {app}i minigolfimänguga."
+  heading: "Sind on kutsutud minigolfi mängima"
+  holes: "Rajad: {n}"
+  with_players: "Mängivad {names}"
+  app_title: "Eelistad äppi?"
+  app_body: "Laadi {app} tasuta ja sisesta see kood jaotises Liitu sõbra mänguga."
+  copy: "Kopeeri mängukood"
+  copied: "Kopeeritud!"
+  code_label: "Mängu kood"
+  no_code: "Palu korraldajal puudutada Kutsu ja näidata sulle oma koodi."
+
+play:
+  button: "Mängi brauseris"
+  button_note: "Midagi pole vaja paigaldada. Töötab igas telefonis."
+  loading: "Otsin mängu…"
+  not_found: "Me ei leidnud seda mängu. Kontrolli koodi korraldajalt. Mängud kustutatakse kolm päeva pärast lõppu."
+  failed: "Praegu ei saa mänguga ühendust. Kontrolli ühendust ja proovi uuesti."
+  retry: "Proovi uuesti"
+  live: "Otse"
+  offline: "Võrguühenduseta: tulemused on salvestatud ja sünkroonitakse"
+  standings: "Seis praeguseks"
+  back: "Tagasi märkima"
+  finished: "Korraldaja on mängu lõpetanud."
+  who: "Kes sa oled?"
+  who_note: "Puuduta oma nime või lisa end mängu."
+  your_name: "Sinu nimi"
+  add: "Lisa mind"
+  full: "Selles mängus on juba kuus mängijat."
+  watch: "Ma ainult pean arvet"
+  you: "Sina"
+  playing_as: "Mängid kui {name}"
+  watching: "Pead arvet"
+  change: "Muuda"
+  same_title: "{name} juba mängib"
+  same_body: "Kas see oled sina?"
+  same_yes: "Jah, see olen mina"
+  cancel: "Tühista"
+  taken: "Võetud"
+  watch_only: "Ma ainult vaatan"
+  watching_only: "Vaatab"
+  who_note_own: "Vali oma nimi, et oma tulemust pidada. Näed kõigi tulemusi."
+  whos_here: "Kes on kohal"
+  is_online: "Võrgus"
+  is_offline: "Võrguühenduseta"
+  role_host: "Võõrustaja"
+  role_cohost: "Kaasvõõrustaja"
+  role_own: "Oma tulemus"
+  pick_taken: "{name} on juba valitud. Vali teine nimi."
+
+notfound:
+  title: "Lehte ei leitud"
+  body: "See kukkus vette. Viime su tagasi rajale."
+  back: "Tagasi esimesele rajale"

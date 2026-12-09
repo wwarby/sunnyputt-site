@@ -1,0 +1,261 @@
+# English, the source for every other language. Placeholders swapped at build time:
+#   {app} product name, {price} host unlock price, {year}, {developer}, {support_url}, {date}
+# Keep the keys identical in every language file.
+
+meta:
+  locale: en_GB
+  title: "{app}: the mini golf scorecard for iPhone, Android and Apple Watch"
+  description: "Keep score at mini golf and crazy golf without the pencil. Big friendly buttons, up to 6 players, friends join by scanning a code on any phone, scores on Apple Watch, and a scorecard to share when you're done."
+  og_title: "{app}: the mini golf scorecard"
+  og_description: "Tap to score, scan to join, share the winner. The simplest mini golf scorecard for iPhone, Android, iPad and Apple Watch."
+  og_image_alt: "The {app} scorecard on a phone, with a smiling golf ball"
+
+nav:
+  skip: "Skip to content"
+  home: "{app} home"
+  sections: "Sections"
+  play: "Try it"
+  friends: "Play together"
+  features: "Features"
+  pricing: "Price"
+  faq: "Questions"
+  get: "Get {app}"
+
+store:
+  badge_alt: "Download on the App Store"
+  play_badge_alt: "Get it on Google Play"
+  platform: "iPhone, iPad, Apple Watch and Android"
+  language: "Language"
+
+hero:
+  eyebrow: "Mini golf · Crazy golf · Putt putt"
+  tagline: "Tap. Putt. Win."
+  lede: "The mini golf scorecard that's quicker than the little pencil. Big friendly buttons, everyone's scores in one place, and a winner worth cheering for."
+  free_note: "Free to download and join. {price} once to host your own games."
+  scroll: "Try it"
+
+demo:
+  eyebrow: "Try it right here"
+  title: "Score a few holes"
+  intro: "This is the real {app} scorecard. Tap plus and minus for each player, then move to the next hole."
+  hole: "Hole"
+  of: "of"
+  par: "Par"
+  next: "Next hole"
+  prev: "Previous hole"
+  finish: "See the results"
+  more: "One more stroke for {name}"
+  fewer: "One fewer stroke for {name}"
+  leader: "{name} is winning"
+  tie: "It's a tie at the top"
+  winner: "{name} wins!"
+  tie_winner: "It's a tie!"
+  hole_in_one: "Hole in one!"
+  score_total: "Total"
+  score_under: "{n} under"
+  score_over: "{n} over"
+  score_even: "even"
+  again: "Play again"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "In the app you'd now share this scorecard to the group chat."
+
+friends:
+  eyebrow: "Play together"
+  title: "Friends join in seconds"
+  intro: "One person starts the game. Everyone else can help keep score on their own phone or watch, and nobody needs an account."
+  step1_title: "Show the code"
+  step1_body: "Tap Invite and {app} shows a code and a QR code. Phones nearby see your game pop up by itself."
+  step2_title: "Friends scan it"
+  step2_body: "They point their phone camera at the code. On iPhone {app} opens instantly, and on Android they can score straight from the browser. Nothing to install, and joining is always free."
+  step3_title: "Everyone scores"
+  step3_body: "Anyone can tap in a score and everyone sees it straight away, even after you've wandered to different holes."
+  note: "Live games pass through a tiny {app} server that only sees first names and scores, and forgets them a few days after the game."
+
+features:
+  eyebrow: "Everything you need"
+  title: "Small app, lots of thought"
+  items:
+    - icon: tap
+      title: "No typing, ever"
+      body: "Big plus and minus buttons, or tap the number to pick from a wheel. Perfect with a putter in your other hand."
+    - icon: cap
+      title: "A stroke limit"
+      body: "Most courses stop at 6 or 9 shots a hole. {app} shows 9+ and moves on, and you can change or switch off the limit."
+    - icon: kids
+      title: "Handicaps for kids"
+      body: "Give younger players a bonus stroke or two on every hole, so everyone has a chance to win."
+    - icon: flag
+      title: "Par if you like"
+      body: "Switch par on to see who's under or over. One par for every hole, or change any hole on its own."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Keep score from your wrist and leave your phone in your pocket. Turn the Digital Crown to change holes."
+    - icon: ipad
+      title: "Big table on tablets"
+      body: "Prop an iPad or Android tablet up at the clubhouse and see every score for every hole at once."
+    - icon: share
+      title: "Share the winner"
+      body: "Finish and {app} makes a bright scorecard picture, with awards like Ace Machine and Hot Streak, ready for the group chat."
+    - icon: history
+      title: "Every game kept"
+      body: "Past games stay on your phone. Fix a score after you've finished, or start a rematch with the same players."
+    - icon: lock
+      title: "Private by design"
+      body: "No account, no sign up, no ads and no location. Your games stay on your device."
+
+pricing:
+  eyebrow: "Simple price"
+  title: "Free to play along. {price} to host."
+  free_title: "Free"
+  free_price: "$0"
+  free_items:
+    - "Join any friend's game"
+    - "Score on iPhone, Android, iPad and Apple Watch"
+    - "Keep and share your results"
+  host_title: "Host your own games"
+  host_price: "{price} once"
+  host_items:
+    - "Start as many games as you like, forever"
+    - "Invite friends to play along for free"
+    - "Shared with your family through Family Sharing on iPhone"
+  promise: "No ads. No subscription. No account. Pay once and it's yours."
+
+faq:
+  title: "Questions"
+  items:
+    - q: "Is {app} free?"
+      a: "Downloading {app} and joining a friend's game is free. To start your own games, there's a single {price} purchase, once, with no subscription and no ads."
+    - q: "Do my friends need to download anything?"
+      a: "No. They scan your code with their phone camera. On iPhone {app} opens instantly as an App Clip, and on Android it opens a scorecard in the browser. Nothing to install either way. If they'd like the app, it's a free download."
+    - q: "Can iPhone and Android players share a game?"
+      a: "Yes. Everyone sees the same scorecard live, whatever phone they have, and anyone with a phone and a browser can join."
+    - q: "Do we need to stay close together?"
+      a: "Only to join. After that, everyone's scores keep in step over the internet, so you can wander off to different holes."
+    - q: "What if there's no signal on the course?"
+      a: "Keep scoring. {app} saves every tap on your phone and catches everyone up when the signal comes back."
+    - q: "Does it work for crazy golf, putt putt and adventure golf?"
+      a: "Yes. {app} is made for every kind of mini golf: 9, 18 or 36 holes, or any number up to 36."
+    - q: "How many players can play?"
+      a: "Up to 6 players in a game. Everyone gets their own colour."
+    - q: "How do handicaps work?"
+      a: "Give a player bonus strokes and that many come off their score on every hole, though never below 1. It's a fair way for little ones to beat the grown-ups."
+    - q: "I bought it on another device. How do I get it back?"
+      a: "Open {app}, go to Settings and tap Restore purchase. It's free on every device that uses the same Apple Account or Google account, and on iPhone for your family with Family Sharing."
+
+cta:
+  title: "Your next round is on us"
+  body: "Download {app} before you get to the course. It takes ten seconds to start a game."
+
+footer:
+  privacy: "Privacy"
+  support: "Help and feedback"
+  more_by: "More apps by {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, the Apple logo, iPhone, iPad and Apple Watch are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC."
+
+support:
+  title: "Help and feedback"
+  meta_description: "Get help with {app}, suggest an improvement or report a problem. We read every message."
+  intro: "Stuck, spotted a bug or have an idea? Send us a message and we'll get back to you, usually within a day."
+  form_title: "Send us a message"
+  kind_label: "What's it about?"
+  kind_question: "A question"
+  kind_idea: "An idea to make {app} better"
+  kind_bug: "Something isn't working"
+  message_label: "Your message"
+  message_placeholder: "Tell us as much as you like. If something went wrong, what were you doing when it happened?"
+  email_label: "Your email address"
+  email_hint: "So we can reply. We won't use it for anything else."
+  send: "Send message"
+  sending: "Sending…"
+  sent: "Thanks! Your message is on its way. We'll reply soon."
+  failed: "Sorry, that didn't send. Check your connection and try again."
+  too_short: "Please write a little more."
+  bad_email: "That email address doesn't look quite right."
+  in_app_title: "From the app"
+  in_app_body: "In {app}, tap Settings, then Help and feedback. Your app version is added for you, which helps us fix problems faster."
+  restore_title: "Restoring your purchase"
+  restore_body: "On a new phone, open {app}, go to Settings and tap Restore purchase. Make sure you're signed in with the same Apple Account or Google account you bought it with."
+  join_title: "Joining a game"
+  join_body: "Ask the host to tap Invite, then point your camera at the QR code, type the 6 letter code under Join a friend's game, or just open {app} nearby and wait for their game to appear."
+
+privacy:
+  title: "Privacy"
+  meta_description: "What {app} does with your information, in plain words: very little."
+  updated: "Last updated {date}"
+  body: |
+    <p class="doc__lede">The short version: {app} has no accounts, no ads and never asks where you are. Your games live on your device.</p>
+    <h2>Games on your device</h2>
+    <p>Game names, player names and scores are saved on your phone, tablet or Apple Watch. They don't leave your device unless you share a game.</p>
+    <h2>Sharing a live game</h2>
+    <p>When you invite friends, the game (its name, first names and scores, with no other details) passes through a small {app} server so everyone's devices stay in step. The server has no accounts and keeps nothing else about you. A game is deleted from it automatically three days after its last change.</p>
+    <p>So that each friend keeps the player they picked, the app, the App Clip and the browser page also send a random code, made on your device the first time and not linked to you. The server keeps only a scrambled form of it, inside the game, and deletes it with the game.</p>
+    <h2>Nearby games</h2>
+    <p>To show your game to phones close by, {app} uses Bluetooth. It broadcasts only the six-character join code, and only while the invite is open. It never uses your location.</p>
+    <h2>Joining without the app</h2>
+    <p>If you join with the App Clip on iPhone, or in your browser on any phone, nothing is collected beyond the shared game and that random code. The browser keeps a copy of the game on your phone so a reload loses nothing.</p>
+    <p>One exception: if a page on this website goes wrong, it sends an error report to Sentry with the page address, the error and your browser type, never names, scores or anything that identifies you.</p>
+    <h2>Crash reports and anonymous statistics</h2>
+    <p>The full app sends crash reports to Sentry so we can fix bugs, and anonymous usage counts to TelemetryDeck (for example, how many games are started). Neither includes names, scores, contact details or anything that identifies you.</p>
+    <h2>Messages you send us</h2>
+    <p>If you contact us from the app or this website, we receive your message, the email address you give us, and your app version and device type. We use them only to answer you.</p>
+    <h2>Purchases</h2>
+    <p>Purchases are handled by Apple or Google. We never see your payment details.</p>
+    <h2>Children</h2>
+    <p>{app} is suitable for all ages and collects no personal information from children.</p>
+
+join:
+  title: "Join a game"
+  meta_description: "Join a friend's {app} mini golf game."
+  heading: "You're invited to a game of mini golf"
+  holes: "{n} holes"
+  with_players: "With {names}"
+  app_title: "Rather use the app?"
+  app_body: "Get {app} free, then type in this code under Join a friend's game."
+  copy: "Copy the game code"
+  copied: "Copied!"
+  code_label: "Game code"
+  no_code: "Ask the host to tap Invite and show you their code."
+
+play:
+  button: "Play in your browser"
+  button_note: "Nothing to install. Works on any phone."
+  loading: "Finding the game…"
+  not_found: "We couldn't find that game. Check the code with the host. Games are cleared three days after they finish."
+  failed: "We can't reach the game right now. Check your connection and try again."
+  retry: "Try again"
+  live: "Live"
+  offline: "Offline: scores are saved and will sync"
+  standings: "Scores so far"
+  back: "Back to scoring"
+  finished: "The host has finished this game."
+  who: "Who are you?"
+  who_note: "Tap your name, or add yourself to the game."
+  your_name: "Your name"
+  add: "Add me"
+  full: "This game already has six players."
+  watch: "I'm just keeping score"
+  you: "You"
+  playing_as: "Playing as {name}"
+  watching: "Keeping score"
+  change: "Change"
+  same_title: "{name} is already playing"
+  same_body: "Is that you?"
+  same_yes: "Yes, that's me"
+  cancel: "Cancel"
+  taken: "Taken"
+  watch_only: "I'm just watching"
+  watching_only: "Watching"
+  who_note_own: "Pick your name to keep your own score. You'll see everyone's."
+  whos_here: "Who's here"
+  is_online: "Online"
+  is_offline: "Offline"
+  role_host: "Host"
+  role_cohost: "Co-host"
+  role_own: "Own score"
+  pick_taken: "Someone else already picked {name}. Pick another name."
+
+notfound:
+  title: "Page not found"
+  body: "That one went in the water. Let's get you back on the course."
+  back: "Back to the first hole"

@@ -1,0 +1,53 @@
+{%- comment -%}
+  First visit to an English page: if the browser prefers another language the
+  site has, go to that page in that language. Choosing from the language menu
+  is remembered and always wins. Search engine crawlers are left alone, so each
+  language's pages are indexed at their own address. The join page keeps its
+  ?c=CODE, so an invite opens in the friend's own language.
+{%- endcomment -%}
+{%- assign enabled_langs = site.data.languages | where: "enabled", true -%}
+<script>
+(function () {
+  try {
+    var langs = {{ enabled_langs | map: "code" | jsonify }}, slugs = {{ enabled_langs | map: "slug" | jsonify }};
+    var here = {{ page.lang | jsonify }}, suffix = {{ page.path_suffix | jsonify }};
+    if (/bot|crawl|spider|slurp|preview|facebookexternalhit|embedly|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = localStorage.getItem('lang');
+    if (saved && saved === here) return;
+    function pick(tag) {
+      tag = String(tag || '').toLowerCase().replace('_', '-');
+      var p = tag.split('-'), base = p[0], region = p[1] || '';
+      var alias = {
+        'zh-cn': 'zh-Hans', 'zh-sg': 'zh-Hans', 'zh-hans': 'zh-Hans', 'zh-my': 'zh-Hans',
+        'zh-tw': 'zh-Hant', 'zh-hant': 'zh-Hant', 'zh-hk': 'zh-HK', 'zh-mo': 'zh-HK',
+        'pt-pt': 'pt-PT', 'pt-ao': 'pt-PT', 'pt-mz': 'pt-PT', 'fr-ca': 'fr-CA',
+        'es-es': 'es', 'nb': 'no', 'nn': 'no', 'no': 'no', 'iw': 'he', 'in': 'id'
+      };
+      var want = alias[tag] || alias[base];
+      // Script and region subtags can come in either order (zh-Hant-HK, zh-HK): Hong Kong and Macau get zh-HK unless they ask for Simplified.
+      if (base === 'zh' && p.indexOf('hans') < 0 && (p.indexOf('hk') > 0 || p.indexOf('mo') > 0)) want = 'zh-HK';
+      if (!want) {
+        if (base === 'zh') want = /hant|tw/.test(tag) ? 'zh-Hant' : 'zh-Hans';
+        else if (base === 'pt') want = 'pt-BR';
+        else if (base === 'es') want = region && region !== 'es' ? 'es-419' : 'es';
+        else if (base === 'fr') want = 'fr';
+        else want = base;
+      }
+      return langs.indexOf(want) >= 0 ? want : null;
+    }
+    var target = saved && langs.indexOf(saved) >= 0 ? saved : null;
+    if (!target) {
+      if (here !== {{ site.default_lang | jsonify }}) return;
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+      for (var i = 0; i < prefs.length && !target; i++) {
+        if (/^en\b/i.test(prefs[i])) return;
+        target = pick(prefs[i]);
+      }
+    }
+    if (target && target !== here) {
+      var slug = slugs[langs.indexOf(target)];
+      location.replace((slug ? '/' + slug : '') + '/' + suffix + location.search + location.hash);
+    }
+  } catch (e) { /* stay on this page */ }
+})();
+</script>

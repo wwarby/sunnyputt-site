@@ -1,0 +1,257 @@
+meta:
+  locale: is_IS
+  title: "{app}: skorkort fyrir mínígolf á iPhone, Android og Apple Watch"
+  description: "Haltu skori í mínígolfi án blýants. Stórir og vinalegir hnappar, allt að 6 leikmenn, vinir taka þátt með því að skanna kóða með hvaða síma sem er, skor á Apple Watch og skorkort til að deila í lokin."
+  og_title: "{app}: skorkort fyrir mínígolf"
+  og_description: "Ýttu til að skrá, skannaðu til að vera með, deildu sigurvegaranum. Einfaldasta skorkortið fyrir mínígolf á iPhone, Android, iPad og Apple Watch."
+  og_image_alt: "{app}-skorkortið í síma, með brosandi golfbolta"
+
+nav:
+  skip: "Fara í efni"
+  home: "Forsíða {app}"
+  sections: "Hlutar"
+  play: "Prófaðu"
+  friends: "Spilið saman"
+  features: "Eiginleikar"
+  pricing: "Verð"
+  faq: "Spurningar"
+  get: "Fáðu {app}"
+
+store:
+  badge_alt: "Sækja í App Store"
+  play_badge_alt: "Fáðu það á Google Play"
+  platform: "iPhone, iPad, Apple Watch og Android"
+  language: "Tungumál"
+
+hero:
+  eyebrow: "Mínígolf · Crazy golf · Putt putt"
+  tagline: "Ýttu. Púttaðu. Vinndu."
+  lede: "Skorkortið fyrir mínígolf sem er fljótlegra en litli blýanturinn. Stórir vinalegir hnappar, skor allra á einum stað og sigurvegari sem vert er að fagna."
+  free_note: "Ókeypis að sækja og vera með. {price} einu sinni til að halda eigin leiki."
+  scroll: "Prófaðu"
+
+demo:
+  eyebrow: "Prófaðu hér"
+  title: "Skráðu nokkrar holur"
+  intro: "Þetta er hið raunverulega {app}-skorkort. Ýttu á plús og mínus fyrir hvern leikmann og farðu svo á næstu holu."
+  hole: "Hola"
+  of: "af"
+  par: "Par"
+  next: "Næsta hola"
+  prev: "Fyrri hola"
+  finish: "Sjá úrslit"
+  more: "Eitt högg í viðbót fyrir {name}"
+  fewer: "Einu höggi færra fyrir {name}"
+  leader: "{name} er í forystu"
+  tie: "Jafnt á toppnum"
+  winner: "{name} vinnur!"
+  tie_winner: "Jafntefli!"
+  hole_in_one: "Hola í höggi!"
+  score_total: "Samtals"
+  score_under: "{n} undir"
+  score_over: "{n} yfir"
+  score_even: "jafnt"
+  again: "Spila aftur"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Í appinu myndirðu nú deila þessu skorkorti í hópspjallið."
+
+friends:
+  eyebrow: "Spilið saman"
+  title: "Vinir eru með á sekúndum"
+  intro: "Ein manneskja byrjar leikinn. Allir hinir geta hjálpað til við að skrá skor í eigin síma eða úri, og enginn þarf aðgang."
+  step1_title: "Sýndu kóðann"
+  step1_body: "Ýttu á Bjóða og {app} sýnir kóða og QR-kóða. Símar í nágrenninu sjá leikinn þinn sjálfkrafa."
+  step2_title: "Vinir skanna hann"
+  step2_body: "Þeir beina myndavél símans að kóðanum. Á iPhone opnast {app} strax og á Android skrá þeir skor beint í vafranum. Ekkert að setja upp og alltaf ókeypis að vera með."
+  step3_title: "Allir skrá"
+  step3_body: "Hver sem er getur slegið inn skor og allir sjá það strax, jafnvel þótt þið séuð komin á ólíkar holur."
+  note: "Leikir í beinni fara í gegnum lítinn {app}-netþjón sem sér aðeins fornöfn og skor og gleymir þeim nokkrum dögum eftir leikinn."
+
+features:
+  eyebrow: "Allt sem þú þarft"
+  title: "Lítið app, mikil hugsun"
+  items:
+    - icon: tap
+      title: "Aldrei að slá inn"
+      body: "Stórir plús- og mínushnappar, eða ýttu á töluna og veldu af hjóli. Fullkomið með pútter í hinni hendinni."
+    - icon: cap
+      title: "Hámark högga"
+      body: "Flestir vellir stoppa við 6 eða 9 högg á holu. {app} sýnir 9+ og heldur áfram, og þú getur breytt eða slökkt á hámarkinu."
+    - icon: kids
+      title: "Forgjöf fyrir börn"
+      body: "Gefðu yngri leikmönnum eitt eða tvö aukahögg á hverri holu svo allir eigi möguleika á að vinna."
+    - icon: flag
+      title: "Par ef þú vilt"
+      body: "Kveiktu á pari til að sjá hver er undir eða yfir. Eitt par fyrir allar holur, eða breyttu hvaða holu sem er sér."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Skráðu skor af úlnliðnum og hafðu símann í vasanum. Snúðu Digital Crown til að skipta um holu."
+    - icon: ipad
+      title: "Stór tafla á spjaldtölvum"
+      body: "Stilltu iPad eða Android-spjaldtölvu upp við afgreiðsluna og sjáðu öll skor á öllum holum í einu."
+    - icon: share
+      title: "Deildu sigurvegaranum"
+      body: "Í lokin býr {app} til litríka mynd af skorkortinu, með verðlaunum eins og Ace Machine og Hot Streak, tilbúna fyrir hópspjallið."
+    - icon: history
+      title: "Allir leikir geymdir"
+      body: "Eldri leikir haldast í símanum. Lagaðu skor eftir á eða byrjaðu nýjan leik með sömu leikmönnum."
+    - icon: lock
+      title: "Persónuvernd frá grunni"
+      body: "Enginn aðgangur, engin skráning, engar auglýsingar og engin staðsetning. Leikirnir þínir verða eftir í tækinu þínu."
+
+pricing:
+  eyebrow: "Einfalt verð"
+  title: "Ókeypis að vera með. {price} til að halda leik."
+  free_title: "Ókeypis"
+  free_price: "$0"
+  free_items:
+    - "Taktu þátt í leik hvaða vinar sem er"
+    - "Skráðu skor á iPhone, Android, iPad og Apple Watch"
+    - "Geymdu og deildu úrslitunum"
+  host_title: "Haltu eigin leiki"
+  host_price: "{price} einu sinni"
+  host_items:
+    - "Byrjaðu eins marga leiki og þú vilt, að eilífu"
+    - "Bjóddu vinum að spila frítt"
+    - "Deilt með fjölskyldunni með Fjölskyldudeilingu á iPhone"
+  promise: "Engar auglýsingar. Engin áskrift. Enginn aðgangur. Borgaðu einu sinni og það er þitt."
+
+faq:
+  title: "Spurningar"
+  items:
+    - q: "Er {app} ókeypis?"
+      a: "Það er ókeypis að sækja {app} og taka þátt í leik vinar. Til að byrja eigin leiki eru ein kaup upp á {price}, einu sinni, án áskriftar og án auglýsinga."
+    - q: "Þurfa vinir mínir að sækja eitthvað?"
+      a: "Nei. Þeir skanna kóðann þinn með myndavél símans. Á iPhone opnast {app} strax sem App Clip og á Android opnast skorkort í vafranum. Ekkert þarf að setja upp. Ef þeir vilja appið er það ókeypis."
+    - q: "Geta iPhone- og Android-leikmenn spilað saman?"
+      a: "Já. Allir sjá sama skorkortið í beinni, sama hvaða síma þeir eru með, og hver sem er með síma og vafra getur verið með."
+    - q: "Þurfum við að vera nálægt hvert öðru?"
+      a: "Aðeins til að taka þátt. Eftir það haldast skor allra samstillt yfir netið, svo þið getið farið á ólíkar holur."
+    - q: "Hvað ef það er ekkert samband á vellinum?"
+      a: "Haltu áfram að skrá. {app} vistar hverja snertingu í símanum og uppfærir alla þegar sambandið kemur aftur."
+    - q: "Virkar það fyrir crazy golf, putt putt og ævintýragolf?"
+      a: "Já. {app} er gert fyrir allar gerðir mínígolfs: 9, 18 eða 36 holur, eða hvaða fjölda sem er upp í 36."
+    - q: "Hversu margir geta spilað?"
+      a: "Allt að 6 leikmenn í leik. Hver fær sinn lit."
+    - q: "Hvernig virkar forgjöf?"
+      a: "Gefðu leikmanni aukahögg og jafnmörg dragast frá skori hans á hverri holu, en aldrei undir 1. Sanngjörn leið fyrir litlu krakkana til að vinna fullorðna fólkið."
+    - q: "Ég keypti það í öðru tæki. Hvernig fæ ég það aftur?"
+      a: "Opnaðu {app}, farðu í Stillingar og ýttu á Endurheimta kaup. Það er ókeypis í öllum tækjum með sama Apple- eða Google-aðgangi, og á iPhone fyrir fjölskylduna með Fjölskyldudeilingu."
+
+cta:
+  title: "Næsti hringur er í boði okkar"
+  body: "Sæktu {app} áður en þú kemur á völlinn. Það tekur tíu sekúndur að byrja leik."
+
+footer:
+  privacy: "Persónuvernd"
+  support: "Hjálp og ábendingar"
+  more_by: "Fleiri öpp frá {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple-merkið, iPhone, iPad og Apple Watch eru vörumerki Apple Inc. App Store er þjónustumerki Apple Inc. Google Play og Google Play-merkið eru vörumerki Google LLC."
+
+support:
+  title: "Hjálp og ábendingar"
+  meta_description: "Fáðu hjálp með {app}, stingdu upp á endurbót eða tilkynntu vandamál. Við lesum hver skilaboð."
+  intro: "Fastur, fannst villa eða ertu með hugmynd? Sendu okkur skilaboð og við svörum, oftast innan dags."
+  form_title: "Sendu okkur skilaboð"
+  kind_label: "Um hvað snýst þetta?"
+  kind_question: "Spurning"
+  kind_idea: "Hugmynd til að bæta {app}"
+  kind_bug: "Eitthvað virkar ekki"
+  message_label: "Skilaboðin þín"
+  message_placeholder: "Segðu okkur eins mikið og þú vilt. Ef eitthvað fór úrskeiðis, hvað varstu að gera?"
+  email_label: "Netfangið þitt"
+  email_hint: "Svo við getum svarað. Við notum það ekki í neitt annað."
+  send: "Senda skilaboð"
+  sending: "Sendi…"
+  sent: "Takk! Skilaboðin eru á leiðinni. Við svörum fljótlega."
+  failed: "Því miður sendist þetta ekki. Athugaðu tenginguna og reyndu aftur."
+  too_short: "Skrifaðu aðeins meira, takk."
+  bad_email: "Þetta netfang lítur ekki alveg rétt út."
+  in_app_title: "Úr appinu"
+  in_app_body: "Í {app} skaltu ýta á Stillingar og svo Hjálp og ábendingar. Útgáfa appsins fylgir sjálfkrafa, sem hjálpar okkur að laga vandamál hraðar."
+  restore_title: "Endurheimta kaup"
+  restore_body: "Í nýjum síma skaltu opna {app}, fara í Stillingar og ýta á Endurheimta kaup. Gakktu úr skugga um að þú sért skráður inn með sama Apple- eða Google-aðgangi og þú keyptir með."
+  join_title: "Taka þátt í leik"
+  join_body: "Biddu gestgjafann að ýta á Bjóða, beindu svo myndavélinni að QR-kóðanum, sláðu inn 6 stafa kóðann undir Taka þátt í leik vinar, eða opnaðu bara {app} nálægt og bíddu eftir að leikurinn birtist."
+
+privacy:
+  title: "Persónuvernd"
+  meta_description: "Hvað {app} gerir við upplýsingarnar þínar, á mannamáli: mjög lítið."
+  updated: "Síðast uppfært {date}"
+  body: |
+    <p class="doc__lede">Í stuttu máli: {app} hefur enga aðganga, engar auglýsingar og spyr aldrei hvar þú ert. Leikirnir þínir búa í tækinu þínu.</p>
+    <h2>Leikir í tækinu þínu</h2>
+    <p>Nöfn leikja, nöfn leikmanna og skor eru vistuð í símanum, spjaldtölvunni eða Apple Watch. Þau fara ekki úr tækinu nema þú deilir leik.</p>
+    <h2>Að deila leik í beinni</h2>
+    <p>Þegar þú býður vinum fer leikurinn (nafn hans, fornöfn og skor, engar aðrar upplýsingar) í gegnum lítinn {app}-netþjón svo tæki allra haldist samstillt. Netþjónninn hefur enga aðganga og geymir ekkert annað um þig. Leik er sjálfkrafa eytt af honum þremur dögum eftir síðustu breytingu.</p>
+    <p>Til að hver vinur haldi spilaranum sem hann valdi sendir appið, App Clip og vefsíðan í vafranum líka tilviljanakenndan kóða, sem er búinn til í tækinu þínu í fyrsta skipti og er ekki tengdur þér. Þjónninn geymir aðeins brenglaða mynd af honum, inni í leiknum, og eyðir henni með leiknum.</p>
+    <h2>Leikir í nágrenninu</h2>
+    <p>Til að sýna símum í nágrenninu leikinn þinn notar {app} Bluetooth. Það sendir aðeins út sex stafa þátttökukóðann, og aðeins meðan boðið er opið. Það notar aldrei staðsetninguna þína.</p>
+    <h2>Þátttaka án appsins</h2>
+    <p>Ef þú tekur þátt með App Clip á iPhone, eða í vafra á hvaða síma sem er, er ekkert safnað annað en sameiginlegi leikurinn sjálfur og sá tilviljanakenndi kóði. Vafrinn geymir afrit af leiknum í símanum svo ekkert tapist við endurhleðslu.</p>
+    <p>Ein undantekning: ef eitthvað fer úrskeiðis á síðu á þessum vef sendir hún villuskýrslu til Sentry með slóð síðunnar, villunni og gerð vafrans þíns, aldrei nöfn, skor eða neitt sem auðkennir þig.</p>
+    <h2>Hrunskýrslur og nafnlaus tölfræði</h2>
+    <p>Fulla appið sendir hrunskýrslur til Sentry svo við getum lagað villur, og nafnlausar notkunartölur til TelemetryDeck (til dæmis hversu margir leikir eru byrjaðir). Hvorugt inniheldur nöfn, skor, tengiliðaupplýsingar eða neitt sem auðkennir þig.</p>
+    <h2>Skilaboð sem þú sendir okkur</h2>
+    <p>Ef þú hefur samband úr appinu eða af þessari vefsíðu fáum við skilaboðin, netfangið sem þú gefur upp, útgáfu appsins og tegund tækis. Við notum það eingöngu til að svara þér.</p>
+    <h2>Kaup</h2>
+    <p>Apple eða Google sjá um kaup. Við sjáum aldrei greiðsluupplýsingarnar þínar.</p>
+    <h2>Börn</h2>
+    <p>{app} hentar öllum aldurshópum og safnar engum persónuupplýsingum frá börnum.</p>
+
+join:
+  title: "Taka þátt í leik"
+  meta_description: "Taktu þátt í mínígolfleik vinar í {app}."
+  heading: "Þér er boðið í mínígolf"
+  holes: "{n} holur"
+  with_players: "Með {names}"
+  app_title: "Viltu frekar appið?"
+  app_body: "Sæktu {app} ókeypis og sláðu þennan kóða inn undir Taka þátt í leik vinar."
+  copy: "Afrita leikkóðann"
+  copied: "Afritað!"
+  code_label: "Leikkóði"
+  no_code: "Biddu gestgjafann að ýta á Bjóða og sýna þér kóðann."
+
+play:
+  button: "Spilaðu í vafranum"
+  button_note: "Ekkert að setja upp. Virkar á öllum símum."
+  loading: "Leita að leiknum…"
+  not_found: "Við fundum ekki þennan leik. Athugaðu kóðann hjá gestgjafanum. Leikjum er eytt þremur dögum eftir að þeim lýkur."
+  failed: "Við náum ekki í leikinn núna. Athugaðu tenginguna og reyndu aftur."
+  retry: "Reyna aftur"
+  live: "Í beinni"
+  offline: "Ótengt: skor eru vistuð og samstillast síðar"
+  standings: "Staðan hingað til"
+  back: "Aftur í skráningu"
+  finished: "Gestgjafinn hefur lokið þessum leik."
+  who: "Hver ert þú?"
+  who_note: "Ýttu á nafnið þitt eða bættu þér við leikinn."
+  your_name: "Nafnið þitt"
+  add: "Bæta mér við"
+  full: "Þessi leikur er þegar með sex leikmenn."
+  watch: "Ég held bara utan um skorið"
+  you: "Þú"
+  playing_as: "Spilar sem {name}"
+  watching: "Heldur utan um skorið"
+  change: "Breyta"
+  same_title: "{name} er þegar að spila"
+  same_body: "Ert þetta þú?"
+  same_yes: "Já, þetta er ég"
+  cancel: "Hætta við"
+  taken: "Frátekið"
+  watch_only: "Ég er bara að horfa"
+  watching_only: "Horfir"
+  who_note_own: "Veldu nafnið þitt til að skrá þitt eigið skor. Þú sérð skor allra."
+  whos_here: "Hverjir eru með"
+  is_online: "Tengd(ur)"
+  is_offline: "Ótengd(ur)"
+  role_host: "Gestgjafi"
+  role_cohost: "Meðgestgjafi"
+  role_own: "Eigið skor"
+  pick_taken: "{name} er þegar valið. Veldu annað nafn."
+
+notfound:
+  title: "Síða fannst ekki"
+  body: "Þessi lenti í vatninu. Komum þér aftur á völlinn."
+  back: "Aftur á fyrstu holu"

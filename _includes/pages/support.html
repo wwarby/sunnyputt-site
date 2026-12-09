@@ -1,0 +1,46 @@
+{%- include i18n.html -%}
+<p class="doc__lede">{{ t.support.intro }}</p>
+
+<h2>{{ t.support.form_title }}</h2>
+<form class="form" data-support action="{{ site.relay }}/v1/support" method="post" novalidate>
+  <fieldset class="form__kinds">
+    <legend>{{ t.support.kind_label }}</legend>
+    <label class="kind"><input type="radio" name="kind" value="question" checked><span>{{ t.support.kind_question }}</span></label>
+    <label class="kind"><input type="radio" name="kind" value="idea"><span>{{ t.support.kind_idea }}</span></label>
+    <label class="kind"><input type="radio" name="kind" value="bug"><span>{{ t.support.kind_bug }}</span></label>
+  </fieldset>
+  <label class="field">
+    <span>{{ t.support.message_label }}</span>
+    <textarea name="message" rows="6" required minlength="3" maxlength="5000" placeholder="{{ t.support.message_placeholder }}"></textarea>
+  </label>
+  <label class="field">
+    <span>{{ t.support.email_label }}</span>
+    <input type="email" name="email" autocomplete="email" inputmode="email" maxlength="254">
+    <small>{{ t.support.email_hint }}</small>
+  </label>
+  <label class="field field--trap" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  <button class="btn btn--turf" type="submit" data-send>{{ t.support.send }}</button>
+  <p class="form__status" data-status role="status" aria-live="polite"></p>
+  <template data-msg="sending">{{ t.support.sending }}</template>
+  <template data-msg="sent">{{ t.support.sent }}</template>
+  <template data-msg="failed">{{ t.support.failed }}</template>
+  <template data-msg="too_short">{{ t.support.too_short }}</template>
+  <template data-msg="bad_email">{{ t.support.bad_email }}</template>
+</form>
+
+<h2>{{ t.support.in_app_title }}</h2>
+<p>{{ t.support.in_app_body }}</p>
+
+<h2>{{ t.support.join_title }}</h2>
+<p>{{ t.support.join_body }}</p>
+
+<h2>{{ t.support.restore_title }}</h2>
+<p>{{ t.support.restore_body }}</p>
+
+<h2>{{ t.faq.title }}</h2>
+{%- for item in t.faq.items %}
+<details class="qa">
+  <summary>{{ item.q }}</summary>
+  <p>{{ item.a }}</p>
+</details>
+{%- endfor %}

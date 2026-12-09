@@ -1,0 +1,17 @@
+---
+layout: null
+permalink: /.well-known/assetlinks.json
+---
+{%- comment -%}
+  Lets invite links (/join?c=CODE) open the Android app when it's installed. Add the
+  SHA-256 fingerprint of the Play app signing key to _config.yml (android.sha256)
+  once Google Play Console shows it (Setup > App signing).
+{%- endcomment -%}
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "{{ site.app.bundle_id }}",
+    "sha256_cert_fingerprints": {{ site.android.sha256 | jsonify }}
+  }
+}]

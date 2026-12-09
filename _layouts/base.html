@@ -1,0 +1,114 @@
+---
+layout: null
+---
+{%- comment -%}
+  Every page: <head>, navigation and footer. Text comes from
+  _data/i18n/<page.lang>.yml. After rendering, the placeholders {app}, {price},
+  {developer} and {support_url} are swapped for the values in
+  _config.yml, so renaming the app or changing the price is a one-line change.
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- capture html -%}
+<!doctype html>
+<html lang="{{ lang.hreflang }}" dir="{{ lang.dir | default: 'ltr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% if page.key == 'home' %}{{ t.meta.title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
+  <meta name="description" content="{{ page_desc }}">
+  <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
+  <meta name="author" content="{{ site.app.developer }}">
+  <meta name="theme-color" content="#2BB673">
+  <meta name="color-scheme" content="light">
+  {%- if page.noindex != true or page.key == 'join' %}{% include lang-detect.html %}{% endif %}
+  {%- if site.store.app_id %}
+  <meta name="apple-itunes-app" content="app-id={{ site.store.app_id }}{% if page.key == 'join' %}, app-clip-bundle-id={{ site.app.bundle_id }}.Clip, app-clip-display=card{% endif %}">
+  {%- endif %}
+  <link rel="canonical" href="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  {%- unless page.noindex -%}
+  {%- for l in site.data.languages -%}{%- if l.enabled %}
+  <link rel="alternate" hreflang="{{ l.hreflang }}" href="{{ site.url }}{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}">
+  {%- endif -%}{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ page.path_suffix }}">
+  {%- endunless %}
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{app}">
+  <meta property="og:locale" content="{{ t.meta.locale }}">
+  <meta property="og:title" content="{% if page.key == 'home' %}{{ t.meta.og_title }}{% else %}{{ page_title }} · {app}{% endif %}">
+  <meta property="og:description" content="{% if page.key == 'home' %}{{ t.meta.og_description }}{% else %}{{ page_desc }}{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ base }}/{{ page.path_suffix }}">
+  <meta property="og:image" content="{{ site.url }}/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t.meta.og_image_alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+</head>
+<body class="page-{{ page.key }}">
+  <a class="skip" href="#main">{{ t.nav.skip }}</a>
+
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="brand" href="{{ base }}/" aria-label="{{ t.nav.home }}">
+        {% include mark.html size=36 %}
+        <span class="brand__name">{app}</span>
+      </a>
+      {%- if page.key == 'home' %}
+      <nav class="nav__links" aria-label="{{ t.nav.sections }}">
+        <a href="#play">{{ t.nav.play }}</a>
+        <a href="#friends">{{ t.nav.friends }}</a>
+        <a href="#features">{{ t.nav.features }}</a>
+        <a href="#pricing">{{ t.nav.pricing }}</a>
+        <a href="#faq">{{ t.nav.faq }}</a>
+      </nav>
+      {%- endif %}
+      {% include lang-menu.html class="lang--nav" %}
+      <a class="btn btn--sun btn--sm nav__cta" href="{{ site.store.url }}" rel="noopener" data-store-link{% if site.store.play_url %} data-play-url="{{ site.store.play_url }}"{% endif %}>{{ t.nav.get }}</a>
+    </div>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="footer__turf" aria-hidden="true"></div>
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        {% include mark.html size=48 %}
+        <div>
+          <div class="wordmark wordmark--sm">{app}</div>
+          <p class="footer__tag">{{ t.hero.tagline }}</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="{{ t.footer.support }}">
+        <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
+        <a href="{{ site.app.developer_url }}">{{ t.footer.more_by }}</a>
+        {% include lang-menu.html %}
+      </nav>
+      <p class="footer__legal">{%- capture dev_link -%}<a href="{{ site.app.developer_url }}">{{ site.app.developer }}</a>{%- endcapture -%}{{ t.footer.copyright | replace: ph_year, year | replace: ph_dev, dev_link }}<br>{{ t.footer.trademark }}</p>
+    </div>
+  </footer>
+
+  {%- include sentry.html %}
+  <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>
+  <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>
+{%- endcapture -%}
+{%- comment -%}
+  In the body every {price} becomes a span that site.js fills with the visitor's local
+  App Store price; in the head (title, meta tags) it stays plain text.
+{%- endcomment -%}
+{%- capture price_span -%}<span class="js-price">{{ site.store.host_price }}</span>{%- endcapture -%}
+{%- assign parts = html | split: '<body' -%}
+{%- assign head_html = parts | first -%}
+{%- assign body_html = html | remove_first: head_html -%}
+{{ head_html | replace: ph_app, site.app.name | replace: ph_price, site.store.host_price | replace: ph_dev, site.app.developer | replace: ph_support, support_url }}{{ body_html | replace: ph_app, site.app.name | replace: ph_price, price_span | replace: ph_dev, site.app.developer | replace: ph_support, support_url }}

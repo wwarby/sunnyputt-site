@@ -1,0 +1,37 @@
+{%- comment -%}
+  Error reporting (Sentry, project sunnyputt-site), the same rules as the apps: real bugs only,
+  never a flood. Production builds only. The loader fetches the SDK only when an error happens.
+  No tracing, replays, sessions, logs or personal data, and nothing from other hosts. Each distinct error is sent once per page view,
+  at most 3 per page view and 10 per browser per day; one report is enough to act on.
+{%- endcomment -%}
+{%- if jekyll.environment == 'production' and site.sentry.loader_key %}
+<script>
+  window.sentryOnLoad = function () {
+    var seen = {}, sent = 0, dayKey = 'sp-errors-' + new Date().toISOString().slice(0, 10);
+    Sentry.init({
+      environment: 'production',
+      release: 'sunnyputt-site@{{ site.github.build_revision | default: site.time | date: "%Y%m%d%H%M" }}',
+      sendDefaultPii: false,
+      tracesSampleRate: 0,
+      replaysSessionSampleRate: 0,
+      replaysOnErrorSampleRate: 0,
+      allowUrls: [/^https:\/\/sunnyputt\.wwarby\.com\//],
+      integrations: function (all) { return all.filter(function (i) { return i.name !== 'BrowserSession'; }); },
+      ignoreErrors: [/ResizeObserver loop/, /Non-Error promise rejection/, /^AbortError/, /Load failed/, /NetworkError/, /Failed to fetch/, /^Script error\.?$/],
+      beforeSend: function (event, hint) {
+        if (location.hostname !== 'sunnyputt.wwarby.com') return null;
+        var e = hint && hint.originalException, msg = String((e && (e.message || e)) || event.message || '');
+        if (seen[msg] || sent >= 3) return null;
+        try {
+          var today = +(localStorage.getItem(dayKey) || 0);
+          if (today >= 10) return null;
+          localStorage.setItem(dayKey, today + 1);
+        } catch (_) { /* private mode: the per-page limits still apply */ }
+        seen[msg] = true; sent++;
+        return event;
+      }
+    });
+  };
+</script>
+<script src="https://js-de.sentry-cdn.com/{{ site.sentry.loader_key }}.min.js" crossorigin="anonymous"></script>
+{%- endif %}

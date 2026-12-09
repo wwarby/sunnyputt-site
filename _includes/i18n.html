@@ -1,0 +1,21 @@
+{%- comment -%}
+  Sets up the language for the page being built:
+    t       this language's text, from _data/i18n/<page.lang>.yml (English if missing)
+    lang    this language's row in _data/languages.yml
+    base    URL prefix for this language: "" for English, "/fr" for French
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- if lang.slug and lang.slug != '' -%}{%- assign base = '/' | append: lang.slug -%}{%- else -%}{%- assign base = '' -%}{%- endif -%}
+{%- assign year = site.time | date: '%Y' -%}
+{%- assign support_url = base | append: '/support/' -%}
+{%- case page.key -%}
+  {%- when 'privacy' -%}{%- assign page_title = t.privacy.title -%}{%- assign page_desc = t.privacy.meta_description -%}
+  {%- when 'support' -%}{%- assign page_title = t.support.title -%}{%- assign page_desc = t.support.meta_description -%}
+  {%- when 'join' -%}{%- assign page_title = t.join.title -%}{%- assign page_desc = t.join.meta_description -%}
+  {%- when '404' -%}{%- assign page_title = t.notfound.title -%}{%- assign page_desc = t.notfound.body -%}
+  {%- else -%}{%- assign page_title = t.meta.title -%}{%- assign page_desc = t.meta.description -%}
+{%- endcase -%}
+{%- comment -%} Placeholder tokens. Liquid can't have a "}" inside {{ }}, so they're assigned here. {%- endcomment -%}
+{%- assign ph_app = '{app}' -%}{%- assign ph_price = '{price}' -%}
+{%- assign ph_year = '{year}' -%}{%- assign ph_dev = '{developer}' -%}{%- assign ph_support = '{support_url}' -%}{%- assign ph_date = '{date}' -%}

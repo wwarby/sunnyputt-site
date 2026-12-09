@@ -1,0 +1,257 @@
+meta:
+  locale: lv_LV
+  title: "{app}: minigolfa rezultātu kartīte iPhone, Android un Apple Watch"
+  description: "Skaiti minigolfa punktus bez zīmuļa. Lielas draudzīgas pogas, līdz 6 spēlētājiem, draugi pievienojas, noskenējot kodu ar jebkuru tālruni, rezultāti Apple Watch un kartīte, ar ko dalīties beigās."
+  og_title: "{app}: minigolfa rezultātu kartīte"
+  og_description: "Pieskaries, lai ierakstītu, skenē, lai pievienotos, dalies ar uzvarētāju. Vienkāršākā minigolfa rezultātu kartīte iPhone, Android, iPad un Apple Watch."
+  og_image_alt: "{app} rezultātu kartīte tālrunī ar smaidošu golfa bumbiņu"
+
+nav:
+  skip: "Pāriet uz saturu"
+  home: "{app} sākums"
+  sections: "Sadaļas"
+  play: "Izmēģini"
+  friends: "Spēlējiet kopā"
+  features: "Iespējas"
+  pricing: "Cena"
+  faq: "Jautājumi"
+  get: "Iegūt {app}"
+
+store:
+  badge_alt: "Lejupielādēt App Store"
+  play_badge_alt: "Pieejams Google Play"
+  platform: "iPhone, iPad, Apple Watch un Android"
+  language: "Valoda"
+
+hero:
+  eyebrow: "Minigolfs · Crazy golf · Putt putt"
+  tagline: "Pieskaries. Sit. Uzvari."
+  lede: "Minigolfa rezultātu kartīte, kas ir ātrāka par mazo zīmulīti. Lielas draudzīgas pogas, visu rezultāti vienuviet un uzvarētājs, kam aplaudēt."
+  free_note: "Lejupielāde un pievienošanās bez maksas. {price} vienreiz, lai rīkotu savas spēles."
+  scroll: "Izmēģini"
+
+demo:
+  eyebrow: "Izmēģini tepat"
+  title: "Nospēlē dažus laukumus"
+  intro: "Šī ir īstā {app} rezultātu kartīte. Pieskaries plusam un mīnusam katram spēlētājam, tad ej uz nākamo laukumu."
+  hole: "Laukums"
+  of: "no"
+  par: "Par"
+  next: "Nākamais laukums"
+  prev: "Iepriekšējais laukums"
+  finish: "Skatīt rezultātus"
+  more: "Vēl viens sitiens: {name}"
+  fewer: "Par vienu sitienu mazāk: {name}"
+  leader: "Vadībā {name}"
+  tie: "Augšgalā neizšķirts"
+  winner: "Uzvar {name}!"
+  tie_winner: "Neizšķirts!"
+  hole_in_one: "Ar vienu sitienu!"
+  score_total: "Kopā"
+  score_under: "{n} zem"
+  score_over: "{n} virs"
+  score_even: "tieši"
+  again: "Spēlēt vēlreiz"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Lietotnē tagad dalītos ar šo kartīti grupas tērzēšanā."
+
+friends:
+  eyebrow: "Spēlējiet kopā"
+  title: "Draugi pievienojas dažās sekundēs"
+  intro: "Viens cilvēks sāk spēli. Visi pārējie var palīdzēt skaitīt savā tālrunī vai pulkstenī, un nevienam nevajag kontu."
+  step1_title: "Parādi kodu"
+  step1_body: "Pieskaries Uzaicināt, un {app} parāda kodu un QR kodu. Tuvumā esošie tālruņi tavu spēli ierauga paši."
+  step2_title: "Draugi to noskenē"
+  step2_body: "Viņi pavērš tālruņa kameru pret kodu. iPhone {app} atveras uzreiz, bet Android viņi skaita tieši pārlūkā. Nekas nav jāinstalē, un pievienoties vienmēr ir bez maksas."
+  step3_title: "Visi skaita"
+  step3_body: "Jebkurš var ievadīt rezultātu, un visi to redz uzreiz, pat ja esat aizgājuši pie dažādiem laukumiem."
+  note: "Tiešraides spēles iet caur mazu {app} serveri, kas redz tikai vārdus un rezultātus un tos aizmirst dažas dienas pēc spēles."
+
+features:
+  eyebrow: "Viss nepieciešamais"
+  title: "Maza lietotne, daudz pārdomu"
+  items:
+    - icon: tap
+      title: "Nekādas rakstīšanas"
+      body: "Lielas plusa un mīnusa pogas, vai pieskaries skaitlim un izvēlies no ripas. Lieliski, kad otrā rokā nūja."
+    - icon: cap
+      title: "Sitienu limits"
+      body: "Vairumā laukumu apstājas pie 6 vai 9 sitieniem. {app} rāda 9+ un iet tālāk, un limitu var mainīt vai izslēgt."
+    - icon: kids
+      title: "Priekšrocība bērniem"
+      body: "Dod jaunākajiem spēlētājiem vienu vai divus bonusa sitienus katrā laukumā, lai visiem būtu iespēja uzvarēt."
+    - icon: flag
+      title: "Par, ja vēlies"
+      body: "Ieslēdz par un redzi, kurš zem vai virs. Viens par visiem laukumiem vai maini jebkuru atsevišķi."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Skaiti no plaukstas locītavas un atstāj tālruni kabatā. Pagriez Digital Crown, lai mainītu laukumu."
+    - icon: ipad
+      title: "Liela tabula planšetēs"
+      body: "Noliec iPad vai Android planšeti pie letes un redzi visus visu laukumu rezultātus uzreiz."
+    - icon: share
+      title: "Dalies ar uzvarētāju"
+      body: "Beigās {app} izveido spilgtu kartītes attēlu ar apbalvojumiem, piemēram, Ace Machine un Hot Streak, gatavu grupas tērzēšanai."
+    - icon: history
+      title: "Katra spēle saglabāta"
+      body: "Iepriekšējās spēles paliek tavā tālrunī. Labo rezultātu pēc spēles vai sāc revanšu ar tiem pašiem spēlētājiem."
+    - icon: lock
+      title: "Privāta jau pēc būtības"
+      body: "Nav konta, nav reģistrācijas, nav reklāmu un nav atrašanās vietas. Tavas spēles paliek tavā ierīcē."
+
+pricing:
+  eyebrow: "Vienkārša cena"
+  title: "Spēlēt līdzi bez maksas. {price}, lai rīkotu."
+  free_title: "Bez maksas"
+  free_price: "$0"
+  free_items:
+    - "Pievienojies jebkura drauga spēlei"
+    - "Skaiti iPhone, Android, iPad un Apple Watch"
+    - "Saglabā un dalies ar rezultātiem"
+  host_title: "Rīko savas spēles"
+  host_price: "{price} vienreiz"
+  host_items:
+    - "Sāc tik spēļu, cik vēlies, uz visiem laikiem"
+    - "Aicini draugus spēlēt bez maksas"
+    - "Koplietots ar ģimeni, izmantojot Ģimenes koplietošanu iPhone"
+  promise: "Bez reklāmām. Bez abonementa. Bez konta. Samaksā vienreiz, un tā ir tava."
+
+faq:
+  title: "Jautājumi"
+  items:
+    - q: "Vai {app} ir bez maksas?"
+      a: "Lejupielādēt {app} un pievienoties drauga spēlei ir bez maksas. Lai sāktu savas spēles, ir viens {price} pirkums, vienreiz, bez abonementa un bez reklāmām."
+    - q: "Vai maniem draugiem kaut kas jālejupielādē?"
+      a: "Nē. Viņi noskenē tavu kodu ar tālruņa kameru. iPhone {app} uzreiz atveras kā App Clip, bet Android pārlūkā atveras rezultātu kartīte. Nekas nav jāinstalē. Ja viņi grib lietotni, tā ir bez maksas."
+    - q: "Vai iPhone un Android spēlētāji var spēlēt kopā?"
+      a: "Jā. Visi tiešraidē redz to pašu kartīti, lai kāds būtu viņu tālrunis, un pievienoties var ikviens ar tālruni un pārlūku."
+    - q: "Vai mums jāpaliek tuvu kopā?"
+      a: "Tikai pievienojoties. Pēc tam visu rezultāti sinhronizējas internetā, tāpēc varat izklīst pa dažādiem laukumiem."
+    - q: "Ko darīt, ja laukumā nav zonas?"
+      a: "Turpini skaitīt. {app} saglabā katru pieskārienu tavā tālrunī un atjaunina visus, kad zona atgriežas."
+    - q: "Vai der crazy golf, putt putt un piedzīvojumu golfam?"
+      a: "Jā. {app} ir radīts jebkuram minigolfam: 9, 18 vai 36 laukumi vai jebkurš skaits līdz 36."
+    - q: "Cik spēlētāju var spēlēt?"
+      a: "Līdz 6 spēlētājiem spēlē. Katram sava krāsa."
+    - q: "Kā darbojas priekšrocība?"
+      a: "Dod spēlētājam bonusa sitienus, un tik daudz tiek atņemts no viņa rezultāta katrā laukumā, bet nekad zem 1. Godīgs veids, kā mazajiem uzvarēt lielos."
+    - q: "Nopirku citā ierīcē. Kā to atgūt?"
+      a: "Atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Tas ir bez maksas katrā ierīcē ar to pašu Apple vai Google kontu, bet iPhone arī ģimenei ar Ģimenes koplietošanu."
+
+cta:
+  title: "Nākamais raunds uz mūsu rēķina"
+  body: "Lejupielādē {app}, pirms nonāc laukumā. Spēles sākšana aizņem desmit sekundes."
+
+footer:
+  privacy: "Privātums"
+  support: "Palīdzība un atsauksmes"
+  more_by: "Vairāk {developer} lietotņu"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, Apple logotips, iPhone, iPad un Apple Watch ir Apple Inc. preču zīmes. App Store ir Apple Inc. pakalpojumu zīme. Google Play un Google Play logotips ir Google LLC preču zīmes."
+
+support:
+  title: "Palīdzība un atsauksmes"
+  meta_description: "Saņem palīdzību ar {app}, iesaki uzlabojumu vai ziņo par problēmu. Mēs izlasām katru ziņu."
+  intro: "Iestrēgi, atradi kļūdu vai ir ideja? Uzraksti mums, un mēs atbildēsim, parasti dienas laikā."
+  form_title: "Uzraksti mums"
+  kind_label: "Par ko tas ir?"
+  kind_question: "Jautājums"
+  kind_idea: "Ideja, kā uzlabot {app}"
+  kind_bug: "Kaut kas nedarbojas"
+  message_label: "Tava ziņa"
+  message_placeholder: "Pastāsti tik daudz, cik vēlies. Ja kaut kas nogāja greizi, ko tu tobrīd darīji?"
+  email_label: "Tava e-pasta adrese"
+  email_hint: "Lai varētu atbildēt. Mēs to neizmantosim nekam citam."
+  send: "Sūtīt ziņu"
+  sending: "Sūta…"
+  sent: "Paldies! Ziņa ir ceļā. Drīz atbildēsim."
+  failed: "Atvaino, neizdevās nosūtīt. Pārbaudi savienojumu un mēģini vēlreiz."
+  too_short: "Lūdzu, uzraksti mazliet vairāk."
+  bad_email: "Šī e-pasta adrese neizskatās pareiza."
+  in_app_title: "No lietotnes"
+  in_app_body: "{app} pieskaries Iestatījumi, tad Palīdzība un atsauksmes. Lietotnes versija tiek pievienota automātiski, kas palīdz mums ātrāk labot problēmas."
+  restore_title: "Pirkuma atjaunošana"
+  restore_body: "Jaunajā tālrunī atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Pārliecinies, ka esi pierakstījies ar to pašu Apple vai Google kontu, ar kuru pirki."
+  join_title: "Pievienošanās spēlei"
+  join_body: "Palūdz rīkotājam pieskarties Uzaicināt, tad pavērs kameru pret QR kodu, ievadi 6 burtu kodu sadaļā Pievienoties drauga spēlei vai vienkārši atver {app} tuvumā un gaidi, līdz spēle parādās."
+
+privacy:
+  title: "Privātums"
+  meta_description: "Ko {app} dara ar tavu informāciju, vienkāršiem vārdiem: ļoti maz."
+  updated: "Pēdējo reizi atjaunināts {date}"
+  body: |
+    <p class="doc__lede">Īsumā: {app} nav kontu, nav reklāmu, un tā nekad nejautā, kur tu esi. Tavas spēles dzīvo tavā ierīcē.</p>
+    <h2>Spēles tavā ierīcē</h2>
+    <p>Spēļu nosaukumi, spēlētāju vārdi un rezultāti tiek saglabāti tavā tālrunī, planšetē vai Apple Watch. Tie nepamet ierīci, ja vien tu nedalies ar spēli.</p>
+    <h2>Tiešraides spēles kopīgošana</h2>
+    <p>Kad aicini draugus, spēle (tās nosaukums, vārdi un rezultāti, bez citām ziņām) iet caur mazu {app} serveri, lai visu ierīces būtu sinhronizētas. Serverim nav kontu, un tas neglabā neko citu par tevi. Spēle no tā automātiski tiek dzēsta trīs dienas pēc pēdējām izmaiņām.</p>
+    <p>Lai katrs draugs paturētu izvēlēto spēlētāju, lietotne, App Clip un pārlūka lapa sūta arī nejaušu kodu, kas tavā ierīcē tiek izveidots pirmo reizi un nav saistīts ar tevi. Serveris glabā tikai tā sajaukto veidu, spēles iekšienē, un dzēš to kopā ar spēli.</p>
+    <h2>Tuvumā esošās spēles</h2>
+    <p>Lai parādītu tavu spēli tuvumā esošiem tālruņiem, {app} izmanto Bluetooth. Tā pārraida tikai sešu rakstzīmju pievienošanās kodu un tikai, kamēr uzaicinājums ir atvērts. Tā nekad neizmanto tavu atrašanās vietu.</p>
+    <h2>Pievienošanās bez lietotnes</h2>
+    <p>Ja pievienojies ar App Clip iPhone vai pārlūkā jebkurā tālrunī, netiek vākts nekas, izņemot pašu kopīgoto spēli un to nejaušo kodu. Pārlūks glabā spēles kopiju tavā tālrunī, lai pārlādējot nekas nepazustu.</p>
+    <p>Viens izņēmums: ja šīs vietnes lapā kaut kas noiet greizi, tā nosūta Sentry kļūdas ziņojumu ar lapas adresi, kļūdu un jūsu pārlūka veidu, nekad vārdus, rezultātus vai ko citu, kas jūs identificē.</p>
+    <h2>Avāriju ziņojumi un anonīma statistika</h2>
+    <p>Pilnā lietotne sūta avāriju ziņojumus uz Sentry, lai mēs varētu labot kļūdas, un anonīmus lietojuma skaitītājus uz TelemetryDeck (piemēram, cik spēļu sāktas). Neviens no tiem neietver vārdus, rezultātus, kontaktinformāciju vai ko citu, kas tevi identificētu.</p>
+    <h2>Ziņas, ko mums sūti</h2>
+    <p>Ja sazinies ar mums no lietotnes vai šīs vietnes, mēs saņemam tavu ziņu, norādīto e-pasta adresi, lietotnes versiju un ierīces veidu. Mēs tos izmantojam tikai, lai tev atbildētu.</p>
+    <h2>Pirkumi</h2>
+    <p>Pirkumus apstrādā Apple vai Google. Mēs nekad neredzam tavus maksājumu datus.</p>
+    <h2>Bērni</h2>
+    <p>{app} ir piemērota visām vecuma grupām un nevāc nekādu bērnu personisko informāciju.</p>
+
+join:
+  title: "Pievienoties spēlei"
+  meta_description: "Pievienojies drauga {app} minigolfa spēlei."
+  heading: "Tu esi uzaicināts uz minigolfa spēli"
+  holes: "Bedrītes: {n}"
+  with_players: "Spēlē {names}"
+  app_title: "Labāk lietotne?"
+  app_body: "Lejupielādē {app} bez maksas un ievadi šo kodu sadaļā Pievienoties drauga spēlei."
+  copy: "Kopēt spēles kodu"
+  copied: "Nokopēts!"
+  code_label: "Spēles kods"
+  no_code: "Palūdz rīkotājam pieskarties Uzaicināt un parādīt savu kodu."
+
+play:
+  button: "Spēlē pārlūkā"
+  button_note: "Nekas nav jāinstalē. Darbojas jebkurā tālrunī."
+  loading: "Meklē spēli…"
+  not_found: "Šo spēli neatradām. Pārbaudi kodu pie rīkotāja. Spēles tiek dzēstas trīs dienas pēc beigām."
+  failed: "Pašlaik nevaram sasniegt spēli. Pārbaudi savienojumu un mēģini vēlreiz."
+  retry: "Mēģināt vēlreiz"
+  live: "Tiešraide"
+  offline: "Bezsaistē: rezultāti saglabāti un tiks sinhronizēti"
+  standings: "Rezultāti līdz šim"
+  back: "Atpakaļ pie skaitīšanas"
+  finished: "Rīkotājs ir pabeidzis šo spēli."
+  who: "Kas tu esi?"
+  who_note: "Pieskaries savam vārdam vai pievieno sevi spēlei."
+  your_name: "Tavs vārds"
+  add: "Pievienot mani"
+  full: "Šajā spēlē jau ir seši spēlētāji."
+  watch: "Es tikai skaitu punktus"
+  you: "Tu"
+  playing_as: "Spēlē kā {name}"
+  watching: "Skaiti punktus"
+  change: "Mainīt"
+  same_title: "{name} jau spēlē"
+  same_body: "Vai tas esi tu?"
+  same_yes: "Jā, tas esmu es"
+  cancel: "Atcelt"
+  taken: "Aizņemts"
+  watch_only: "Es tikai skatos"
+  watching_only: "Skatās"
+  who_note_own: "Izvēlies savu vārdu, lai rakstītu savu rezultātu. Tu redzēsi visu rezultātus."
+  whos_here: "Kas ir šeit"
+  is_online: "Tiešsaistē"
+  is_offline: "Bezsaistē"
+  role_host: "Saimnieks"
+  role_cohost: "Līdzsaimnieks"
+  role_own: "Savs rezultāts"
+  pick_taken: "{name} jau ir izvēlēts. Izvēlies citu vārdu."
+
+notfound:
+  title: "Lapa nav atrasta"
+  body: "Šī iekrita ūdenī. Atgriezīsimies laukumā."
+  back: "Atpakaļ uz pirmo laukumu"

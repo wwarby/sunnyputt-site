@@ -1,0 +1,169 @@
+---
+layout: base
+---
+{%- include i18n.html -%}
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__sky" aria-hidden="true"><span class="cloud cloud--a"></span><span class="cloud cloud--b"></span>{% include sun.html class="sun--hero" %}</div>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">{{ t.hero.eyebrow }}</p>
+          <h1 class="wordmark wordmark--hero">{app}</h1>
+          <p class="hero__tagline">{{ t.hero.tagline }}</p>
+          <p class="hero__lede">{{ t.hero.lede }}</p>
+        </div>
+        {%- comment -%} The ball and the hole stand on the turf: the stage's bottom edge is the top of the grass. {%- endcomment %}
+        <div class="hero__stage" aria-hidden="true">
+          {% include sun.html class="sun--rise" %}
+          {% include ball.html class="ball--hero" %}
+          {% include flag.html class="flag--hero" %}
+        </div>
+        <div class="hero__get" id="get">
+          <div class="hero__card">
+            <div class="hero__actions">
+              {% include store-button.html %}
+              <a class="btn btn--ghost hero__try" href="#play">{{ t.hero.scroll }} <span aria-hidden="true">↓</span></a>
+            </div>
+            <p class="hero__note">{{ t.hero.free_note }}<br>{{ t.store.platform }}</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__turf" aria-hidden="true"></div>
+    </section>
+
+    <!-- Playable demo: the app's scoring screen, rebuilt for the web -->
+    <section class="section demo" id="play" aria-labelledby="demo-title">
+      <div class="wrap demo__grid">
+        <header class="section__head section__head--left">
+          <p class="eyebrow">{{ t.demo.eyebrow }}</p>
+          <h2 class="section__title" id="demo-title">{{ t.demo.title }}</h2>
+          <p class="section__intro">{{ t.demo.intro }}</p>
+          <p class="demo__note">{{ t.demo.result_note }}</p>
+        </header>
+        <div class="phone">
+          <div class="phone__screen scorer" data-demo>
+            <div class="scorer__hole">
+              <button class="scorer__arrow" type="button" data-prev aria-label="{{ t.demo.prev }}">‹</button>
+              <div class="scorer__holetext">
+                <span class="scorer__label">{{ t.demo.hole }}</span>
+                <b class="scorer__num" data-hole>1</b>
+                <span class="scorer__of">{{ t.demo.of }} <span data-holes>6</span> · {{ t.demo.par }} <span data-par>2</span></span>
+              </div>
+              <button class="scorer__arrow" type="button" data-next aria-label="{{ t.demo.next }}">›</button>
+            </div>
+            <div class="scorer__dots" data-dots aria-hidden="true"></div>
+            <ul class="scorer__players" data-players aria-live="polite"></ul>
+            <div class="scorer__foot">
+              <p class="scorer__leader" data-leader aria-live="polite"></p>
+              <button class="btn btn--turf scorer__go" type="button" data-go>{{ t.demo.next }}</button>
+            </div>
+            <div class="scorer__toast" data-toast hidden>{{ t.demo.hole_in_one }}</div>
+            <div class="scorer__done" data-done hidden>
+              {% include ball.html class="ball--done" mood="wink" %}
+              <p class="scorer__winner" data-winner></p>
+              <ol class="scorer__table" data-table></ol>
+              <div class="scorer__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-again>{{ t.demo.again }}</button>
+                <a class="btn btn--sun btn--sm" href="{{ site.store.url }}" rel="noopener" data-store-link{% if site.store.play_url %} data-play-url="{{ site.store.play_url }}"{% endif %}>{{ t.nav.get }}</a>
+              </div>
+            </div>
+            <canvas class="confetti" data-confetti aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <script type="application/json" id="demo-text">{{ t.demo | jsonify }}</script>
+      </div>
+    </section>
+
+    <!-- Playing together -->
+    <section class="section friends" id="friends" aria-labelledby="friends-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.friends.eyebrow }}</p>
+          <h2 class="section__title" id="friends-title">{{ t.friends.title }}</h2>
+          <p class="section__intro">{{ t.friends.intro }}</p>
+        </header>
+        <ol class="steps">
+          <li class="step step--1">
+            <div class="step__art" aria-hidden="true"><div class="qr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="code">K7P QR2</span></div>
+            <h3>{{ t.friends.step1_title }}</h3><p>{{ t.friends.step1_body }}</p>
+          </li>
+          <li class="step step--2">
+            <div class="step__art" aria-hidden="true"><div class="scan"><span></span></div></div>
+            <h3>{{ t.friends.step2_title }}</h3><p>{{ t.friends.step2_body }}</p>
+          </li>
+          <li class="step step--3">
+            <div class="step__art" aria-hidden="true"><div class="devices"><span class="dev dev--phone">3</span><span class="dev dev--watch">3</span><span class="dev dev--phone dev--b">3</span></div></div>
+            <h3>{{ t.friends.step3_title }}</h3><p>{{ t.friends.step3_body }}</p>
+          </li>
+        </ol>
+        <p class="friends__note">{{ t.friends.note }}</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.features.eyebrow }}</p>
+          <h2 class="section__title" id="features-title">{{ t.features.title }}</h2>
+        </header>
+        <ul class="features__grid">
+          {%- for f in t.features.items %}
+          <li class="feature feature--{{ forloop.index0 | modulo: 6 }}">
+            <span class="feature__icon">{% include icon.html name=f.icon %}</span>
+            <h3>{{ f.title }}</h3>
+            <p>{{ f.body }}</p>
+          </li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">{{ t.pricing.eyebrow }}</p>
+          <h2 class="section__title" id="pricing-title">{{ t.pricing.title }}</h2>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <h3 class="plan__name">{{ t.pricing.free_title }}</h3>
+            <p class="plan__price"><span class="js-price" data-amount="0">{{ t.pricing.free_price }}</span></p>
+            <ul>{% for i in t.pricing.free_items %}<li>{{ i }}</li>{% endfor %}</ul>
+          </article>
+          <article class="plan plan--host">
+            <h3 class="plan__name">{{ t.pricing.host_title }}</h3>
+            <p class="plan__price">{{ t.pricing.host_price }}</p>
+            <ul>{% for i in t.pricing.host_items %}<li>{{ i }}</li>{% endfor %}</ul>
+          </article>
+        </div>
+        <p class="pricing__promise">{{ t.pricing.promise }}</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap wrap--narrow">
+        <header class="section__head">
+          <h2 class="section__title" id="faq-title">{{ t.faq.title }}</h2>
+        </header>
+        {%- for item in t.faq.items %}
+        <details class="qa"{% if forloop.first %} open{% endif %}>
+          <summary>{{ item.q }}</summary>
+          <p>{{ item.a }}</p>
+        </details>
+        {%- endfor %}
+        <p class="faq__more"><a href="{{ base }}/support/">{{ t.footer.support }} →</a></p>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="section closing">
+      <div class="wrap closing__inner">
+        {% include ball.html class="ball--closing" mood="wink" %}
+        <h2 class="section__title">{{ t.cta.title }}</h2>
+        <p class="section__intro">{{ t.cta.body }}</p>
+        {% include store-button.html %}
+      </div>
+    </section>

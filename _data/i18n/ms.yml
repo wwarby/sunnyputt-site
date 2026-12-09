@@ -1,0 +1,257 @@
+meta:
+  locale: ms_MY
+  title: "{app}: kad skor golf mini untuk iPhone, Android dan Apple Watch"
+  description: "Catat skor golf mini tanpa pensel. Butang besar yang mesra, sehingga 6 pemain, kawan menyertai dengan mengimbas kod dari mana-mana telefon, skor di Apple Watch dan kad skor untuk dikongsi di akhir permainan."
+  og_title: "{app}: kad skor golf mini"
+  og_description: "Ketik untuk catat, imbas untuk sertai, kongsi pemenang. Kad skor golf mini paling mudah untuk iPhone, Android, iPad dan Apple Watch."
+  og_image_alt: "Kad skor {app} pada telefon, dengan bola golf yang tersenyum"
+
+nav:
+  skip: "Langkau ke kandungan"
+  home: "Laman utama {app}"
+  sections: "Bahagian"
+  play: "Cuba"
+  friends: "Main bersama"
+  features: "Ciri"
+  pricing: "Harga"
+  faq: "Soalan"
+  get: "Dapatkan {app}"
+
+store:
+  badge_alt: "Muat turun di App Store"
+  play_badge_alt: "Dapatkannya di Google Play"
+  platform: "iPhone, iPad, Apple Watch dan Android"
+  language: "Bahasa"
+
+hero:
+  eyebrow: "Golf mini · Crazy golf · Putt putt"
+  tagline: "Ketik. Putt. Menang."
+  lede: "Kad skor golf mini yang lebih pantas daripada pensel kecil itu. Butang besar yang mesra, skor semua orang di satu tempat, dan pemenang yang patut disorak."
+  free_note: "Percuma untuk dimuat turun dan disertai. {price} sekali untuk menganjurkan permainan sendiri."
+  scroll: "Cuba"
+
+demo:
+  eyebrow: "Cuba di sini"
+  title: "Catat beberapa lubang"
+  intro: "Ini kad skor {app} yang sebenar. Ketik tambah dan tolak untuk setiap pemain, kemudian pergi ke lubang seterusnya."
+  hole: "Lubang"
+  of: "daripada"
+  par: "Par"
+  next: "Lubang seterusnya"
+  prev: "Lubang sebelumnya"
+  finish: "Lihat keputusan"
+  more: "Satu pukulan lagi untuk {name}"
+  fewer: "Kurang satu pukulan untuk {name}"
+  leader: "{name} mendahului"
+  tie: "Seri di tempat teratas"
+  winner: "{name} menang!"
+  tie_winner: "Seri!"
+  hole_in_one: "Hole in one!"
+  score_total: "Jumlah"
+  score_under: "{n} bawah"
+  score_over: "{n} atas"
+  score_even: "tepat"
+  again: "Main lagi"
+  players: ["Sam", "Priya", "Leo"]
+  result_note: "Dalam aplikasi, anda akan berkongsi kad skor ini ke sembang kumpulan sekarang."
+
+friends:
+  eyebrow: "Main bersama"
+  title: "Kawan menyertai dalam beberapa saat"
+  intro: "Seorang memulakan permainan. Orang lain boleh membantu mencatat skor pada telefon atau jam sendiri, dan tiada siapa perlukan akaun."
+  step1_title: "Tunjukkan kod"
+  step1_body: "Ketik Jemput dan {app} memaparkan kod dan kod QR. Telefon berdekatan nampak permainan anda dengan sendiri."
+  step2_title: "Kawan mengimbasnya"
+  step2_body: "Mereka halakan kamera telefon ke kod. Pada iPhone {app} dibuka serta-merta, dan pada Android mereka mencatat skor terus dalam pelayar. Tiada apa untuk dipasang, dan menyertai sentiasa percuma."
+  step3_title: "Semua mencatat"
+  step3_body: "Sesiapa sahaja boleh memasukkan skor dan semua orang nampak serta-merta, walaupun anda sudah berpecah ke lubang berbeza."
+  note: "Permainan langsung melalui pelayan {app} kecil yang hanya nampak nama pertama dan skor, dan melupakannya beberapa hari selepas permainan."
+
+features:
+  eyebrow: "Semua yang anda perlukan"
+  title: "Aplikasi kecil, penuh pemikiran"
+  items:
+    - icon: tap
+      title: "Tak perlu menaip"
+      body: "Butang tambah dan tolak yang besar, atau ketik nombor untuk memilih dari roda. Sesuai dengan putter di tangan sebelah."
+    - icon: cap
+      title: "Had pukulan"
+      body: "Kebanyakan padang berhenti pada 6 atau 9 pukulan bagi setiap lubang. {app} menunjukkan 9+ dan teruskan, dan anda boleh ubah atau matikan had itu."
+    - icon: kids
+      title: "Handikap untuk kanak-kanak"
+      body: "Beri pemain yang lebih kecil satu atau dua pukulan bonus pada setiap lubang, supaya semua berpeluang menang."
+    - icon: flag
+      title: "Par jika mahu"
+      body: "Hidupkan par untuk lihat siapa di bawah atau di atas. Satu par untuk semua lubang, atau ubah mana-mana lubang secara berasingan."
+    - icon: watch
+      title: "Apple Watch"
+      body: "Catat skor dari pergelangan tangan dan biarkan telefon dalam poket. Putar Digital Crown untuk menukar lubang."
+    - icon: ipad
+      title: "Jadual besar pada tablet"
+      body: "Letakkan iPad atau tablet Android di kaunter dan lihat setiap skor untuk setiap lubang sekali gus."
+    - icon: share
+      title: "Kongsi pemenang"
+      body: "Selesai, dan {app} menghasilkan gambar kad skor yang ceria, dengan anugerah seperti Ace Machine dan Hot Streak, sedia untuk sembang kumpulan."
+    - icon: history
+      title: "Setiap permainan disimpan"
+      body: "Permainan lama kekal dalam telefon anda. Betulkan skor selepas tamat, atau mulakan perlawanan semula dengan pemain yang sama."
+    - icon: lock
+      title: "Peribadi sejak awal"
+      body: "Tiada akaun, tiada pendaftaran, tiada iklan dan tiada lokasi. Permainan anda kekal dalam peranti anda."
+
+pricing:
+  eyebrow: "Harga mudah"
+  title: "Percuma untuk ikut main. {price} untuk menganjurkan."
+  free_title: "Percuma"
+  free_price: "$0"
+  free_items:
+    - "Sertai permainan mana-mana kawan"
+    - "Catat skor pada iPhone, Android, iPad dan Apple Watch"
+    - "Simpan dan kongsi keputusan anda"
+  host_title: "Anjurkan permainan sendiri"
+  host_price: "{price} sekali"
+  host_items:
+    - "Mulakan seberapa banyak permainan, selama-lamanya"
+    - "Jemput kawan bermain secara percuma"
+    - "Dikongsi dengan keluarga melalui Perkongsian Keluarga pada iPhone"
+  promise: "Tiada iklan. Tiada langganan. Tiada akaun. Bayar sekali dan ia milik anda."
+
+faq:
+  title: "Soalan"
+  items:
+    - q: "Adakah {app} percuma?"
+      a: "Memuat turun {app} dan menyertai permainan kawan adalah percuma. Untuk memulakan permainan sendiri, ada satu pembelian {price}, sekali sahaja, tanpa langganan dan tanpa iklan."
+    - q: "Perlukah kawan saya memuat turun apa-apa?"
+      a: "Tidak. Mereka mengimbas kod anda dengan kamera telefon. Pada iPhone {app} dibuka serta-merta sebagai App Clip, dan pada Android kad skor dibuka dalam pelayar. Tiada apa untuk dipasang. Jika mahu aplikasinya, ia percuma."
+    - q: "Bolehkah pemain iPhone dan Android bermain bersama?"
+      a: "Boleh. Semua orang nampak kad skor yang sama secara langsung, apa pun telefon mereka, dan sesiapa yang ada telefon dan pelayar boleh menyertai."
+    - q: "Perlukah kami kekal berdekatan?"
+      a: "Hanya untuk menyertai. Selepas itu, skor semua orang kekal selaras melalui internet, jadi anda boleh berpecah ke lubang berbeza."
+    - q: "Bagaimana jika tiada isyarat di padang?"
+      a: "Teruskan mencatat. {app} menyimpan setiap ketikan dalam telefon anda dan mengemas kini semua orang apabila isyarat kembali."
+    - q: "Sesuaikah untuk crazy golf, putt putt dan golf pengembaraan?"
+      a: "Ya. {app} dibuat untuk semua jenis golf mini: 9, 18 atau 36 lubang, atau apa-apa bilangan sehingga 36."
+    - q: "Berapa ramai pemain boleh bermain?"
+      a: "Sehingga 6 pemain dalam satu permainan. Setiap orang mendapat warna sendiri."
+    - q: "Bagaimana handikap berfungsi?"
+      a: "Beri pemain pukulan bonus dan sebanyak itu ditolak daripada skornya pada setiap lubang, tetapi tidak pernah di bawah 1. Cara adil untuk si kecil mengalahkan orang dewasa."
+    - q: "Saya membelinya pada peranti lain. Bagaimana mendapatkannya semula?"
+      a: "Buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Ia percuma pada setiap peranti dengan Akaun Apple atau Akaun Google yang sama, dan pada iPhone untuk keluarga anda melalui Perkongsian Keluarga."
+
+cta:
+  title: "Pusingan seterusnya kami belanja"
+  body: "Muat turun {app} sebelum sampai di padang. Memulakan permainan hanya ambil sepuluh saat."
+
+footer:
+  privacy: "Privasi"
+  support: "Bantuan dan maklum balas"
+  more_by: "Lebih banyak aplikasi oleh {developer}"
+  copyright: "© {year} {developer}"
+  trademark: "Apple, logo Apple, iPhone, iPad dan Apple Watch ialah tanda dagangan Apple Inc. App Store ialah tanda perkhidmatan Apple Inc. Google Play dan logo Google Play ialah tanda dagangan Google LLC."
+
+support:
+  title: "Bantuan dan maklum balas"
+  meta_description: "Dapatkan bantuan dengan {app}, cadangkan penambahbaikan atau laporkan masalah. Kami membaca setiap mesej."
+  intro: "Tersekat, jumpa pepijat atau ada idea? Hantar mesej dan kami akan membalas, biasanya dalam sehari."
+  form_title: "Hantar mesej kepada kami"
+  kind_label: "Tentang apa?"
+  kind_question: "Satu soalan"
+  kind_idea: "Idea untuk menjadikan {app} lebih baik"
+  kind_bug: "Sesuatu tidak berfungsi"
+  message_label: "Mesej anda"
+  message_placeholder: "Ceritakan sebanyak yang anda mahu. Jika ada yang tidak kena, apa yang anda sedang lakukan ketika itu?"
+  email_label: "Alamat e-mel anda"
+  email_hint: "Supaya kami boleh membalas. Kami tidak akan menggunakannya untuk perkara lain."
+  send: "Hantar mesej"
+  sending: "Menghantar…"
+  sent: "Terima kasih! Mesej anda sedang dihantar. Kami akan membalas tidak lama lagi."
+  failed: "Maaf, mesej tidak dihantar. Semak sambungan anda dan cuba lagi."
+  too_short: "Sila tulis sedikit lagi."
+  bad_email: "Alamat e-mel itu kelihatan tidak betul."
+  in_app_title: "Dari aplikasi"
+  in_app_body: "Dalam {app}, ketik Tetapan, kemudian Bantuan dan maklum balas. Versi aplikasi anda ditambah secara automatik, yang membantu kami membetulkan masalah dengan lebih pantas."
+  restore_title: "Memulihkan pembelian"
+  restore_body: "Pada telefon baharu, buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Pastikan anda log masuk dengan Akaun Apple atau Akaun Google yang sama seperti semasa membeli."
+  join_title: "Menyertai permainan"
+  join_body: "Minta hos mengetik Jemput, kemudian halakan kamera ke kod QR, taip kod 6 huruf di Sertai permainan kawan, atau buka sahaja {app} berdekatan dan tunggu permainan mereka muncul."
+
+privacy:
+  title: "Privasi"
+  meta_description: "Apa yang {app} lakukan dengan maklumat anda, dalam bahasa mudah: sangat sedikit."
+  updated: "Kemas kini terakhir {date}"
+  body: |
+    <p class="doc__lede">Ringkasnya: {app} tiada akaun, tiada iklan dan tidak pernah bertanya di mana anda berada. Permainan anda tinggal dalam peranti anda.</p>
+    <h2>Permainan dalam peranti anda</h2>
+    <p>Nama permainan, nama pemain dan skor disimpan dalam telefon, tablet atau Apple Watch anda. Ia tidak meninggalkan peranti anda melainkan anda berkongsi permainan.</p>
+    <h2>Berkongsi permainan langsung</h2>
+    <p>Apabila anda menjemput kawan, permainan (namanya, nama pertama dan skor, tanpa butiran lain) melalui pelayan {app} kecil supaya semua peranti kekal selaras. Pelayan tiada akaun dan tidak menyimpan apa-apa lagi tentang anda. Permainan dipadam daripadanya secara automatik tiga hari selepas perubahan terakhir.</p>
+    <p>Supaya setiap rakan mengekalkan pemain yang dipilihnya, apl, App Clip dan halaman pelayar turut menghantar kod rawak, yang dibuat pada peranti anda kali pertama dan tidak dipautkan kepada anda. Pelayan hanya menyimpan bentuk yang diacak daripadanya, di dalam permainan, dan memadamnya bersama permainan.</p>
+    <h2>Permainan berdekatan</h2>
+    <p>Untuk menunjukkan permainan anda kepada telefon berdekatan, {app} menggunakan Bluetooth. Ia hanya menyiarkan kod sertai enam aksara, dan hanya semasa jemputan dibuka. Ia tidak pernah menggunakan lokasi anda.</p>
+    <h2>Menyertai tanpa aplikasi</h2>
+    <p>Jika anda menyertai dengan App Clip pada iPhone, atau dalam pelayar pada mana-mana telefon, tiada apa dikumpul selain permainan yang dikongsi itu sendiri dan kod rawak itu. Pelayar menyimpan salinan permainan dalam telefon anda supaya tiada yang hilang apabila dimuat semula.</p>
+    <p>Satu pengecualian: jika ada yang tidak kena pada halaman laman web ini, ia menghantar laporan ralat kepada Sentry dengan alamat halaman, ralat dan jenis pelayar anda, tidak sekali-kali nama, markah atau apa-apa yang mengenal pasti anda.</p>
+    <h2>Laporan ranap dan statistik tanpa nama</h2>
+    <p>Aplikasi penuh menghantar laporan ranap kepada Sentry supaya kami boleh membetulkan pepijat, dan kiraan penggunaan tanpa nama kepada TelemetryDeck (contohnya berapa banyak permainan dimulakan). Kedua-duanya tidak termasuk nama, skor, butiran hubungan atau apa-apa yang mengenal pasti anda.</p>
+    <h2>Mesej yang anda hantar</h2>
+    <p>Jika anda menghubungi kami dari aplikasi atau laman web ini, kami menerima mesej anda, alamat e-mel yang anda berikan, serta versi aplikasi dan jenis peranti. Kami hanya menggunakannya untuk membalas anda.</p>
+    <h2>Pembelian</h2>
+    <p>Pembelian dikendalikan oleh Apple atau Google. Kami tidak pernah melihat butiran pembayaran anda.</p>
+    <h2>Kanak-kanak</h2>
+    <p>{app} sesuai untuk semua peringkat umur dan tidak mengumpul maklumat peribadi daripada kanak-kanak.</p>
+
+join:
+  title: "Sertai permainan"
+  meta_description: "Sertai permainan golf mini {app} kawan anda."
+  heading: "Anda dijemput ke permainan golf mini"
+  holes: "{n} lubang"
+  with_players: "Bersama {names}"
+  app_title: "Lebih suka aplikasi?"
+  app_body: "Dapatkan {app} percuma, kemudian taip kod ini di Sertai permainan kawan."
+  copy: "Salin kod permainan"
+  copied: "Disalin!"
+  code_label: "Kod permainan"
+  no_code: "Minta hos mengetik Jemput dan tunjukkan kod mereka."
+
+play:
+  button: "Main dalam pelayar"
+  button_note: "Tiada apa untuk dipasang. Berfungsi pada mana-mana telefon."
+  loading: "Mencari permainan…"
+  not_found: "Kami tidak menemui permainan itu. Semak kod dengan hos. Permainan dipadam tiga hari selepas tamat."
+  failed: "Kami tidak dapat mencapai permainan sekarang. Semak sambungan anda dan cuba lagi."
+  retry: "Cuba lagi"
+  live: "Langsung"
+  offline: "Luar talian: skor disimpan dan akan diselaraskan"
+  standings: "Skor setakat ini"
+  back: "Kembali mencatat"
+  finished: "Hos telah menamatkan permainan ini."
+  who: "Siapa anda?"
+  who_note: "Ketik nama anda, atau tambah diri anda ke permainan."
+  your_name: "Nama anda"
+  add: "Tambah saya"
+  full: "Permainan ini sudah ada enam pemain."
+  watch: "Saya cuma catat skor"
+  you: "Anda"
+  playing_as: "Bermain sebagai {name}"
+  watching: "Mencatat skor"
+  change: "Tukar"
+  same_title: "{name} sudah bermain"
+  same_body: "Adakah itu anda?"
+  same_yes: "Ya, itu saya"
+  cancel: "Batal"
+  taken: "Sudah dipilih"
+  watch_only: "Saya cuma menonton"
+  watching_only: "Menonton"
+  who_note_own: "Pilih nama anda untuk mencatat skor sendiri. Anda akan nampak skor semua orang."
+  whos_here: "Siapa yang ada"
+  is_online: "Dalam talian"
+  is_offline: "Luar talian"
+  role_host: "Hos"
+  role_cohost: "Hos bersama"
+  role_own: "Skor sendiri"
+  pick_taken: "{name} sudah dipilih. Pilih nama lain."
+
+notfound:
+  title: "Halaman tidak ditemui"
+  body: "Yang ini jatuh ke dalam air. Mari kembali ke padang."
+  back: "Kembali ke lubang pertama"

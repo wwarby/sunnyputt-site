@@ -1,0 +1,63 @@
+# Every language the site is published in, in the order shown in the language
+# menus. A new language: add its row, run scripts/new-language.sh <code> (page
+# stubs) and translate _data/i18n/<code>.yml; enabled: false hides it.
+# code = file name in _data/i18n, hreflang = what search engines see,
+# slug = URL folder (English lives at the root), dir = text direction.
+- { code: en,      hreflang: en,      slug: "",       name: English,            dir: ltr, enabled: true }
+- { code: af,      hreflang: af,      slug: af,       name: Afrikaans,          dir: ltr, enabled: true }
+- { code: am,      hreflang: am,      slug: am,       name: አማርኛ,               dir: ltr, enabled: true }
+- { code: ar,      hreflang: ar,      slug: ar,       name: العربية,            dir: rtl, enabled: true }
+- { code: bg,      hreflang: bg,      slug: bg,       name: Български,          dir: ltr, enabled: true }
+- { code: bn,      hreflang: bn,      slug: bn,       name: বাংলা,               dir: ltr, enabled: true }
+- { code: ca,      hreflang: ca,      slug: ca,       name: Català,             dir: ltr, enabled: true }
+- { code: cs,      hreflang: cs,      slug: cs,       name: Čeština,            dir: ltr, enabled: true }
+- { code: da,      hreflang: da,      slug: da,       name: Dansk,              dir: ltr, enabled: true }
+- { code: de,      hreflang: de,      slug: de,       name: Deutsch,            dir: ltr, enabled: true }
+- { code: el,      hreflang: el,      slug: el,       name: Ελληνικά,           dir: ltr, enabled: true }
+- { code: es,      hreflang: es-ES,   slug: es,       name: Español (España),   dir: ltr, enabled: true }
+- { code: es-419,  hreflang: es-419,  slug: es-419,   name: Español (Latinoamérica), dir: ltr, enabled: true }
+- { code: et,      hreflang: et,      slug: et,       name: Eesti,              dir: ltr, enabled: true }
+- { code: fa,      hreflang: fa,      slug: fa,       name: فارسی,              dir: rtl, enabled: true }
+- { code: fi,      hreflang: fi,      slug: fi,       name: Suomi,              dir: ltr, enabled: true }
+- { code: fr,      hreflang: fr-FR,   slug: fr,       name: Français (France),  dir: ltr, enabled: true }
+- { code: fr-CA,   hreflang: fr-CA,   slug: fr-ca,    name: Français (Canada),  dir: ltr, enabled: true }
+- { code: gu,      hreflang: gu,      slug: gu,       name: ગુજરાતી,             dir: ltr, enabled: true }
+- { code: he,      hreflang: he,      slug: he,       name: עברית,              dir: rtl, enabled: true }
+- { code: hi,      hreflang: hi,      slug: hi,       name: हिन्दी,               dir: ltr, enabled: true }
+- { code: hr,      hreflang: hr,      slug: hr,       name: Hrvatski,           dir: ltr, enabled: true }
+- { code: hu,      hreflang: hu,      slug: hu,       name: Magyar,             dir: ltr, enabled: true }
+- { code: id,      hreflang: id,      slug: id,       name: Bahasa Indonesia,   dir: ltr, enabled: true }
+- { code: is,      hreflang: is,      slug: is,       name: Íslenska,           dir: ltr, enabled: true }
+- { code: it,      hreflang: it,      slug: it,       name: Italiano,           dir: ltr, enabled: true }
+- { code: ja,      hreflang: ja,      slug: ja,       name: 日本語,              dir: ltr, enabled: true }
+- { code: kk,      hreflang: kk,      slug: kk,       name: Қазақ тілі,         dir: ltr, enabled: true }
+- { code: kn,      hreflang: kn,      slug: kn,       name: ಕನ್ನಡ,               dir: ltr, enabled: true }
+- { code: ko,      hreflang: ko,      slug: ko,       name: 한국어,              dir: ltr, enabled: true }
+- { code: lt,      hreflang: lt,      slug: lt,       name: Lietuvių,           dir: ltr, enabled: true }
+- { code: lv,      hreflang: lv,      slug: lv,       name: Latviešu,           dir: ltr, enabled: true }
+- { code: mk,      hreflang: mk,      slug: mk,       name: Македонски,         dir: ltr, enabled: true }
+- { code: ml,      hreflang: ml,      slug: ml,       name: മലയാളം,             dir: ltr, enabled: true }
+- { code: mr,      hreflang: mr,      slug: mr,       name: मराठी,               dir: ltr, enabled: true }
+- { code: ms,      hreflang: ms,      slug: ms,       name: Bahasa Melayu,      dir: ltr, enabled: true }
+- { code: nl,      hreflang: nl,      slug: nl,       name: Nederlands,         dir: ltr, enabled: true }
+- { code: "no",    hreflang: nb,      slug: "no",     name: Norsk,              dir: ltr, enabled: true }
+- { code: pa,      hreflang: pa,      slug: pa,       name: ਪੰਜਾਬੀ,              dir: ltr, enabled: true }
+- { code: pl,      hreflang: pl,      slug: pl,       name: Polski,             dir: ltr, enabled: true }
+- { code: pt-BR,   hreflang: pt-BR,   slug: pt-br,    name: Português (Brasil), dir: ltr, enabled: true }
+- { code: pt-PT,   hreflang: pt-PT,   slug: pt-pt,    name: Português (Portugal), dir: ltr, enabled: true }
+- { code: ro,      hreflang: ro,      slug: ro,       name: Română,             dir: ltr, enabled: true }
+- { code: ru,      hreflang: ru,      slug: ru,       name: Русский,            dir: ltr, enabled: true }
+- { code: sk,      hreflang: sk,      slug: sk,       name: Slovenčina,         dir: ltr, enabled: true }
+- { code: sl,      hreflang: sl,      slug: sl,       name: Slovenščina,        dir: ltr, enabled: true }
+- { code: sr,      hreflang: sr,      slug: sr,       name: Српски,             dir: ltr, enabled: true }
+- { code: sv,      hreflang: sv,      slug: sv,       name: Svenska,            dir: ltr, enabled: true }
+- { code: ta,      hreflang: ta,      slug: ta,       name: தமிழ்,              dir: ltr, enabled: true }
+- { code: te,      hreflang: te,      slug: te,       name: తెలుగు,             dir: ltr, enabled: true }
+- { code: th,      hreflang: th,      slug: th,       name: ไทย,                dir: ltr, enabled: true }
+- { code: tr,      hreflang: tr,      slug: tr,       name: Türkçe,             dir: ltr, enabled: true }
+- { code: uk,      hreflang: uk,      slug: uk,       name: Українська,         dir: ltr, enabled: true }
+- { code: ur,      hreflang: ur,      slug: ur,       name: اردو,               dir: rtl, enabled: true }
+- { code: vi,      hreflang: vi,      slug: vi,       name: Tiếng Việt,         dir: ltr, enabled: true }
+- { code: zh-Hans, hreflang: zh-Hans, slug: zh-hans,  name: 简体中文,            dir: ltr, enabled: true }
+- { code: zh-Hant, hreflang: zh-Hant, slug: zh-hant,  name: 繁體中文（台灣）,     dir: ltr, enabled: true }
+- { code: zh-HK,   hreflang: zh-HK,   slug: zh-hk,    name: 繁體中文（香港）,     dir: ltr, enabled: true }
