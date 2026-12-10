@@ -12,3 +12,4 @@ bundle install && bundle exec jekyll serve   # http://localhost:4000
 - `/.well-known/apple-app-site-association` lets invite links open the app or the App Clip.
 - `assets/js/site.js` runs the playable scorer demo on the home page, the support form and the join page.
 - `assets/js/play.js` is the browser scorer on `join/`, including "Who are you?" and adding yourself as a player. Test it end to end with `node scripts/test-play.mjs`: it runs the app repo's relay locally (`RELAY_DIR`, default `../sunnyputt/relay`) and plays a shared game in two browsers and a simulated phone.
+- Favicons (`favicon.ico`, `favicon-32.png`, `favicon.png`, `favicon-192.png`, `apple-touch-icon.png`): rendered from the app icon by `python3 scripts/favicons.py` (needs Pillow; source defaults to `../sunnyputt/Resources/Assets.xcassets/AppIcon.appiconset/icon-light.png`). All have iOS-style rounded corners and transparent outsides; re-run it whenever the app icon changes.
