@@ -14,9 +14,10 @@ app:
   team_id: 57KPKGV2SY
   launched: 2026
 
-# Error reporting: Sentry project sunnyputt-site (william-warby, EU). The loader key is the
+# Error reporting: Sentry project sunnyputt-site. The loader key is the
 # project's public DSN key, safe to publish. See _includes/sentry.html for the rules.
 sentry:
+  project: sunnyputt-site
   loader_key: 297e055ae45d88b7e627d01e95663d4f
 
 # Store details. The download buttons link to store.url and play_url. Set
