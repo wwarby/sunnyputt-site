@@ -180,10 +180,11 @@
     <h2>Hry poblíž</h2>
     <p>Aby vaši hru viděly telefony poblíž, {app} používá Bluetooth. Vysílá jen šestimístný kód a jen dokud je pozvánka otevřená. Vaši polohu nikdy nepoužívá.</p>
     <h2>Připojení bez aplikace</h2>
-    <p>Když se připojíte přes App Clip na iPhonu nebo v prohlížeči jakéhokoli telefonu, nesbírá se nic kromě samotné sdílené hry a onoho náhodného kódu. Prohlížeč si uloží kopii hry do telefonu, aby se po obnovení stránky nic neztratilo.</p>
+    <p>Když se připojíte přes App Clip na iPhonu nebo v prohlížeči jakéhokoli telefonu, nesbírá se nic kromě samotné sdílené hry a onoho náhodného kódu a anonymních počtů návštěv popsaných níže. Prohlížeč si uloží kopii hry do telefonu, aby se po obnovení stránky nic neztratilo.</p>
     <p>Jedna výjimka: pokud se na stránce tohoto webu něco pokazí, odešle hlášení o chybě do Sentry s adresou stránky, chybou a typem prohlížeče, nikdy jména, skóre ani nic, co by vás identifikovalo.</p>
     <h2>Hlášení o pádech a anonymní statistiky</h2>
-    <p>Plná aplikace posílá hlášení o pádech do Sentry, abychom mohli opravovat chyby, a anonymní počty použití do TelemetryDeck (například kolik her se založí). Ani jedno neobsahuje jména, skóre, kontakty ani nic, co by vás identifikovalo.</p>
+    <p>Plná aplikace posílá hlášení o pádech do služby Sentry, abychom mohli opravovat chyby, a anonymní statistiky používání na náš vlastní server, například kolik her se spustí a které obrazovky se používají. Nikdy nezahrnují jména, skóre, kódy her, kontaktní údaje ani nic, co napíšete, a nesdílíme je s nikým. Každá kopie aplikace při prvním otevření vytvoří náhodné číslo, abychom počítali lidi, a ne klepnutí; zmizí, když aplikaci smažete. Vaše internetová adresa slouží jen k určení země a regionu a nikdy se neukládá. Chcete-li to vypnout, otevřete v aplikaci Nastavení a vypněte Sdílet anonymní statistiky používání.</p>
+    <p id="statistics">Tato webová stránka počítá návštěvy stejným způsobem, bez cookies a bez ukládání čehokoli do vašeho zařízení, a nedokáže vás poznat z jednoho dne na druhý. <a href="#statistics" data-analytics-opt-out>Nepočítat mé návštěvy</a><span data-analytics-opt-in hidden>Vaše návštěvy se v tomto prohlížeči nepočítají. <a href="#statistics">Počítat je znovu</a></span></p>
     <h2>Zprávy, které nám pošlete</h2>
     <p>Pokud nám napíšete z aplikace nebo z tohoto webu, dostaneme vaši zprávu, zadaný e-mail, verzi aplikace a typ zařízení. Používáme je jen k odpovědi.</p>
     <h2>Nákupy</h2>

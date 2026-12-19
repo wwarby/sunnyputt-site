@@ -2,7 +2,7 @@
 <p class="doc__lede">{{ t.support.intro }}</p>
 
 <h2>{{ t.support.form_title }}</h2>
-<form class="form" data-support action="{{ site.relay }}/v1/support" method="post" novalidate>
+<form class="form" data-support data-analytics-form="support" action="{{ site.relay }}/v1/support" method="post" novalidate>
   <fieldset class="form__kinds">
     <legend>{{ t.support.kind_label }}</legend>
     <label class="kind"><input type="radio" name="kind" value="question" checked><span>{{ t.support.kind_question }}</span></label>

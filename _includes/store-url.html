@@ -1,0 +1,11 @@
+{%- comment -%}
+  A store link with campaign tokens, so App Store Connect (ct, pt) and Play Console (utm_)
+  show which page and button sent each install. include.store: apple or play;
+  include.placement: hero, closing, join, nav, bar. pt is the App Store Connect provider ID
+  (store.provider_token in _config.yml), added once it's set.
+{%- endcomment -%}
+{%- if include.store == 'play' -%}
+{{ site.store.play_url }}&utm_source=sunnyputt.wwarby.com&utm_medium=site&utm_campaign={{ include.placement }}
+{%- else -%}
+{{ site.store.url }}?ct=site-{{ include.placement }}&mt=8{% if site.store.provider_token %}&pt={{ site.store.provider_token }}{% endif %}
+{%- endif -%}

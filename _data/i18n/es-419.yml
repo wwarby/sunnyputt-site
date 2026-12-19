@@ -180,10 +180,11 @@
     <h2>Partidas cercanas</h2>
     <p>Para mostrar tu juego a los celulares cercanos, {app} usa Bluetooth. Solo emite el código de seis caracteres, y solo mientras la invitación está abierta. Nunca usa tu ubicación.</p>
     <h2>Unirse sin la app</h2>
-    <p>Si te unes con el App Clip en iPhone, o en el navegador de cualquier celular, no se recopila nada aparte del juego compartido y ese código aleatorio. El navegador guarda una copia del juego en tu celular para que no se pierda nada al recargar.</p>
+    <p>Si te unes con el App Clip en iPhone, o en el navegador de cualquier celular, no se recopila nada aparte del juego compartido y ese código aleatorio y los recuentos anónimos de visitas descritos abajo. El navegador guarda una copia del juego en tu celular para que no se pierda nada al recargar.</p>
     <p>Una excepción: si algo falla en una página de este sitio, envía un informe de error a Sentry con la dirección de la página, el error y el tipo de navegador, nunca nombres, puntajes ni nada que te identifique.</p>
     <h2>Informes de fallos y estadísticas anónimas</h2>
-    <p>La app completa envía informes de fallos a Sentry para que podamos arreglarlos, y recuentos de uso anónimos a TelemetryDeck (por ejemplo, cuántas partidas se empiezan). Ninguno incluye nombres, puntos, datos de contacto ni nada que te identifique.</p>
+    <p>La app completa envía los informes de fallos a Sentry para que podamos corregir errores, y estadísticas de uso anónimas a nuestro propio servidor, por ejemplo cuántas partidas se empiezan y qué pantallas se usan. Nunca incluyen nombres, puntajes, códigos de juego, datos de contacto ni nada de lo que escribas, y no las compartimos con nadie. Cada copia de la app genera un número aleatorio la primera vez que se abre, para contar personas y no toques; se borra cuando eliminas la app. Tu dirección de internet solo se usa para saber tu país y región, y nunca se guarda. Para desactivarlo, abre Configuración en la app y desactiva Compartir estadísticas de uso anónimas.</p>
+    <p id="statistics">Este sitio web cuenta las visitas de la misma manera, sin cookies y sin guardar nada en tu dispositivo, y no puede reconocerte de un día para otro. <a href="#statistics" data-analytics-opt-out>No contar mis visitas</a><span data-analytics-opt-in hidden>Tus visitas no se cuentan en este navegador. <a href="#statistics">Volver a contarlas</a></span></p>
     <h2>Mensajes que nos envías</h2>
     <p>Si nos escribes desde la app o esta web, recibimos tu mensaje, el correo que nos des, la versión de la app y el tipo de dispositivo. Solo los usamos para responderte.</p>
     <h2>Compras</h2>

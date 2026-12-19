@@ -189,10 +189,11 @@ privacy:
     <h2>Netoliese esantys žaidimai</h2>
     <p>Kad parodytų jūsų žaidimą netoliese esantiems telefonams, {app} naudoja Bluetooth. Jis transliuoja tik šešių simbolių prisijungimo kodą ir tik tol, kol kvietimas atviras. Jūsų vietos jis niekada nenaudoja.</p>
     <h2>Prisijungimas be programėlės</h2>
-    <p>Jei prisijungiate per App Clip iPhone arba bet kurio telefono naršyklėje, nerenkama nieko, išskyrus patį bendrinamą žaidimą ir tą atsitiktinį kodą. Naršyklė laiko žaidimo kopiją jūsų telefone, kad perkrovus nieko neprarastumėte.</p>
+    <p>Jei prisijungiate per App Clip iPhone arba bet kurio telefono naršyklėje, nerenkama nieko, išskyrus patį bendrinamą žaidimą ir tą atsitiktinį kodą ir žemiau aprašytus anoniminius apsilankymų skaičius. Naršyklė laiko žaidimo kopiją jūsų telefone, kad perkrovus nieko neprarastumėte.</p>
     <p>Viena išimtis: jei šios svetainės puslapyje kas nors nepavyksta, jis siunčia Sentry klaidos ataskaitą su puslapio adresu, klaida ir jūsų naršyklės tipu, niekada vardų, rezultatų ar ko nors, kas jus identifikuotų.</p>
     <h2>Strigčių ataskaitos ir anoniminė statistika</h2>
-    <p>Pilna programėlė siunčia strigčių ataskaitas į Sentry, kad galėtume taisyti klaidas, ir anoniminius naudojimo skaičius į TelemetryDeck (pavyzdžiui, kiek žaidimų pradėta). Nė viena neapima vardų, rezultatų, kontaktų ar ko nors, kas jus identifikuotų.</p>
+    <p>Visa programėlė siunčia strigčių ataskaitas į Sentry, kad galėtume taisyti klaidas, ir anoniminę naudojimo statistiką į savo serverį, pavyzdžiui, kiek žaidimų pradedama ir kurie ekranai naudojami. Jose niekada nėra vardų, taškų, žaidimo kodų, kontaktinių duomenų ar ko nors, ką įvedate, ir mes jų niekam neperduodame. Kiekviena programėlės kopija pirmą kartą atidarius sukuria atsitiktinį skaičių, kad skaičiuotume žmones, o ne bakstelėjimus; jis dingsta ištrynus programėlę. Jūsų interneto adresas naudojamas tik šaliai ir regionui nustatyti ir niekada neišsaugomas. Norėdami tai išjungti, atidarykite programėlės Nustatymus ir išjunkite Bendrinti anoniminę naudojimo statistiką.</p>
+    <p id="statistics">Ši svetainė skaičiuoja apsilankymus tuo pačiu būdu, be slapukų ir nieko neišsaugodama jūsų įrenginyje, ir negali atpažinti jūsų iš vienos dienos į kitą. <a href="#statistics" data-analytics-opt-out>Neskaičiuoti mano apsilankymų</a><span data-analytics-opt-in hidden>Jūsų apsilankymai šioje naršyklėje neskaičiuojami. <a href="#statistics">Skaičiuoti vėl</a></span></p>
     <h2>Jūsų siunčiamos žinutės</h2>
     <p>Jei susisiekiate su mumis iš programėlės ar šios svetainės, gauname jūsų žinutę, nurodytą el. pašto adresą, programėlės versiją ir įrenginio tipą. Naudojame juos tik tam, kad jums atsakytume.</p>
     <h2>Pirkiniai</h2>

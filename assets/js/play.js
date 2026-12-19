@@ -228,7 +228,13 @@
   // One panel at a time. The scene's heading and the app download stay up while
   // the friend decides; once they are playing, the scorer gets the room.
   var current = null;
+  // Anonymous usage counts (window.usage, the analytics script): each step of the
+  // join funnel once per page view, never names, codes or scores.
+  // (screen() can run before this line does, so the set is made on first use.)
+  var seenScreens;
   function screen(name) {
+    seenScreens = seenScreens || {};
+    if (!seenScreens[name]) { seenScreens[name] = 1; if (window.usage) window.usage.track('scorer_screen', { screen: name }); }
     current = name;
     ['nocode', 'start', 'loading', 'error', 'who', 'scorer', 'results'].forEach(function (n) {
       var el = page.querySelector('[data-screen="' + n + '"]'); if (el) el.hidden = n !== name;
@@ -237,6 +243,7 @@
     page.classList.toggle('is-playing', name === 'scorer' || name === 'results');
   }
   function fail(kind) {
+    if (window.usage) window.usage.track('scorer_error', { kind: kind === 'notfound' ? 'not_found' : 'failed' });
     $('[data-error]').textContent = kind === 'notfound' ? text.not_found : text.failed;
     screen('error');
   }

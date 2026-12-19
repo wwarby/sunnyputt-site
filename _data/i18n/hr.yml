@@ -180,10 +180,11 @@
     <h2>Obližnje igre</h2>
     <p>Kako bi vašu igru pokazao obližnjim mobitelima, {app} koristi Bluetooth. Emitira samo šesteroznamenkasti kod i samo dok je pozivnica otvorena. Nikad ne koristi vašu lokaciju.</p>
     <h2>Pridruživanje bez aplikacije</h2>
-    <p>Ako se pridružite putem App Clipa na iPhoneu ili u pregledniku bilo kojeg mobitela, ne prikuplja se ništa osim same dijeljene igre i tog nasumičnog koda. Preglednik čuva kopiju igre na vašem mobitelu kako se ništa ne bi izgubilo pri ponovnom učitavanju.</p>
+    <p>Ako se pridružite putem App Clipa na iPhoneu ili u pregledniku bilo kojeg mobitela, ne prikuplja se ništa osim same dijeljene igre i tog nasumičnog koda i anonimnog brojanja posjeta opisanog u nastavku. Preglednik čuva kopiju igre na vašem mobitelu kako se ništa ne bi izgubilo pri ponovnom učitavanju.</p>
     <p>Jedna iznimka: ako nešto pođe po zlu na stranici ove web-lokacije, ona šalje izvješće o pogrešci Sentryju s adresom stranice, pogreškom i vrstom vašeg preglednika, nikada imena, rezultate ni išta što vas identificira.</p>
     <h2>Izvješća o rušenju i anonimna statistika</h2>
-    <p>Puna aplikacija šalje izvješća o rušenju u Sentry kako bismo mogli popraviti greške, a anonimne brojke korištenja u TelemetryDeck (na primjer koliko je igara pokrenuto). Ni jedno ne sadrži imena, rezultate, kontakte ni išta što vas identificira.</p>
+    <p>Cijela aplikacija šalje izvješća o padovima na Sentry kako bismo mogli ispravljati greške, i anonimnu statistiku korištenja na naš vlastiti poslužitelj, primjerice koliko se igara pokrene i koji se zasloni koriste. Nikad ne uključuju imena, rezultate, kodove igara, kontaktne podatke ni ono što upišete, i ne dijelimo ih ni s kim. Svaka kopija aplikacije pri prvom otvaranju stvara slučajan broj, kako bismo brojali ljude, a ne dodire; nestaje kad izbrišete aplikaciju. Vaša internetska adresa koristi se samo za određivanje vaše države i regije i nikad se ne pohranjuje. Da biste to isključili, otvorite Postavke u aplikaciji i isključite Dijeli anonimnu statistiku korištenja.</p>
+    <p id="statistics">Ova web-stranica broji posjete na isti način, bez kolačića i bez spremanja ičega na vaš uređaj, i ne može vas prepoznati od jednog dana do drugog. <a href="#statistics" data-analytics-opt-out>Ne broji moje posjete</a><span data-analytics-opt-in hidden>Vaše posjete ne broje se u ovom pregledniku. <a href="#statistics">Ponovno ih broji</a></span></p>
     <h2>Poruke koje nam šaljete</h2>
     <p>Ako nam pišete iz aplikacije ili s ove stranice, primamo vašu poruku, adresu e-pošte koju navedete, verziju aplikacije i vrstu uređaja. Koristimo ih samo za odgovor.</p>
     <h2>Kupnje</h2>

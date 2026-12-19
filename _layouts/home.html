@@ -21,7 +21,7 @@ layout: base
         <div class="hero__get" id="get">
           <div class="hero__card">
             <div class="hero__actions">
-              {% include store-button.html %}
+              {% include store-button.html placement='hero' %}
               <a class="btn btn--ghost hero__try" href="#play">{{ t.hero.scroll }} <span aria-hidden="true">↓</span></a>
             </div>
             <p class="hero__note">{{ t.hero.free_note }}<br>{{ t.store.platform }}</p>
@@ -64,7 +64,7 @@ layout: base
               <ol class="scorer__table" data-table></ol>
               <div class="scorer__actions">
                 <button class="btn btn--ghost btn--sm" type="button" data-again>{{ t.demo.again }}</button>
-                <a class="btn btn--sun btn--sm" href="{{ site.store.url }}" rel="noopener" data-store-link{% if site.store.play_url %} data-play-url="{{ site.store.play_url }}"{% endif %}>{{ t.nav.get }}</a>
+                <a class="btn btn--sun btn--sm" href="{% include store-url.html store='apple' placement='bar' %}" rel="noopener" data-store-link data-placement="bar"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='bar' %}"{% endif %}>{{ t.nav.get }}</a>
               </div>
             </div>
             <canvas class="confetti" data-confetti aria-hidden="true"></canvas>
@@ -164,6 +164,6 @@ layout: base
         {% include ball.html class="ball--closing" mood="wink" %}
         <h2 class="section__title">{{ t.cta.title }}</h2>
         <p class="section__intro">{{ t.cta.body }}</p>
-        {% include store-button.html %}
+        {% include store-button.html placement='closing' %}
       </div>
     </section>
