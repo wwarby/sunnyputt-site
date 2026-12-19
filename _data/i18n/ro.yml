@@ -180,10 +180,11 @@
     <h2>Jocuri din apropiere</h2>
     <p>Ca să-ți arate jocul telefoanelor din apropiere, {app} folosește Bluetooth. Transmite doar codul de șase caractere și doar cât timp invitația e deschisă. Nu îți folosește niciodată locația.</p>
     <h2>Intrare fără aplicație</h2>
-    <p>Dacă intri cu App Clip pe iPhone sau în browserul oricărui telefon, nu se colectează nimic în afară de jocul partajat și acel cod aleatoriu. Browserul păstrează o copie a jocului pe telefonul tău, ca să nu se piardă nimic la reîncărcare.</p>
+    <p>Dacă intri cu App Clip pe iPhone sau în browserul oricărui telefon, nu se colectează nimic în afară de jocul partajat și acel cod aleatoriu și numărările anonime ale vizitelor descrise mai jos. Browserul păstrează o copie a jocului pe telefonul tău, ca să nu se piardă nimic la reîncărcare.</p>
     <p>O excepție: dacă ceva nu merge bine pe o pagină a acestui site, aceasta trimite un raport de eroare către Sentry cu adresa paginii, eroarea și tipul browserului tău, niciodată nume, scoruri sau ceva care te identifică.</p>
     <h2>Rapoarte de erori și statistici anonime</h2>
-    <p>Aplicația completă trimite rapoarte de erori către Sentry, ca să putem repara problemele, și numărători anonime de utilizare către TelemetryDeck (de exemplu câte jocuri au fost pornite). Niciunul nu conține nume, scoruri, date de contact sau ceva ce v-ar identifica.</p>
+    <p>Aplicația completă trimite rapoartele de blocaj către Sentry ca să putem repara erorile, iar statisticile de utilizare anonime către propriul nostru server, de exemplu câte jocuri încep și ce ecrane sunt folosite. Ele nu includ niciodată nume, scoruri, coduri de joc, date de contact sau ceea ce scrii și nu le împărtășim nimănui. Fiecare copie a aplicației generează un număr aleatoriu la prima deschidere, ca să numărăm oameni, nu atingeri; acesta dispare când ștergi aplicația. Adresa ta de internet este folosită doar ca să aflăm țara și regiunea ta și nu este stocată niciodată. Ca să dezactivezi asta, deschide Setări în aplicație și oprește Trimite statistici de utilizare anonime.</p>
+    <p id="statistics">Acest site numără vizitele în același mod, fără cookie-uri și fără să salveze nimic pe dispozitivul tău, și nu te poate recunoaște de la o zi la alta. <a href="#statistics" data-analytics-opt-out>Nu număra vizitele mele</a><span data-analytics-opt-in hidden>Vizitele tale nu sunt numărate în acest browser. <a href="#statistics">Numără-le din nou</a></span></p>
     <h2>Mesajele pe care ni le trimiteți</h2>
     <p>Dacă ne scrieți din aplicație sau de pe acest site, primim mesajul, adresa de e-mail dată, versiunea aplicației și tipul dispozitivului. Le folosim doar pentru a vă răspunde.</p>
     <h2>Achiziții</h2>

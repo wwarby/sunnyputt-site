@@ -278,7 +278,7 @@ await check("a link with the share message glued onto the code still opens the g
     const glued = tail ? `${code}${tail.startsWith("%") ? tail : encodeURIComponent(tail)}` : `${code.slice(0, 3).toLowerCase()}-${code.slice(3)}`;
     await page.goto(`${web}/join/?c=${glued}`);
     await until("the game details", async () => (await page.locator("[data-invite-game]").textContent()) === "Pier");
-    assert.equal(await page.locator("[data-code]").textContent(), `${code.slice(0, 3)} ${code.slice(3)}`);
+    assert.equal(await page.locator("b[data-code]").textContent(), `${code.slice(0, 3)} ${code.slice(3)}`);
     assert.equal(new URL(page.url()).searchParams.get("c"), code, "the address bar is tidied to just the code");
     await ctx.close();
   }

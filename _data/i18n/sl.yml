@@ -180,10 +180,11 @@
     <h2>Igre v bližini</h2>
     <p>Da bi vašo igro pokazal bližnjim telefonom, {app} uporablja Bluetooth. Oddaja le šestmestno kodo in le, dokler je povabilo odprto. Vaše lokacije nikoli ne uporablja.</p>
     <h2>Pridružitev brez aplikacije</h2>
-    <p>Če se pridružite prek App Clipa na iPhonu ali v brskalniku katerega koli telefona, se ne zbira nič razen same deljene igre in te naključne kode. Brskalnik hrani kopijo igre v vašem telefonu, da se ob ponovnem nalaganju nič ne izgubi.</p>
+    <p>Če se pridružite prek App Clipa na iPhonu ali v brskalniku katerega koli telefona, se ne zbira nič razen same deljene igre in te naključne kode in anonimnih štetij obiskov, opisanih spodaj. Brskalnik hrani kopijo igre v vašem telefonu, da se ob ponovnem nalaganju nič ne izgubi.</p>
     <p>Ena izjema: če gre na strani tega spletnega mesta kaj narobe, ta pošlje poročilo o napaki v Sentry z naslovom strani, napako in vrsto vašega brskalnika, nikoli imen, rezultatov ali česar koli, kar bi vas identificiralo.</p>
     <h2>Poročila o zrušitvah in anonimna statistika</h2>
-    <p>Polna aplikacija pošilja poročila o zrušitvah v Sentry, da lahko odpravljamo napake, in anonimne številke uporabe v TelemetryDeck (na primer koliko iger je bilo začetih). Nobeno ne vsebuje imen, rezultatov, stikov ali česarkoli, kar bi vas razkrilo.</p>
+    <p>Polna aplikacija pošilja poročila o sesutjih v Sentry, da lahko odpravljamo napake, in anonimno statistiko uporabe na naš lastni strežnik, na primer koliko iger se začne in kateri zasloni se uporabljajo. Nikoli ne vsebujejo imen, rezultatov, kod iger, kontaktnih podatkov ali česar koli, kar vnesete, in nikomur jih ne delimo. Vsaka kopija aplikacije ob prvem odprtju ustvari naključno število, da štejemo ljudi in ne dotikov; izgine, ko aplikacijo izbrišete. Vaš internetni naslov se uporablja samo za določitev vaše države in regije ter se nikoli ne shrani. Če to želite izklopiti, v aplikaciji odprite Nastavitve in izklopite Deli anonimno statistiko uporabe.</p>
+    <p id="statistics">Ta spletna stran šteje obiske na enak način, brez piškotkov in brez shranjevanja česar koli v vašo napravo, ter vas ne more prepoznati od enega dne do naslednjega. <a href="#statistics" data-analytics-opt-out>Ne štej mojih obiskov</a><span data-analytics-opt-in hidden>Vaši obiski se v tem brskalniku ne štejejo. <a href="#statistics">Štej jih znova</a></span></p>
     <h2>Sporočila, ki nam jih pošljete</h2>
     <p>Če nam pišete iz aplikacije ali s te strani, prejmemo vaše sporočilo, e-poštni naslov, ki ga navedete, različico aplikacije in vrsto naprave. Uporabimo jih samo za odgovor.</p>
     <h2>Nakupi</h2>

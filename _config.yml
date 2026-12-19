@@ -25,6 +25,7 @@ sentry:
 store:
   url: https://apps.apple.com/app/id6843992344   # the app's Apple ID; the link works once the app is released
   app_id:                      # numeric Apple ID
+  provider_token:              # App Store Connect provider ID (pt= on store links); App Analytics → Campaigns shows it
   currency: GBP
   play_url: https://play.google.com/store/apps/details?id=com.wwarby.sunnyputt   # works once the Play listing is live
   host_price: "$0.99"          # shown as {price}: the default when JavaScript is off or the country is unknown.
@@ -32,7 +33,7 @@ store:
                                # which the app repo's Tools/Release/iap-prices.mjs writes from App Store Connect.
 
 # The date the privacy policy last changed (shown on every language's privacy page).
-privacy_updated: 2026-12-07
+privacy_updated: 2026-12-19
 
 # The relay that carries live games and support messages (see the app repo's relay/ folder).
 relay: https://sunnyputt-relay.wwarby.com

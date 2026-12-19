@@ -18,6 +18,9 @@ layout: null
   <meta name="description" content="{{ page_desc }}">
   <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
   <meta name="author" content="{{ site.app.developer }}">
+  {%- if page.key == '404' %}
+  <meta name="analytics-page" content="not_found">
+  {%- endif %}
   <meta name="theme-color" content="#2BB673">
   <meta name="color-scheme" content="light">
   {%- if page.noindex != true or page.key == 'join' %}{% include lang-detect.html %}{% endif %}
@@ -70,7 +73,7 @@ layout: null
       </nav>
       {%- endif %}
       {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--sun btn--sm nav__cta" href="{{ site.store.url }}" rel="noopener" data-store-link{% if site.store.play_url %} data-play-url="{{ site.store.play_url }}"{% endif %}>{{ t.nav.get }}</a>
+      <a class="btn btn--sun btn--sm nav__cta" href="{% include store-url.html store='apple' placement='nav' %}" rel="noopener" data-store-link data-placement="nav"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='nav' %}"{% endif %}>{{ t.nav.get }}</a>
     </div>
   </header>
 
@@ -99,6 +102,11 @@ layout: null
   </footer>
 
   {%- include sentry.html %}
+  {%- comment -%} Anonymous visit counts on our own Worker (usage-analytics; claude-config app-telemetry):
+  no cookies, nothing stored unless the visitor opts out on the privacy page. Production builds only. {%- endcomment -%}
+  {%- if jekyll.environment == 'production' %}
+  <script defer src="https://i.wwarby.com/s.js" data-site="sunnyputt-site"></script>
+  {%- endif %}
   <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>

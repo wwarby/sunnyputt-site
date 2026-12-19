@@ -189,10 +189,11 @@ privacy:
     <h2>Tuvumā esošās spēles</h2>
     <p>Lai parādītu tavu spēli tuvumā esošiem tālruņiem, {app} izmanto Bluetooth. Tā pārraida tikai sešu rakstzīmju pievienošanās kodu un tikai, kamēr uzaicinājums ir atvērts. Tā nekad neizmanto tavu atrašanās vietu.</p>
     <h2>Pievienošanās bez lietotnes</h2>
-    <p>Ja pievienojies ar App Clip iPhone vai pārlūkā jebkurā tālrunī, netiek vākts nekas, izņemot pašu kopīgoto spēli un to nejaušo kodu. Pārlūks glabā spēles kopiju tavā tālrunī, lai pārlādējot nekas nepazustu.</p>
+    <p>Ja pievienojies ar App Clip iPhone vai pārlūkā jebkurā tālrunī, netiek vākts nekas, izņemot pašu kopīgoto spēli un to nejaušo kodu un tālāk aprakstītos anonīmos apmeklējumu skaitus. Pārlūks glabā spēles kopiju tavā tālrunī, lai pārlādējot nekas nepazustu.</p>
     <p>Viens izņēmums: ja šīs vietnes lapā kaut kas noiet greizi, tā nosūta Sentry kļūdas ziņojumu ar lapas adresi, kļūdu un jūsu pārlūka veidu, nekad vārdus, rezultātus vai ko citu, kas jūs identificē.</p>
     <h2>Avāriju ziņojumi un anonīma statistika</h2>
-    <p>Pilnā lietotne sūta avāriju ziņojumus uz Sentry, lai mēs varētu labot kļūdas, un anonīmus lietojuma skaitītājus uz TelemetryDeck (piemēram, cik spēļu sāktas). Neviens no tiem neietver vārdus, rezultātus, kontaktinformāciju vai ko citu, kas tevi identificētu.</p>
+    <p>Pilnā lietotne nosūta avāriju pārskatus uz Sentry, lai mēs varētu labot kļūdas, un anonīmu lietošanas statistiku uz mūsu pašu serveri, piemēram, cik spēļu tiek sāktas un kuri ekrāni tiek izmantoti. Tajos nekad nav vārdi, rezultāti, spēļu kodi, kontaktinformācija vai kaut kas, ko tu ieraksti, un mēs tos nekopīgojam ar nevienu. Katrs lietotnes eksemplārs pirmajā atvēršanas reizē izveido nejaušu skaitli, lai skaitītu cilvēkus, nevis pieskārienus; tas pazūd, kad lietotni izdzēs. Tava interneta adrese tiek izmantota tikai, lai noteiktu tavu valsti un reģionu, un nekad netiek saglabāta. Lai to izslēgtu, lietotnē atver Iestatījumus un izslēdz Kopīgot anonīmu lietojuma statistiku.</p>
+    <p id="statistics">Šī vietne skaita apmeklējumus tādā pašā veidā, bez sīkdatnēm un nekā nesaglabājot tavā ierīcē, un tā nevar atpazīt tevi no vienas dienas uz nākamo. <a href="#statistics" data-analytics-opt-out>Neskaitīt manus apmeklējumus</a><span data-analytics-opt-in hidden>Tavi apmeklējumi šajā pārlūkprogrammā netiek skaitīti. <a href="#statistics">Skaitīt tos atkal</a></span></p>
     <h2>Ziņas, ko mums sūti</h2>
     <p>Ja sazinies ar mums no lietotnes vai šīs vietnes, mēs saņemam tavu ziņu, norādīto e-pasta adresi, lietotnes versiju un ierīces veidu. Mēs tos izmantojam tikai, lai tev atbildētu.</p>
     <h2>Pirkumi</h2>

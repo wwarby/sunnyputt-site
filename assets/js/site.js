@@ -34,6 +34,22 @@
     document.querySelectorAll('[data-play-url]').forEach(function (a) { a.href = a.getAttribute('data-play-url'); });
   }
 
+  /* The privacy page's "Don't count my visits": the analytics script keeps the choice;
+     this shows whichever of the two links applies now. */
+  var optOut = document.querySelector('[data-analytics-opt-out]');
+  var optIn = document.querySelector('[data-analytics-opt-in]');
+  if (optOut && optIn) {
+    var showChoice = function () {
+      var out = !!(window.usage && window.usage.isOptedOut());
+      optOut.hidden = out;
+      optIn.hidden = !out;
+    };
+    window.addEventListener('load', showChoice);
+    [optOut, optIn].forEach(function (el) {
+      el.addEventListener('click', function () { setTimeout(showChoice, 0); });
+    });
+  }
+
   /* Dates (the privacy policy's "last updated") in the page's own language. */
   document.querySelectorAll('[data-local-date]').forEach(function (el) {
     try {
@@ -75,7 +91,14 @@
 
   /* 2. Scorer demo ------------------------------------------------------- */
   var demo = document.querySelector('[data-demo]');
-  if (demo) scorer(demo);
+  if (demo) {
+    scorer(demo);
+    // Once per page view: someone tried the demo (anonymous count, analytics script).
+    demo.addEventListener('click', function used() {
+      demo.removeEventListener('click', used);
+      if (window.usage) window.usage.track('demo_used');
+    });
+  }
 
   function scorer(root) {
     var text = JSON.parse(document.getElementById('demo-text').textContent);
