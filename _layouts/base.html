@@ -13,6 +13,7 @@ layout: null
 <html lang="{{ lang.hreflang }}" dir="{{ lang.dir | default: 'ltr' }}">
 <head>
   <meta charset="utf-8">
+  <script>window.usageErrors=[];addEventListener('error',function(e){usageErrors.push(e)},true);addEventListener('unhandledrejection',function(e){usageErrors.push(e)})</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if page.key == 'home' %}{{ t.meta.title }}{% else %}{{ page_title }} · {app}{% endif %}</title>
   <meta name="description" content="{{ page_desc }}">
@@ -101,11 +102,10 @@ layout: null
     </div>
   </footer>
 
-  {%- include sentry.html %}
   {%- comment -%} Anonymous visit counts on our own Worker (usage-analytics; claude-config app-telemetry):
   no cookies, nothing stored unless the visitor opts out on the privacy page. Production builds only. {%- endcomment -%}
   {%- if jekyll.environment == 'production' %}
-  <script defer src="https://i.wwarby.com/s.js" data-site="sunnyputt-site"></script>
+  <script defer src="https://i.wwarby.com/s.js" data-site="sunnyputt-site" data-errors data-version="{{ site.time | date: '%Y%m%d' }}"></script>
   {%- endif %}
   <script type="application/json" id="store-prices">{{ site.data.prices | jsonify }}</script>
   <script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
