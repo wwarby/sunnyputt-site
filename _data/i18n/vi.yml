@@ -24,7 +24,7 @@ store:
   language: "Ngôn ngữ"
 
 hero:
-  eyebrow: "Golf mini · Crazy golf · Putt putt"
+  eyebrow: "Golf mini · Crazy golf · Golf phiêu lưu"
   tagline: "Chạm. Gạt. Thắng."
   lede: "Bảng điểm golf mini nhanh hơn cây bút chì nhỏ. Nút to thân thiện, điểm của mọi người ở một chỗ, và một người thắng đáng để reo hò."
   free_note: "Tải về và tham gia miễn phí. {price} một lần để tự tổ chức trận đấu."
@@ -129,7 +129,7 @@ faq:
       a: "Chỉ khi tham gia. Sau đó điểm của mọi người được đồng bộ qua internet, nên có thể tản ra các lỗ khác nhau."
     - q: "Nếu sân không có sóng thì sao?"
       a: "Cứ tiếp tục ghi. {app} lưu mọi lần chạm trên điện thoại và cập nhật cho mọi người khi có sóng trở lại."
-    - q: "Có dùng được cho crazy golf, putt putt và golf phiêu lưu không?"
+    - q: "Có dùng được cho crazy golf và golf phiêu lưu không?"
       a: "Có. {app} được làm cho mọi loại golf mini: 9, 18 hoặc 36 lỗ, hoặc bất kỳ số nào đến 36."
     - q: "Bao nhiêu người chơi được?"
       a: "Tối đa 6 người chơi mỗi trận. Mỗi người có màu riêng."

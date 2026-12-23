@@ -24,7 +24,7 @@ store:
   language: "Taal"
 
 hero:
-  eyebrow: "Mini-gholf · Crazy golf · Putt-putt"
+  eyebrow: "Mini-gholf · Crazy golf · Avontuurgholf"
   tagline: "Tik. Put. Wen."
   lede: "Die mini-gholf-telkaart wat vinniger is as die klein potloodjie. Groot, vriendelike knoppies, almal se tellings op een plek, en 'n wenner om voor te juig."
   free_note: "Gratis om af te laai en aan te sluit. {price} een keer om jou eie spelle te begin."
@@ -129,7 +129,7 @@ faq:
       a: "Net om aan te sluit. Daarna bly almal se tellings oor die internet gelyk, so julle kan na verskillende putjies wegstap."
     - q: "Wat as daar geen sein op die baan is nie?"
       a: "Hou aan tel. {app} stoor elke tik op jou foon en bring almal op datum wanneer die sein terugkom."
-    - q: "Werk dit vir crazy golf, putt-putt en avontuurgholf?"
+    - q: "Werk dit vir crazy golf en avontuurgholf?"
       a: "Ja. {app} is gemaak vir elke soort mini-gholf: 9, 18 of 36 putjies, of enige getal tot 36."
     - q: "Hoeveel spelers kan speel?"
       a: "Tot 6 spelers in 'n spel. Elkeen kry hul eie kleur."

@@ -24,7 +24,7 @@ store:
   language: "Kalba"
 
 hero:
-  eyebrow: "Minigolfas · Crazy golf · Putt putt"
+  eyebrow: "Minigolfas · Crazy golf · Nuotykių golfas"
   tagline: "Bakst. Smūgis. Pergalė."
   lede: "Minigolfo rezultatų kortelė, greitesnė už mažą pieštukelį. Dideli draugiški mygtukai, visų rezultatai vienoje vietoje ir nugalėtojas, kuriam verta ploti."
   free_note: "Atsisiųsti ir prisijungti nemokama. {price} vieną kartą, kad galėtumėte rengti savo žaidimus."
@@ -129,7 +129,7 @@ faq:
       a: "Tik prisijungiant. Vėliau visų rezultatai sinchronizuojami internetu, tad galite išsiskirstyti prie skirtingų duobučių."
     - q: "O jei aikštyne nėra ryšio?"
       a: "Skaičiuokite toliau. {app} išsaugo kiekvieną bakstelėjimą jūsų telefone ir atnaujina visus, kai ryšys grįžta."
-    - q: "Ar tinka crazy golf, putt putt ir nuotykių golfui?"
+    - q: "Ar tinka crazy golf ir nuotykių golfui?"
       a: "Taip. {app} sukurtas bet kokiam minigolfui: 9, 18 ar 36 duobutės arba bet koks skaičius iki 36."
     - q: "Kiek žaidėjų gali žaisti?"
       a: "Iki 6 žaidėjų viename žaidime. Kiekvienas turi savo spalvą."

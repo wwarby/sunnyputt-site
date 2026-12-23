@@ -28,7 +28,7 @@ store:
   language: "Language"
 
 hero:
-  eyebrow: "Mini golf · Crazy golf · Putt putt"
+  eyebrow: "Mini golf · Crazy golf · Adventure golf"
   tagline: "Tap. Putt. Win."
   lede: "The mini golf scorecard that's quicker than the little pencil. Big friendly buttons, everyone's scores in one place, and a winner worth cheering for."
   free_note: "Free to download and join. {price} once to host your own games."
@@ -133,7 +133,7 @@ faq:
       a: "Only to join. After that, everyone's scores keep in step over the internet, so you can wander off to different holes."
     - q: "What if there's no signal on the course?"
       a: "Keep scoring. {app} saves every tap on your phone and catches everyone up when the signal comes back."
-    - q: "Does it work for crazy golf, putt putt and adventure golf?"
+    - q: "Does it work for crazy golf and adventure golf?"
       a: "Yes. {app} is made for every kind of mini golf: 9, 18 or 36 holes, or any number up to 36."
     - q: "How many players can play?"
       a: "Up to 6 players in a game. Everyone gets their own colour."

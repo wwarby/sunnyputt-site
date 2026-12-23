@@ -24,7 +24,7 @@ store:
   language: "Keel"
 
 hero:
-  eyebrow: "Minigolf · Crazy golf · Putt putt"
+  eyebrow: "Minigolf · Crazy golf · Seiklusgolf"
   tagline: "Puuduta. Lööga. Võida."
   lede: "Minigolfi tulemuskaart, mis on kiirem kui väike pliiats. Suured sõbralikud nupud, kõigi tulemused ühes kohas ja võitja, kellele kaasa elada."
   free_note: "Allalaadimine ja liitumine on tasuta. {price} ühe korra, et oma mänge korraldada."
@@ -129,7 +129,7 @@ faq:
       a: "Ainult liitumiseks. Pärast seda püsivad kõigi tulemused interneti kaudu sünkroonis, nii et võite minna eri radadele."
     - q: "Mis siis, kui rajal pole levi?"
       a: "Jätka märkimist. {app} salvestab iga puudutuse su telefoni ja viib kõik ajakohaseks, kui levi tagasi tuleb."
-    - q: "Kas see sobib crazy golfi, putt putti ja seiklusgolfi jaoks?"
+    - q: "Kas see sobib crazy golfi ja seiklusgolfi jaoks?"
       a: "Jah. {app} on tehtud igat sorti minigolfi jaoks: 9, 18 või 36 rada või mis tahes arv kuni 36."
     - q: "Mitu mängijat saab mängida?"
       a: "Kuni 6 mängijat mängus. Igaühel on oma värv."

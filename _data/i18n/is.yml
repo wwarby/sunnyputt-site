@@ -24,7 +24,7 @@ store:
   language: "Tungumál"
 
 hero:
-  eyebrow: "Mínígolf · Crazy golf · Putt putt"
+  eyebrow: "Mínígolf · Crazy golf · Ævintýragolf"
   tagline: "Ýttu. Púttaðu. Vinndu."
   lede: "Skorkortið fyrir mínígolf sem er fljótlegra en litli blýanturinn. Stórir vinalegir hnappar, skor allra á einum stað og sigurvegari sem vert er að fagna."
   free_note: "Ókeypis að sækja og vera með. {price} einu sinni til að halda eigin leiki."
@@ -129,7 +129,7 @@ faq:
       a: "Aðeins til að taka þátt. Eftir það haldast skor allra samstillt yfir netið, svo þið getið farið á ólíkar holur."
     - q: "Hvað ef það er ekkert samband á vellinum?"
       a: "Haltu áfram að skrá. {app} vistar hverja snertingu í símanum og uppfærir alla þegar sambandið kemur aftur."
-    - q: "Virkar það fyrir crazy golf, putt putt og ævintýragolf?"
+    - q: "Virkar það fyrir crazy golf og ævintýragolf?"
       a: "Já. {app} er gert fyrir allar gerðir mínígolfs: 9, 18 eða 36 holur, eða hvaða fjölda sem er upp í 36."
     - q: "Hversu margir geta spilað?"
       a: "Allt að 6 leikmenn í leik. Hver fær sinn lit."

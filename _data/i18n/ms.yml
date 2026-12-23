@@ -24,7 +24,7 @@ store:
   language: "Bahasa"
 
 hero:
-  eyebrow: "Golf mini · Crazy golf · Putt putt"
+  eyebrow: "Golf mini · Crazy golf · Golf pengembaraan"
   tagline: "Ketik. Putt. Menang."
   lede: "Kad skor golf mini yang lebih pantas daripada pensel kecil itu. Butang besar yang mesra, skor semua orang di satu tempat, dan pemenang yang patut disorak."
   free_note: "Percuma untuk dimuat turun dan disertai. {price} sekali untuk menganjurkan permainan sendiri."
@@ -129,7 +129,7 @@ faq:
       a: "Hanya untuk menyertai. Selepas itu, skor semua orang kekal selaras melalui internet, jadi anda boleh berpecah ke lubang berbeza."
     - q: "Bagaimana jika tiada isyarat di padang?"
       a: "Teruskan mencatat. {app} menyimpan setiap ketikan dalam telefon anda dan mengemas kini semua orang apabila isyarat kembali."
-    - q: "Sesuaikah untuk crazy golf, putt putt dan golf pengembaraan?"
+    - q: "Sesuaikah untuk crazy golf dan golf pengembaraan?"
       a: "Ya. {app} dibuat untuk semua jenis golf mini: 9, 18 atau 36 lubang, atau apa-apa bilangan sehingga 36."
     - q: "Berapa ramai pemain boleh bermain?"
       a: "Sehingga 6 pemain dalam satu permainan. Setiap orang mendapat warna sendiri."

@@ -24,7 +24,7 @@ store:
   language: "Valoda"
 
 hero:
-  eyebrow: "Minigolfs · Crazy golf · Putt putt"
+  eyebrow: "Minigolfs · Crazy golf · Piedzīvojumu golfs"
   tagline: "Pieskaries. Sit. Uzvari."
   lede: "Minigolfa rezultātu kartīte, kas ir ātrāka par mazo zīmulīti. Lielas draudzīgas pogas, visu rezultāti vienuviet un uzvarētājs, kam aplaudēt."
   free_note: "Lejupielāde un pievienošanās bez maksas. {price} vienreiz, lai rīkotu savas spēles."
@@ -129,7 +129,7 @@ faq:
       a: "Tikai pievienojoties. Pēc tam visu rezultāti sinhronizējas internetā, tāpēc varat izklīst pa dažādiem laukumiem."
     - q: "Ko darīt, ja laukumā nav zonas?"
       a: "Turpini skaitīt. {app} saglabā katru pieskārienu tavā tālrunī un atjaunina visus, kad zona atgriežas."
-    - q: "Vai der crazy golf, putt putt un piedzīvojumu golfam?"
+    - q: "Vai der crazy golf un piedzīvojumu golfam?"
       a: "Jā. {app} ir radīts jebkuram minigolfam: 9, 18 vai 36 laukumi vai jebkurš skaits līdz 36."
     - q: "Cik spēlētāju var spēlēt?"
       a: "Līdz 6 spēlētājiem spēlē. Katram sava krāsa."

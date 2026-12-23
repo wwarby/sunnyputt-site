@@ -24,7 +24,7 @@ store:
   language: "Idioma"
 
 hero:
-  eyebrow: "Minigolf · Crazy golf · Putt putt"
+  eyebrow: "Minigolf · Crazy golf · Golf d'aventura"
   tagline: "Toca. Colpeja. Guanya."
   lede: "La targeta de minigolf més ràpida que el llapis petit. Botons grans i amables, la puntuació de tothom en un sol lloc i un guanyador per aplaudir."
   free_note: "Baixar-la i unir-s'hi és gratis. {price} un sol cop per organitzar les teves partides."
@@ -129,7 +129,7 @@ faq:
       a: "Només per unir-vos. Després, les puntuacions de tothom es mantenen sincronitzades per internet, així que podeu anar a forats diferents."
     - q: "I si no hi ha cobertura al camp?"
       a: "Continua puntuant. {app} desa cada toc al mòbil i posa tothom al dia quan torna la cobertura."
-    - q: "Funciona per a crazy golf, putt putt i golf d'aventura?"
+    - q: "Funciona per a crazy golf i golf d'aventura?"
       a: "Sí. {app} està fet per a tota mena de minigolf: 9, 18 o 36 forats, o qualsevol nombre fins a 36."
     - q: "Quants jugadors poden jugar?"
       a: "Fins a 6 jugadors per partida. Cadascú té el seu color."

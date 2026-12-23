@@ -24,7 +24,7 @@ store:
   language: "Bahasa"
 
 hero:
-  eyebrow: "Mini golf · Crazy golf · Putt putt"
+  eyebrow: "Mini golf · Crazy golf · Adventure golf"
   tagline: "Ketuk. Putt. Menang."
   lede: "Kartu skor mini golf yang lebih cepat dari pensil kecil. Tombol besar yang ramah, skor semua orang di satu tempat, dan pemenang yang layak disoraki."
   free_note: "Gratis diunduh dan untuk bergabung. {price} sekali untuk menjadi tuan rumah permainan sendiri."
@@ -129,7 +129,7 @@ faq:
       a: "Hanya untuk bergabung. Setelah itu skor semua orang tetap sinkron lewat internet, jadi kalian bisa berpencar ke hole berbeda."
     - q: "Bagaimana kalau tidak ada sinyal di lapangan?"
       a: "Terus catat skor. {app} menyimpan setiap ketukan di ponselmu dan memperbarui semua orang saat sinyal kembali."
-    - q: "Apakah bisa untuk crazy golf, putt putt, dan adventure golf?"
+    - q: "Apakah bisa untuk crazy golf dan adventure golf?"
       a: "Bisa. {app} dibuat untuk semua jenis mini golf: 9, 18, atau 36 hole, atau jumlah berapa pun hingga 36."
     - q: "Berapa banyak pemain yang bisa main?"
       a: "Hingga 6 pemain dalam satu permainan. Masing-masing punya warna sendiri."
