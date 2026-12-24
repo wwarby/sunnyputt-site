@@ -9,6 +9,18 @@
    localStorage so a reload or a dead spot on the course loses nothing. */
 (function () {
   'use strict';
+  var COLOURS = ['#FF4F8B', '#FF7A2F', '#FFC83D', '#3BA7FF', '#A27BFF', '#16C2B0'];
+  var MAX_STROKES = 99, MAX_PLAYERS = 6, MAX_NAME = 24;
+  var doc = null;
+  // The pure parts, for the unit tests (tests/unit/rules.test.mjs). Browsers have no `module`.
+  if (typeof module === 'object' && module.exports) {
+    module.exports = {
+      codeFrom: codeFrom, merge: merge, permitted: permitted, counted: counted, usable: usable, initial: initial, cleanName: cleanName, fmt: fmt,
+      standings: function (d) { doc = d; return standings(); }, players: function (d) { doc = d; return players(); }
+    };
+    return;
+  }
+
   var page = document.querySelector('[data-join]');
   var root = document.querySelector('[data-play]');
   if (!page || !root) return;
@@ -17,11 +29,8 @@
   var text = JSON.parse(document.getElementById('play-text').textContent);
   var joinText = JSON.parse(document.getElementById('play-join-text').textContent);
   var demo = JSON.parse(document.getElementById('play-demo-text').textContent);
-  var COLOURS = ['#FF4F8B', '#FF7A2F', '#FFC83D', '#3BA7FF', '#A27BFF', '#16C2B0'];
-  var MAX_STROKES = 99, MAX_PLAYERS = 6, MAX_NAME = 24;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s) { return page.querySelector(s); };
-  var fmt = function (s, name) { return String(s).replace('{name}', name); };
   var apps = $('[data-apps]');
 
   var code = codeFrom(new URLSearchParams(location.search).get('c'));
@@ -51,30 +60,49 @@
     }
   });
 
+  // Storage that may be refused (cookies blocked, private mode) or full: the game still
+  // plays, it just isn't kept for next time.
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* not kept */ } },
+    remove: function (k) { try { localStorage.removeItem(k); } catch (e) { /* wasn't kept */ } }
+  };
   // A stable id for this browser, used to break ties between writes.
-  var device = localStorage.getItem('sunnyputt.device');
+  var device = store.get('sunnyputt.device');
   if (!device) {
     device = 'web-' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
-    localStorage.setItem('sunnyputt.device', device);
+    store.set('sunnyputt.device', device);
   }
   var storeKey = 'sunnyputt.game.' + code;
   // Who this browser plays as: a player id, WATCH for "just keeping score", or nothing yet.
   var meKey = storeKey + '.me', ackKey = storeKey + '.acked', WATCH = '-';
   // This browser's secret key: who it is in every game, so the player it picked stays
   // its own after a reload or a dead spot (relay/PROTOCOL.md in the app repo).
-  var KEY_RE = /^[A-Za-z0-9_-]{16,128}$/, key = null;
-  try { key = localStorage.getItem('sunnyputt.key'); } catch (e) { key = null; }
+  var KEY_RE = /^[A-Za-z0-9_-]{16,128}$/, key = store.get('sunnyputt.key');
   if (!key || !KEY_RE.test(key)) {
     var kb = new Uint8Array(24); (window.crypto || window.msCrypto).getRandomValues(kb);
     key = btoa(String.fromCharCode.apply(null, kb)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-    try { localStorage.setItem('sunnyputt.key', key); } catch (e) { /* private mode: a key for this visit */ }
+    store.set('sunnyputt.key', key);
   }
-  var me = null;
-  try { me = localStorage.getItem(meKey); } catch (e) { me = null; }
+  var me = store.get(meKey);
   // The pick the relay last confirmed for this browser. A different pick made offline is
   // claimed on reconnect; the confirmed one is not, so a pick the host freed meanwhile stays free.
-  var acked = null;
-  try { acked = localStorage.getItem(ackKey); } catch (e) { acked = null; }
+  var acked = store.get(ackKey);
+
+  /* ---- Words ---- */
+  // Joined, not replace()d, so a name like "Ca$$h" or "$&" stays as it was typed.
+  function fmt(s, name) { return String(s).split('{name}').join(name); }
+  // The first whole character of a name, for its badge: an emoji is more than one unit.
+  function initial(name) {
+    var s = String(name || '').trim(), first;
+    try { first = new Intl.Segmenter().segment(s)[Symbol.iterator]().next().value; first = first && first.segment; }
+    catch (e) { first = Array.from(s)[0]; }
+    return (first || '?').toUpperCase();
+  }
+  // Tidied and no longer than the apps allow, never cutting an emoji in half.
+  function cleanName(raw) {
+    return String(raw).replace(/\s+/g, ' ').trim().slice(0, MAX_NAME).replace(/[\uD800-\uDBFF]$/, '').trim();
+  }
 
   /* ---- The document: merge rules identical to GolfKit and the relay ---- */
   // The join code from the link's c= value. Some apps glue the share message onto the
@@ -92,6 +120,12 @@
     // Glued on with nothing between ("E9ABPCJoin…"): a code-shaped start is the best guess.
     var head = (words[0] || '').slice(0, 6);
     return six.test(head) ? head : null;
+  }
+  // A whole game, not something half-written or left by another version.
+  function usable(d) {
+    if (!d || typeof d !== 'object' || typeof d.id !== 'string') return false;
+    var whole = ['name', 'settings', 'order', 'currentHole', 'finishedAt'].every(function (f) { return d[f] && typeof d[f] === 'object' && d[f].stamp; });
+    return whole && !!d.settings.value && Array.isArray(d.order.value) && !!d.players && typeof d.players === 'object' && !!d.strokes && typeof d.strokes === 'object';
   }
   function newer(a, b) { return a.time !== b.time ? a.time > b.time : a.device > b.device; }
   function mergeReg(a, b) { if (!a) return b; if (!b) return a; return newer(b.stamp, a.stamp) ? b : a; }
@@ -194,7 +228,7 @@
   }
 
   /* ---- State, storage and the relay connection ---- */
-  var doc = null, hole = 1, socket = null, retry = 0, retryTimer = 0, dirty = false;
+  var hole = 1, gone = false, socket = null, retry = 0, retryTimer = 0, dirty = false;
   // Who's here, from the relay: {you: {role, player}, coHosts, people: [{role, player, online, you}]}.
   var room = null, pendingClaim = null, takenName = null;
   function coHostsOn() { return room ? !!room.coHosts : !!(doc && doc.coHosts && doc.coHosts.value); }
@@ -213,12 +247,13 @@
     (room ? room.people : []).forEach(function (p) { if (p.player && !p.you) t[p.player] = 1; });
     return t;
   }
-  try { doc = JSON.parse(localStorage.getItem(storeKey)); } catch (e) { doc = null; }
+  try { doc = JSON.parse(store.get(storeKey)); } catch (e) { doc = null; }
+  if (!usable(doc)) doc = null;
   // The hole this browser was on, so a reload or a locked phone comes back to it.
-  var holeKey = storeKey + '.hole', savedHole = parseInt(localStorage.getItem(holeKey), 10);
+  var holeKey = storeKey + '.hole', savedHole = parseInt(store.get(holeKey), 10);
   if (doc && savedHole > 0) hole = savedHole;
 
-  function save() { try { localStorage.setItem(storeKey, JSON.stringify(doc)); } catch (e) { /* private mode */ } }
+  function save() { store.set(storeKey, JSON.stringify(doc)); }
 
   function status(kind) {
     var el = $('[data-play-status]');
@@ -250,14 +285,14 @@
 
   // The game's name, holes and players under the heading, so the invite says whose game it is.
   function describe(d) {
-    if (!d || !d.settings) return;
+    if (!usable(d)) return;
     var names = [], k;
     for (k in d.players) if (d.players[k].value) names.push(d.players[k].value.name);
     var game = $('[data-invite-game]'), meta = $('[data-invite-meta]');
     game.textContent = (d.name && d.name.value) || '';
     game.hidden = !game.textContent;
     var bits = [joinText.holes.replace('{n}', d.settings.value.holeCount)];
-    if (names.length) bits.push(joinText.with_players.replace('{names}', listOf(names)));
+    if (names.length) bits.push(joinText.with_players.split('{names}').join(listOf(names)));
     meta.textContent = bits.join(' · ');
     meta.hidden = false;
   }
@@ -266,17 +301,33 @@
     catch (e) { return names.join(', '); }
   }
 
+  // The relay's copy, or null when it has no such game. A weak signal can leave a request
+  // hanging for minutes, so it's given up on: sooner when we have our own copy to show.
+  function download() {
+    var stop = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (stop) stop.abort(); }, doc ? 6000 : 15000);
+    var done = function () { clearTimeout(timer); };
+    var got = fetch(RELAY + '/v1/games/' + code, { cache: 'no-store', signal: stop ? stop.signal : undefined }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw 'failed';
+      return r.json().then(function (d) { if (!usable(d)) throw 'failed'; return d; });
+    });
+    got.then(done, done);
+    return got;
+  }
   function start() {
     screen('loading');
-    fetch(RELAY + '/v1/games/' + code, { cache: 'no-store' }).then(function (r) {
-      if (r.status === 404) { if (doc) return doc; throw 'notfound'; }
-      if (!r.ok) throw 'failed';
-      return r.json();
-    }).then(function (remote) {
+    download().then(function (remote) {
+      if (!remote && !doc) throw 'notfound';
+      // The code now belongs to another game: ours has long been cleared.
+      if (remote && doc && remote.id !== doc.id) { doc = null; savedHole = 0; forget(); setAcked(null); }
       var first = !doc;
       doc = merge(doc, remote);
       if (first || !(savedHole > 0)) hole = Math.min(doc.currentHole.value || 1, settings().holes);
-      save(); connect(); describe(doc);
+      describe(doc);
+      // Cleared from the relay: our own copy of the scores is all that's left, with nothing to sync to.
+      if (!remote) { gone = true; status(''); results(); return; }
+      save(); connect();
       show();
     }).catch(function (e) {
       if (doc && e !== 'notfound') { status('offline'); show(); retryLater(); return; }
@@ -296,10 +347,12 @@
   function who() {
     screen('who');
     var list = players(), ul = $('[data-pick]'), taken = takenBy(), co = coHostsOn();
-    ul.innerHTML = '';
     $('[data-who-note]').textContent = takenName ? fmt(text.pick_taken, takenName) : co ? text.who_note : text.who_note_own;
     $('[data-watch]').textContent = co ? text.watch : text.watch_only;
-    list.forEach(function (p) {
+    // Redrawn only when something in it changed, so news arriving mid-tap doesn't swallow the tap.
+    var now = JSON.stringify([list, taken, me]);
+    if (now !== who.shown) { who.shown = now; ul.innerHTML = ''; list.forEach(pick); }
+    function pick(p) {
       var li = document.createElement('li'), b = document.createElement('button');
       b.type = 'button'; b.className = 'play__pick-btn';
       b.style.setProperty('--c', COLOURS[p.colorIndex % 6]);
@@ -313,7 +366,7 @@
       }
       b.addEventListener('click', function () { choose(p.id); });
       li.appendChild(b); ul.appendChild(li);
-    });
+    }
     var full = list.length >= MAX_PLAYERS;
     $('[data-add-form]').hidden = full;
     $('[data-full]').hidden = !full;
@@ -321,7 +374,7 @@
   function choose(id) {
     var before = myPlayer();
     me = id; takenName = null;
-    try { localStorage.setItem(meKey, id); } catch (e) { /* private mode */ }
+    store.set(meKey, id);
     if (id !== WATCH) claim(id);
     else { pendingClaim = null; if (before) command({ type: 'release' }); }
     render();
@@ -358,7 +411,7 @@
   var same = $('[data-same]'), sameMatch = null;
   $('[data-add-form]').addEventListener('submit', function (e) {
     e.preventDefault();
-    var input = $('[data-add-name]'), name = input.value.replace(/\s+/g, ' ').trim().slice(0, MAX_NAME);
+    var input = $('[data-add-name]'), name = cleanName(input.value);
     if (!name) { input.focus(); return; }
     // "Mum" when Mum is already playing is nearly always Mum, so ask before adding a second one.
     sameMatch = players().filter(function (p) { return p.name.trim().toLocaleLowerCase() === name.toLocaleLowerCase(); })[0];
@@ -380,7 +433,7 @@
 
   function connect() {
     clearTimeout(retryTimer);
-    if (socket) return;
+    if (socket || gone) return;
     var ws;
     try { ws = new WebSocket(RELAY.replace(/^http/, 'ws') + '/v1/games/' + code + '/ws'); } catch (e) { retryLater(); return; }
     socket = ws;
@@ -397,10 +450,11 @@
     };
     ws.onmessage = function (e) {
       var m; try { m = JSON.parse(e.data); } catch (x) { return; }
-      if (m.type === 'notFound') { ws.close(); return; }
+      if (!m) return;
+      if (m.type === 'notFound') { gone = true; ws.close(); return; }
       if (m.type === 'room') return onRoom(m);
       if (m.type === 'refused') return onRefused(m);
-      if (m.type !== 'doc' || !m.doc || (doc && m.doc.id !== doc.id)) return;
+      if (m.type !== 'doc' || !usable(m.doc) || (doc && m.doc.id !== doc.id)) return;
       var wasFinished = doc && doc.finishedAt.value != null;
       // The relay refused part of our copy: take its copy, plus only what we may change. While
       // a new pick is on its way, keep everything: the copy goes again once it lands.
@@ -411,7 +465,12 @@
       else if (current === 'who') who();
       else if (current === 'scorer') render();
     };
-    ws.onclose = function () { socket = null; status('offline'); retryLater(); };
+    ws.onclose = function (e) {
+      socket = null;
+      // 4404: the game was cleared while we were connected.
+      if (gone || (e && e.code === 4404)) { gone = true; status(''); return; }
+      status('offline'); retryLater();
+    };
     ws.onerror = function () { try { ws.close(); } catch (x) { /* already closed */ } };
   }
   function redraw() {
@@ -443,11 +502,11 @@
   }
   function setAcked(id) {
     acked = id;
-    try { if (id) localStorage.setItem(ackKey, id); else localStorage.removeItem(ackKey); } catch (e) { /* private mode */ }
+    if (id) store.set(ackKey, id); else store.remove(ackKey);
   }
   function forget() {
     me = null;
-    try { localStorage.removeItem(meKey); } catch (e) { /* private mode */ }
+    store.remove(meKey);
   }
   function command(m) {
     if (socket && socket.readyState === 1) socket.send(JSON.stringify(m));
@@ -469,7 +528,7 @@
   // Back from a dead spot or a locked screen: don't sit out the backoff, and drop an
   // attempt that started while offline, which can hang instead of failing.
   function reconnectNow() {
-    if (!doc) return;
+    if (!doc || gone) return;
     retry = 0;
     if (socket && socket.readyState === 1) return;
     if (socket) {
@@ -488,12 +547,12 @@
     doc.strokes[key] = { value: value, stamp: stampAfter(prev && prev.stamp) };
     save(); send();
   }
-  function change(p, delta) {
-    if (!canScore(p.id)) return;
-    var s = settings(), raw = strokes(p.id, hole), next;
+  function change(id, delta) {
+    if (!canScore(id)) return;
+    var s = settings(), raw = strokes(id, hole), next;
     if (delta > 0) next = Math.min((raw || 0) + 1, s.cap == null ? MAX_STROKES : s.cap);
     else next = raw != null && raw > 1 ? raw - 1 : null;
-    setStrokes(p.id, hole, next);
+    setStrokes(id, hole, next);
     render();
   }
 
@@ -501,9 +560,33 @@
   function badge(p) {
     var b = document.createElement('span');
     b.className = 'prow__badge'; b.setAttribute('aria-hidden', 'true');
-    b.style.setProperty('--c', COLOURS[p.colorIndex % 6]); b.style.background = COLOURS[p.colorIndex % 6];
-    b.textContent = (p.name || '?').charAt(0).toUpperCase();
+    paint(b, p);
     return b;
+  }
+  function paint(b, p) {
+    b.style.setProperty('--c', COLOURS[p.colorIndex % 6]); b.style.background = COLOURS[p.colorIndex % 6];
+    b.textContent = initial(p.name);
+  }
+  // Each player's row is made once and then kept up to date, never rebuilt: a friend's score
+  // arriving mid-tap must not swallow the tap, nor a keyboard lose its place.
+  var rows = {};
+  function rowFor(id) {
+    if (rows[id]) return rows[id];
+    var li = document.createElement('li');
+    li.className = 'prow';
+    li.innerHTML = '<div class="prow__who"><span class="prow__badge" aria-hidden="true"></span><div><span class="prow__name"></span><span class="prow__you" hidden></span><span class="prow__total"></span></div></div>' +
+      '<div class="prow__step"><button class="prow__btn" type="button" data-minus>−</button>' +
+      '<span class="prow__score" aria-live="polite"></span>' +
+      '<button class="prow__btn prow__btn--plus" type="button" data-plus>+</button></div>';
+    li.querySelector('.prow__you').textContent = text.you;
+    li.querySelector('[data-minus]').addEventListener('click', function () { change(id, -1); });
+    li.querySelector('[data-plus]').addEventListener('click', function () { change(id, +1); });
+    return (rows[id] = li);
+  }
+  // Puts exactly these rows in the list, in this order, moving only what's out of place.
+  function arrange(ul, lis) {
+    lis.forEach(function (li, i) { if (ul.children[i] !== li) ul.insertBefore(li, ul.children[i] || null); });
+    while (ul.children.length > lis.length) ul.removeChild(ul.lastChild);
   }
 
   function render() {
@@ -529,23 +612,14 @@
       }
     }
 
-    var ul = $('[data-players]'); ul.innerHTML = '';
     var byId = {}; lines.forEach(function (l) { byId[l.p.id] = l; });
-    list.forEach(function (p) {
-      var raw = strokes(p.id, hole), line = byId[p.id];
-      var li = document.createElement('li');
-      li.className = 'prow'; li.style.setProperty('--c', COLOURS[p.colorIndex % 6]);
-      li.innerHTML = '<div class="prow__who"><div><span class="prow__name"></span><span class="prow__total"></span></div></div>' +
-        '<div class="prow__step"><button class="prow__btn" type="button" data-minus>−</button>' +
-        '<span class="prow__score" aria-live="polite"></span>' +
-        '<button class="prow__btn prow__btn--plus" type="button" data-plus>+</button></div>';
-      li.querySelector('.prow__who').insertBefore(badge(p), li.querySelector('.prow__who').firstChild);
+    arrange($('[data-players]'), list.map(function (p) {
+      var raw = strokes(p.id, hole), line = byId[p.id], li = rowFor(p.id);
+      li.style.setProperty('--c', COLOURS[p.colorIndex % 6]);
+      paint(li.querySelector('.prow__badge'), p);
       li.querySelector('.prow__name').textContent = p.name;
-      if (p.id === me) {
-        li.classList.add('is-me');
-        var tag = document.createElement('span'); tag.className = 'prow__you'; tag.textContent = text.you;
-        li.querySelector('.prow__name').after(tag);
-      }
+      li.classList.toggle('is-me', p.id === me);
+      li.querySelector('.prow__you').hidden = p.id !== me;
       var played = line && line.played;
       stats(li.querySelector('.prow__total'), played ? line.total : null, played ? line.toPar : null, lines.some(function (l) { return l.toPar != null; }) || parFor(hole) != null);
       var sc = li.querySelector('.prow__score');
@@ -559,10 +633,8 @@
       li.classList.toggle('is-locked', !editable);
       minus.disabled = !editable || raw == null;
       plus.disabled = !editable || (raw != null && raw >= (s.cap == null ? MAX_STROKES : s.cap));
-      minus.addEventListener('click', function () { change(p, -1); });
-      plus.addEventListener('click', function () { change(p, +1); });
-      ul.appendChild(li);
-    });
+      return li;
+    }));
 
     var mine = me && me !== WATCH ? playerById(me) : null;
     $('[data-me]').textContent = mine ? fmt(text.playing_as, mine.name) : coHostsOn() ? text.watching : text.watching_only;
@@ -652,7 +724,7 @@
   function go(step) {
     var cheer = step > 0 && acedHere();
     hole += step; render();
-    try { localStorage.setItem(holeKey, String(hole)); } catch (e) { /* private mode */ }
+    store.set(holeKey, String(hole));
     window.scrollTo({ top: Math.max(0, root.getBoundingClientRect().top + window.scrollY - 80), behavior: reduced ? 'auto' : 'smooth' });
     if (cheer) toast();
   }
@@ -665,12 +737,14 @@
   // Back from the standings: if the host freed our pick meanwhile, ask who we are again.
   $('[data-back]').addEventListener('click', function () { if (me == null) who(); else render(); });
 
-  var x0 = null, scorer = $('[data-screen="scorer"]');
-  scorer.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  // Swipe between holes. Scrolling at a slant and pinching to zoom aren't swipes.
+  var from = null, scorer = $('[data-screen="scorer"]');
+  scorer.addEventListener('touchstart', function (e) { from = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+  scorer.addEventListener('touchcancel', function () { from = null; });
   scorer.addEventListener('touchend', function (e) {
-    if (x0 == null) return;
-    var dx = e.changedTouches[0].clientX - x0, s = settings(); x0 = null;
-    if (Math.abs(dx) > 60) { var step = (dx < 0 ? 1 : -1) * (document.dir === 'rtl' ? -1 : 1); if (hole + step >= 1 && hole + step <= s.holes) go(step); }
+    if (!from) return;
+    var dx = e.changedTouches[0].clientX - from.x, dy = e.changedTouches[0].clientY - from.y, s = settings(); from = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) { var step = (dx < 0 ? 1 : -1) * (document.dir === 'rtl' ? -1 : 1); if (hole + step >= 1 && hole + step <= s.holes) go(step); }
   });
 
   // Someone who already joined in this browser goes straight back to the game. Everyone
@@ -679,9 +753,9 @@
   if (doc) start();
   else {
     screen('start');
-    fetch(RELAY + '/v1/games/' + code, { cache: 'no-store' }).then(function (r) {
-      if (r.status === 404) { if (current === 'start') fail('notfound'); return null; }
-      return r.ok ? r.json() : null;
-    }).then(describe).catch(function () { /* the button tries again */ });
+    download().then(function (d) {
+      if (d) describe(d);
+      else if (current === 'start') fail('notfound');
+    }).catch(function () { /* the button tries again */ });
   }
 })();

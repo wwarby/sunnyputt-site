@@ -1,0 +1,1730 @@
+{
+ "base": {
+  "coHosts": {
+   "stamp": {
+    "device": "host",
+    "time": 1800000000000
+   },
+   "value": false
+  },
+  "code": "K7PQR2",
+  "createdAt": 1800000000000,
+  "currentHole": {
+   "stamp": {
+    "device": "b",
+    "time": 1800000006000
+   },
+   "value": 3
+  },
+  "finishedAt": {
+   "stamp": {
+    "device": "b",
+    "time": 1800000020000
+   },
+   "value": 1800000020000
+  },
+  "format": 1,
+  "id": "AAAAAAAA-0000-0000-0000-000000000001",
+  "name": {
+   "stamp": {
+    "device": "a",
+    "time": 1800000001000
+   },
+   "value": "Pier"
+  },
+  "order": {
+   "stamp": {
+    "device": "b",
+    "time": 1800000009000
+   },
+   "value": [
+    "00000000-0000-0000-0000-000000000001",
+    "00000000-0000-0000-0000-000000000002",
+    "00000000-0000-0000-0000-000000000003"
+   ]
+  },
+  "players": {
+   "00000000-0000-0000-0000-000000000001": {
+    "stamp": {
+     "device": "host",
+     "time": 1800000000000
+    },
+    "value": {
+     "colorIndex": 0,
+     "handicap": 0,
+     "id": "00000000-0000-0000-0000-000000000001",
+     "name": "Dad"
+    }
+   },
+   "00000000-0000-0000-0000-000000000002": {
+    "stamp": {
+     "device": "host",
+     "time": 1800000000000
+    },
+    "value": {
+     "colorIndex": 1,
+     "handicap": 0,
+     "id": "00000000-0000-0000-0000-000000000002",
+     "name": "Mum"
+    }
+   },
+   "00000000-0000-0000-0000-000000000003": {
+    "stamp": {
+     "device": "b",
+     "time": 1800000009000
+    },
+    "value": {
+     "colorIndex": 2,
+     "handicap": 2,
+     "id": "00000000-0000-0000-0000-000000000003",
+     "name": "Sam"
+    }
+   }
+  },
+  "settings": {
+   "stamp": {
+    "device": "b",
+    "time": 1800000002000
+   },
+   "value": {
+    "defaultPar": 2,
+    "holeCount": 9,
+    "parEnabled": true,
+    "parOverrides": {
+     "4": 3
+    },
+    "strokeCap": 9
+   }
+  },
+  "strokes": {
+   "00000000-0000-0000-0000-000000000001#1": {
+    "stamp": {
+     "device": "a",
+     "time": 1800000005000
+    },
+    "value": 3
+   },
+   "00000000-0000-0000-0000-000000000001#2": {
+    "stamp": {
+     "device": "b",
+     "time": 1800000008000
+    },
+    "value": null
+   },
+   "00000000-0000-0000-0000-000000000002#1": {
+    "stamp": {
+     "device": "b",
+     "time": 1800000007000
+    },
+    "value": 2
+   }
+  }
+ },
+ "cases": [
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000100001
+     },
+     "value": true
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000100001
+     },
+     "value": "Beach"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000100001
+      },
+      "value": 4
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000100001
+     },
+     "value": true
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000100001
+     },
+     "value": "Beach"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000100001
+      },
+      "value": 4
+     }
+    }
+   },
+   "name": "the host changes anything",
+   "player": null,
+   "refused": false,
+   "role": "host"
+  },
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100001
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100001
+     },
+     "value": 1800000100000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100001
+     },
+     "value": "Beach"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000001#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100001
+     },
+     "value": 1800000100000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100001
+     },
+     "value": "Beach"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000001#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     }
+    }
+   },
+   "name": "a co-host changes scores and setup but not the co-host switch",
+   "player": null,
+   "refused": true,
+   "role": "cohost"
+  },
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100004
+     },
+     "value": 4
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100005
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 5,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000001#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100003
+      },
+      "value": 1
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 5
+     },
+     "00000000-0000-0000-0000-000000000002#4": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100002
+      },
+      "value": 2
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 5
+     },
+     "00000000-0000-0000-0000-000000000002#4": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100002
+      },
+      "value": 2
+     }
+    }
+   },
+   "name": "a player changes only their own strokes",
+   "player": "00000000-0000-0000-0000-000000000002",
+   "refused": true,
+   "role": "player"
+  },
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 2
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000002#3": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 2
+     }
+    }
+   },
+   "name": "a player scoring only themselves is not refused",
+   "player": "00000000-0000-0000-0000-000000000002",
+   "refused": false,
+   "role": "player"
+  },
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "friend",
+      "time": 1800000100002
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003",
+      "00000000-0000-0000-0000-000000000009"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     },
+     "00000000-0000-0000-0000-000000000009": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000009",
+       "name": "Gran"
+      }
+     },
+     "00000000-0000-0000-0000-00000000000A": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": {
+       "colorIndex": 3,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-00000000000A",
+       "name": "Pup"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     },
+     "00000000-0000-0000-0000-000000000009#1": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100003
+      },
+      "value": 3
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     },
+     "00000000-0000-0000-0000-000000000009": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000009",
+       "name": "Gran"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     }
+    }
+   },
+   "name": "someone who hasn't picked a player may add one new player",
+   "player": null,
+   "refused": true,
+   "role": "viewer"
+  },
+  {
+   "incoming": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100002
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "friend",
+       "time": 1800000100001
+      },
+      "value": 7
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     }
+    }
+   },
+   "merged": {
+    "coHosts": {
+     "stamp": {
+      "device": "host",
+      "time": 1800000000000
+     },
+     "value": false
+    },
+    "code": "K7PQR2",
+    "createdAt": 1800000000000,
+    "currentHole": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000006000
+     },
+     "value": 3
+    },
+    "finishedAt": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000020000
+     },
+     "value": 1800000020000
+    },
+    "format": 1,
+    "id": "AAAAAAAA-0000-0000-0000-000000000001",
+    "name": {
+     "stamp": {
+      "device": "a",
+      "time": 1800000001000
+     },
+     "value": "Pier"
+    },
+    "order": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000009000
+     },
+     "value": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+     ]
+    },
+    "players": {
+     "00000000-0000-0000-0000-000000000001": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 0,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000001",
+       "name": "Dad"
+      }
+     },
+     "00000000-0000-0000-0000-000000000002": {
+      "stamp": {
+       "device": "host",
+       "time": 1800000000000
+      },
+      "value": {
+       "colorIndex": 1,
+       "handicap": 0,
+       "id": "00000000-0000-0000-0000-000000000002",
+       "name": "Mum"
+      }
+     },
+     "00000000-0000-0000-0000-000000000003": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000009000
+      },
+      "value": {
+       "colorIndex": 2,
+       "handicap": 2,
+       "id": "00000000-0000-0000-0000-000000000003",
+       "name": "Sam"
+      }
+     }
+    },
+    "settings": {
+     "stamp": {
+      "device": "b",
+      "time": 1800000002000
+     },
+     "value": {
+      "defaultPar": 2,
+      "holeCount": 9,
+      "parEnabled": true,
+      "parOverrides": {
+       "4": 3
+      },
+      "strokeCap": 9
+     }
+    },
+    "strokes": {
+     "00000000-0000-0000-0000-000000000001#1": {
+      "stamp": {
+       "device": "a",
+       "time": 1800000005000
+      },
+      "value": 3
+     },
+     "00000000-0000-0000-0000-000000000001#2": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000008000
+      },
+      "value": null
+     },
+     "00000000-0000-0000-0000-000000000002#1": {
+      "stamp": {
+       "device": "b",
+       "time": 1800000007000
+      },
+      "value": 2
+     }
+    }
+   },
+   "name": "someone who hasn't picked a player changes nothing else",
+   "player": null,
+   "refused": true,
+   "role": "viewer"
+  }
+ ],
+ "comment": "Who may change what (relay/src/access.ts). For each case: merged = merge(base, permitted(incoming, base, role, player)); refused says the sender should take the relay's copy."
+}

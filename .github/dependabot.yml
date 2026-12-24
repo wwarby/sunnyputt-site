@@ -7,3 +7,10 @@ updates:
     groups:
       bundler:
         patterns: ["*"]
+  - package-ecosystem: npm
+    directory: /tests
+    schedule:
+      interval: weekly
+    groups:
+      npm:
+        patterns: ["*"]
