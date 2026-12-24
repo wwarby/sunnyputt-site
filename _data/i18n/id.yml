@@ -1,7 +1,7 @@
 meta:
   locale: id_ID
-  title: "{app}: kartu skor mini golf untuk iPhone, Android, dan Apple Watch"
-  description: "Catat skor mini golf tanpa pensil. Tombol besar yang ramah, hingga 6 pemain, teman bergabung dengan memindai kode dari ponsel apa pun, skor di Apple Watch, dan kartu skor untuk dibagikan di akhir."
+  title: "Kartu skor mini golf untuk iPhone dan Android | {app}"
+  description: "Catat skor mini golf tanpa pensil. Tombol besar yang ramah, hingga 6 pemain, teman bergabung dengan memindai kode, dan skor di Apple Watch."
   og_title: "{app}: kartu skor mini golf"
   og_description: "Ketuk untuk mencatat, pindai untuk bergabung, bagikan pemenangnya. Kartu skor mini golf paling sederhana untuk iPhone, Android, iPad, dan Apple Watch."
   og_image_alt: "Kartu skor {app} di ponsel, dengan bola golf yang tersenyum"
@@ -256,3 +256,44 @@ notfound:
   title: "Halaman tidak ditemukan"
   body: "Yang ini masuk ke air. Ayo kembali ke lapangan."
   back: "Kembali ke hole pertama"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Cara mencatat skor mini golf"
+  meta_description: "Cara menghitung skor mini golf dengan mudah: apa yang dihitung sebagai pukulan, batas pukulan, penalti, par, handicap anak, dan cara menangani seri."
+  lede: "Hitung setiap pukulan, catat skor setelah tiap hole, lalu jumlahkan semuanya di akhir. Total terendah yang menang. Hanya itu."
+  example_title: "Contoh singkat"
+  example_body: "Tiga hole, tiga pemain. Pukulan {name} paling sedikit, jadi {name} menang."
+  sections:
+    - title: "Apa yang dihitung sebagai pukulan?"
+      body: "Setiap kali putter menyentuh bola, itu dihitung satu pukulan, meskipun hanya senggolan pelan. Pukulan yang memasukkan bola ke lubang juga dihitung. Ayunan latihan yang meleset tidak dihitung."
+    - title: "Apakah ada batas di tiap hole?"
+      body: "Biasanya ada, dan sering kali enam pukulan. Jika bola belum masuk juga, angkat bola, catat batasnya, dan lanjut. Dengan begitu antrean tetap bergerak dan tidak ada yang terjebak di hole yang buruk. Papan di hole pertama biasanya menunjukkan batas lapangan."
+    - title: "Bagaimana jika bola keluar dari lapangan?"
+      body: "Letakkan bola kembali di tempat ia keluar dan tambahkan satu pukulan penalti. Air dan rintangan lain biasanya berlaku sama. Jika bola berhenti menempel di dinding, sebagian besar lapangan membolehkan memindahkannya sejauh panjang kepala putter tanpa pukulan penalti."
+    - title: "Siapa yang mulai duluan?"
+      body: "Untuk hole pertama, pilih siapa saja. Setelah itu, tradisi yang baik adalah pemenang hole sebelumnya memulai hole berikutnya. Di lapangan yang ramai, cukup pertahankan urutan yang sama."
+    - title: "Apa arti par?"
+      body: "Par adalah jumlah pukulan yang dibutuhkan pemain yang baik untuk satu hole, biasanya dua atau tiga di mini golf. Par tidak diperlukan untuk menentukan pemenang. Ini cara seru untuk melihat performa: satu pukulan kurang dari par berarti satu di bawah par."
+    - title: "Bagaimana membuat permainan adil untuk anak-anak?"
+      body: "Beri pemain yang lebih muda handicap: kurangi satu atau dua pukulan dari skor mereka di setiap hole, tapi jangan pernah di bawah satu. Sepakati sebelum mulai, dan semua orang punya peluang nyata untuk menang."
+    - title: "Bagaimana jika seri?"
+      body: "Bagi kemenangan, atau hitung siapa yang paling banyak mencetak hole in one. Jika ingin satu juara, mainkan ulang hole terakhir sampai ada yang menang."
+  print_link: "Cetak kartu skor gratis"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Kartu skor mini golf untuk dicetak"
+  meta_description: "Kartu skor mini golf gratis untuk dicetak. Pilih 9 atau 18 hole dan hingga 6 pemain, cetak satu halaman, lalu main. Tanpa perlu daftar atau mengunduh."
+  lede: "Pilih hole dan pemain, cetak satu halaman, dan siap untuk tee pertama. Gratis, tanpa perlu mendaftar."
+  holes: "Hole"
+  players: "Pemain"
+  button: "Cetak kartu skor"
+  course: "Lapangan"
+  date: "Tanggal"
+  names: "Tulis nama pemain di bagian atas."
+  how_title: "Cara mengisinya"
+  how_body: "Setelah tiap hole, tulis berapa pukulan yang diambil setiap pemain. Jumlahkan kolom di akhir. Total terendah menang. Par bersifat opsional, jadi kosongkan jika lapangan tidak punya par."
+  score_link: "Baca panduan skor lengkap"
+  app_title: "Lupa pensil?"
+  app_body: "{app} menjumlahkan semuanya. Ketuk plus dan minus untuk tiap pemain, dan teman bisa mengikuti dari ponsel masing-masing."

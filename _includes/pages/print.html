@@ -1,0 +1,51 @@
+{%- comment -%}
+  The scorecard is always 18 holes by 6 players in the page; the choices above it hide rows
+  and columns with CSS alone (site.css, "Printable scorecard"), on screen and on paper.
+{%- endcomment -%}
+{%- include i18n.html -%}
+<p class="doc__lede">{{ t.print.lede }}</p>
+
+<div class="cardmaker">
+  <div class="cardmaker__choices">
+    <fieldset class="choice">
+      <legend>{{ t.print.holes }}</legend>
+      <label class="kind"><input type="radio" name="holes" value="9" autocomplete="off"><span>9</span></label>
+      <label class="kind"><input type="radio" name="holes" value="18" autocomplete="off" checked><span>18</span></label>
+    </fieldset>
+    <fieldset class="choice">
+      <legend>{{ t.print.players }}</legend>
+      {%- for n in (2..6) %}
+      <label class="kind"><input type="radio" name="players" value="{{ n }}" autocomplete="off"{% if n == 4 %} checked{% endif %}><span>{{ n }}</span></label>
+      {%- endfor %}
+    </fieldset>
+    <button class="btn btn--turf" type="button" onclick="print()">{{ t.print.button }}</button>
+  </div>
+
+  <div class="golfcard">
+    <div class="golfcard__head">
+      {% include ball.html class="ball--golfcard" %}
+      <span class="wordmark wordmark--sm">{app}</span>
+      <span class="golfcard__line">{{ t.print.course }}</span>
+      <span class="golfcard__line">{{ t.print.date }}</span>
+    </div>
+    <table class="golfcard__table">
+      <thead><tr><th scope="col">{{ t.demo.hole }}</th><th scope="col">{{ t.demo.par }}</th>{% for p in (1..6) %}<td></td>{% endfor %}</tr></thead>
+      <tbody>
+        {%- for h in (1..18) %}
+        <tr><th scope="row">{{ h }}</th><td></td>{% for p in (1..6) %}<td></td>{% endfor %}</tr>
+        {%- endfor %}
+      </tbody>
+      <tfoot><tr><th scope="row">{{ t.demo.score_total }}</th><td></td>{% for p in (1..6) %}<td></td>{% endfor %}</tr></tfoot>
+    </table>
+    <p class="golfcard__site">sunnyputt.wwarby.com</p>
+  </div>
+</div>
+
+<h2>{{ t.print.how_title }}</h2>
+<p>{{ t.print.names }} {{ t.print.how_body }}</p>
+<p><a href="{{ base }}/how-to-keep-score/">{{ t.print.score_link }}</a></p>
+<aside class="doc__next">
+  <h2>{{ t.print.app_title }}</h2>
+  <p>{{ t.print.app_body }}</p>
+  {% include store-button.html placement='print' %}
+</aside>

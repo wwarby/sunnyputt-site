@@ -1,7 +1,7 @@
 meta:
   locale: vi_VN
-  title: "{app}: bảng điểm golf mini cho iPhone, Android và Apple Watch"
-  description: "Ghi điểm golf mini không cần bút chì. Nút to thân thiện, tối đa 6 người chơi, bạn bè tham gia bằng cách quét mã trên bất kỳ điện thoại nào, ghi điểm trên Apple Watch và bảng điểm để chia sẻ khi chơi xong."
+  title: "Bảng điểm golf mini cho iPhone và Android | {app}"
+  description: "Ghi điểm golf mini không cần bút chì. Nút to dễ bấm, tối đa 6 người chơi, bạn bè quét mã để tham gia, điểm hiển thị trên Apple Watch."
   og_title: "{app}: bảng điểm golf mini"
   og_description: "Chạm để ghi điểm, quét để tham gia, chia sẻ người thắng. Bảng điểm golf mini đơn giản nhất cho iPhone, Android, iPad và Apple Watch."
   og_image_alt: "Bảng điểm {app} trên điện thoại, cùng một quả bóng golf đang cười"
@@ -256,3 +256,44 @@ notfound:
   title: "Không tìm thấy trang"
   body: "Quả này rơi xuống nước rồi. Quay lại sân nào."
   back: "Về lỗ đầu tiên"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Cách tính điểm golf mini"
+  meta_description: "Tính điểm golf mini đơn giản: thế nào là một gậy, giới hạn gậy, gậy phạt, par, điểm chấp cho trẻ em và cách xử lý khi hòa."
+  lede: "Đếm mỗi lần đánh bóng, ghi lại sau mỗi lỗ và cộng tất cả khi kết thúc. Tổng điểm thấp nhất thắng. Chỉ có vậy thôi."
+  example_title: "Ví dụ nhanh"
+  example_body: "Ba lỗ, ba người chơi. {name} đánh ít gậy nhất nên {name} thắng."
+  sections:
+    - title: "Thế nào là một gậy?"
+      body: "Mỗi lần gậy putter chạm bóng được tính là một gậy, kể cả khi chỉ chạm nhẹ. Cú putt đưa bóng vào lỗ cũng được tính. Cú vung gậy tập không trúng bóng thì không tính."
+    - title: "Mỗi lỗ có giới hạn gậy không?"
+      body: "Thường là có, và hay là sáu gậy. Nếu bóng vẫn chưa vào, hãy nhặt lên, ghi lại số giới hạn rồi chuyển sang lỗ tiếp. Cách này giữ cho hàng chờ di chuyển và tránh việc ai đó bị kẹt ở một lỗ thảm họa. Biển ở lỗ đầu tiên thường ghi giới hạn của sân."
+    - title: "Nếu bóng ra khỏi sân thì sao?"
+      body: "Đặt bóng lại chỗ nó đi ra và cộng một gậy phạt. Nước và các chướng ngại khác thường tính tương tự. Nếu bóng dừng sát tường, hầu hết sân cho phép bạn đưa bóng ra khoảng bằng chiều dài đầu gậy putter mà không bị tính gậy phạt."
+    - title: "Ai đánh trước?"
+      body: "Lỗ đầu tiên ai cũng được. Sau đó, có một thông lệ hay là người thắng lỗ trước sẽ bắt đầu lỗ kế tiếp. Ở sân đông người, cứ giữ nguyên thứ tự."
+    - title: "Par có nghĩa là gì?"
+      body: "Par là số gậy mà một người chơi giỏi cần, thường là hai hoặc ba gậy cho mỗi lỗ golf mini. Bạn không cần par để tìm người thắng. Đó chỉ là cách vui để xem mình chơi thế nào: ít hơn par một gậy là dưới par một gậy."
+    - title: "Làm sao để trẻ em được chơi công bằng?"
+      body: "Cho người chơi nhỏ tuổi điểm chấp: trừ một hoặc hai gậy khỏi điểm của các em ở mỗi lỗ, nhưng không bao giờ xuống dưới một. Thống nhất trước khi bắt đầu, và ai cũng có cơ hội thắng thật sự."
+    - title: "Nếu hòa thì sao?"
+      body: "Cùng chia chiến thắng, hoặc đếm xem ai có nhiều cú một gậy vào lỗ nhất. Nếu muốn một nhà vô địch duy nhất, hãy chơi lại lỗ cuối cho đến khi có người thắng."
+  print_link: "In bảng điểm miễn phí"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Bảng điểm golf mini để in"
+  meta_description: "Bảng điểm golf mini miễn phí để in. Chọn 9 hoặc 18 lỗ và tối đa 6 người chơi, in trên một trang là chơi được. Không cần đăng ký, không cần tải về."
+  lede: "Chọn số lỗ và người chơi, in một trang, và bạn sẵn sàng cho cú phát bóng đầu tiên. Miễn phí, không cần đăng ký gì."
+  holes: "Lỗ"
+  players: "Người chơi"
+  button: "In bảng điểm"
+  course: "Sân"
+  date: "Ngày"
+  names: "Ghi tên người chơi ở phía trên."
+  how_title: "Cách điền"
+  how_body: "Sau mỗi lỗ, ghi số gậy mỗi người chơi đã đánh. Cộng các cột ở cuối. Tổng điểm thấp nhất thắng. Par không bắt buộc, nên để trống nếu sân không có par."
+  score_link: "Đọc hướng dẫn tính điểm đầy đủ"
+  app_title: "Quên bút chì rồi à?"
+  app_body: "{app} tính điểm giúp bạn. Chạm cộng và trừ cho từng người chơi, và bạn bè có thể theo dõi trên điện thoại của họ."

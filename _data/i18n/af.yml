@@ -1,7 +1,7 @@
 meta:
   locale: af_ZA
-  title: "{app}: die mini-gholf-telkaart vir iPhone, Android en Apple Watch"
-  description: "Hou telling by mini-gholf en crazy golf sonder die potlood. Groot, vriendelike knoppies, tot 6 spelers, vriende sluit aan deur 'n kode met enige foon te skandeer, tellings op Apple Watch, en 'n telkaart om te deel as julle klaar is."
+  title: "Mini-gholf-telkaart: app vir iPhone en Android | {app}"
+  description: "Hou telling by mini-gholf en crazy golf sonder die potlood. Groot knoppies, tot 6 spelers, vriende sluit aan met 'n kode en tellings op Apple Watch."
   og_title: "{app}: die mini-gholf-telkaart"
   og_description: "Tik om te tel, skandeer om aan te sluit, deel die wenner. Die eenvoudigste mini-gholf-telkaart vir iPhone, Android, iPad en Apple Watch."
   og_image_alt: "Die {app}-telkaart op 'n foon, met 'n glimlaggende gholfbal"
@@ -256,3 +256,44 @@ notfound:
   title: "Bladsy nie gevind nie"
   body: "Daardie een het in die water beland. Kom ons kry jou terug op die baan."
   back: "Terug na die eerste putjie"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Hoe om telling te hou by mini-gholf"
+  meta_description: "Mini-gholf tel eenvoudig gemaak: wat as 'n hou tel, houlimiete, strafhoue, par, voorgee vir kinders en wat om met 'n gelykopstand te doen."
+  lede: "Tel elke hou, skryf dit na elke putjie neer en tel alles aan die einde bymekaar. Die laagste totaal wen. Dis regtig al."
+  example_title: "'n Vinnige voorbeeld"
+  example_body: "Drie putjies, drie spelers. {name} het die minste houe gebruik, so {name} wen."
+  sections:
+    - title: "Wat tel as 'n hou?"
+      body: "Elke keer as jou putter die bal tref, is dit een hou, selfs as dit net 'n stootjie was. Die hou wat die bal in die gat sit, tel ook. 'n Oefenswaai wat die bal mis, tel nie."
+    - title: "Is daar 'n limiet op elke putjie?"
+      body: "Gewoonlik wel, en dit is dikwels ses houe. As die bal nog nie in is nie, tel dit op, skryf die limiet neer en gaan voort. So bly die ry aan die beweeg. Die bord by die eerste putjie sê gewoonlik wat die baan se limiet is."
+    - title: "Wat as die bal die baan verlaat?"
+      body: "Sit dit terug waar dit uitgegaan het en tel een strafhou by. Water en ander struikelblokke werk gewoonlik dieselfde. As die bal reg teen 'n muur stop, laat die meeste bane jou dit sonder 'n strafhou ongeveer die lengte van 'n putterkop skuif."
+    - title: "Wie begin eerste?"
+      body: "Kies enigiemand vir die eerste putjie. Daarna is dit 'n mooi tradisie dat die wenner van die vorige putjie die volgende een begin. Op 'n besige baan hou jy net dieselfde volgorde."
+    - title: "Wat beteken par?"
+      body: "Par is die aantal houe wat 'n goeie speler op 'n mini-gholfputjie nodig het, gewoonlik twee of drie. Jy het dit nie nodig om die wenner te vind nie. Dis net 'n lekker manier om te sien hoe jy vaar: een hou minder as par is een onder."
+    - title: "Hoe maak jy dit billik vir kinders?"
+      body: "Gee jonger spelers 'n voorgee: trek een of twee houe van hul telling op elke putjie af, maar nooit onder een nie. Stem daaroor saam voor julle begin, dan het almal 'n regte kans om te wen."
+    - title: "Wat as dit gelykop is?"
+      body: "Deel die wen, of tel wie die meeste putjies met een hou gehad het. As julle een kampioen wil hê, speel die laaste putjie oor tot iemand dit wen."
+  print_link: "Druk 'n gratis telkaart"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Drukbare mini-gholf-telkaart"
+  meta_description: "'n Gratis drukbare mini-gholf-telkaart. Kies 9 of 18 putjies en tot 6 spelers, druk dit op een bladsy en speel. Geen registrasie en niks om af te laai nie."
+  lede: "Kies jou putjies en spelers, druk een bladsy en jy is gereed vir die eerste afslag. Dit is gratis, en jy hoef nie te registreer nie."
+  holes: "Putjies"
+  players: "Spelers"
+  button: "Druk die telkaart"
+  course: "Baan"
+  date: "Datum"
+  names: "Skryf die spelers se name bo langs."
+  how_title: "Hoe om dit in te vul"
+  how_body: "Skryf na elke putjie neer hoeveel houe elke speler gebruik het. Tel die kolomme aan die einde bymekaar. Die laagste totaal wen. Par is opsioneel, so laat dit leeg as die baan nie een het nie."
+  score_link: "Lees die volledige gids oor tellings"
+  app_title: "Die potlood vergeet?"
+  app_body: "{app} tel die totaal vir jou. Tik plus en minus vir elke speler, en vriende kan op hul eie telefone saamkyk."

@@ -1,7 +1,7 @@
 meta:
   locale: lv_LV
-  title: "{app}: minigolfa rezultātu kartīte iPhone, Android un Apple Watch"
-  description: "Skaiti minigolfa punktus bez zīmuļa. Lielas draudzīgas pogas, līdz 6 spēlētājiem, draugi pievienojas, noskenējot kodu ar jebkuru tālruni, rezultāti Apple Watch un kartīte, ar ko dalīties beigās."
+  title: "Minigolfa rezultātu kartīte iPhone un Android | {app}"
+  description: "Skaiti minigolfa punktus bez zīmuļa. Lielas pogas, līdz 6 spēlētājiem, draugi pievienojas, noskenējot kodu ar jebkuru tālruni, un rezultāti Apple Watch."
   og_title: "{app}: minigolfa rezultātu kartīte"
   og_description: "Pieskaries, lai ierakstītu, skenē, lai pievienotos, dalies ar uzvarētāju. Vienkāršākā minigolfa rezultātu kartīte iPhone, Android, iPad un Apple Watch."
   og_image_alt: "{app} rezultātu kartīte tālrunī ar smaidošu golfa bumbiņu"
@@ -256,3 +256,44 @@ notfound:
   title: "Lapa nav atrasta"
   body: "Šī iekrita ūdenī. Atgriezīsimies laukumā."
   back: "Atpakaļ uz pirmo laukumu"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Kā skaitīt punktus minigolfā"
+  meta_description: "Minigolfa punktu skaitīšana vienkārši: kas ir sitiens, sitienu limits, sodi, par, bērnu priekšrocība un ko darīt, ja ir neizšķirts."
+  lede: "Skaiti katru bumbiņas sitienu, pieraksti pēc katra laukuma un beigās saskaiti visu. Uzvar zemākā summa. Tas arī viss."
+  example_title: "Īss piemērs"
+  example_body: "Trīs laukumi, trīs spēlētāji. {name} izmantoja vismazāk sitienu, tāpēc {name} uzvar."
+  sections:
+    - title: "Kas ir sitiens?"
+      body: "Katru reizi, kad nūja trāpa bumbiņai, tas ir viens sitiens, pat ja tas bija tikai viegls piesitiens. Arī sitiens, pēc kura bumbiņa ir iekšā, tiek skaitīts. Treniņa kustība, kas bumbiņu nenotrāpa, netiek skaitīta."
+    - title: "Vai katram laukumam ir limits?"
+      body: "Parasti ir, bieži tas ir seši sitieni. Ja bumbiņa joprojām nav iekšā, paņem to, pieraksti limitu un ej tālāk. Tā rinda neapstājas un neviens neiestrēgst vienā neveiksmīgā laukumā. Pirmā laukuma zīme parasti norāda trases limitu."
+    - title: "Ko darīt, ja bumbiņa izripo no trases?"
+      body: "Novieto to tur, kur tā izripoja, un pieskaiti vienu soda sitienu. Ūdens un citi šķēršļi parasti tiek risināti tāpat. Ja bumbiņa apstājas tieši pie sienas, daudzās vietās to var pabīdīt aptuveni nūjas galviņas garumā bez soda sitiena."
+    - title: "Kas sāk pirmais?"
+      body: "Pirmajā laukumā var sākt jebkurš. Pēc tam jauka tradīcija ir, ka iepriekšējā laukuma uzvarētājs sāk nākamo. Ja trasē ir daudz cilvēku, vienkārši saglabā to pašu secību."
+    - title: "Ko nozīmē par?"
+      body: "Par ir sitienu skaits, kādu vajadzētu labam spēlētājam, parasti divi vai trīs minigolfa laukumā. Uzvarētāja noteikšanai tas nav vajadzīgs. Tas ir jautrs veids, kā redzēt, kā klājas: viens sitiens mazāk nekā par nozīmē vienu zem par."
+    - title: "Kā padarīt godīgu bērniem?"
+      body: "Dod jaunākajiem spēlētājiem priekšrocību: katrā laukumā atņem vienu vai divus sitienus, bet rezultāts laukumā nedrīkst būt mazāks par vienu. Vienojies pirms sākuma, un ikvienam būs īsta iespēja uzvarēt."
+    - title: "Ko darīt, ja ir neizšķirts?"
+      body: "Sadali uzvaru vai saskaiti, kam ir vairāk trāpījumu ar vienu sitienu. Ja vajag vienu čempionu, spēlējiet pēdējo laukumu vēlreiz, līdz kāds tajā uzvar."
+  print_link: "Drukāt bezmaksas kartīti"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Izdrukājama minigolfa rezultātu kartīte"
+  meta_description: "Bezmaksas izdrukājama minigolfa kartīte. Izvēlies 9 vai 18 laukumus un līdz 6 spēlētājiem, izdrukā vienā lapā. Reģistrēties nav vajadzīgs."
+  lede: "Izvēlies laukumus un spēlētājus, izdrukā vienu lapu, un esi gatavs pirmajam sitienam. Tas ir bez maksas, nekas nav jāreģistrē."
+  holes: "Laukumi"
+  players: "Spēlētāji"
+  button: "Drukāt kartīti"
+  course: "Trase"
+  date: "Datums"
+  names: "Uzraksti spēlētāju vārdus augšā."
+  how_title: "Kā aizpildīt"
+  how_body: "Pēc katra laukuma pieraksti, cik sitienu katrs spēlētājs izdarīja. Beigās saskaiti kolonnas. Uzvar zemākā summa. Par nav obligāts, tāpēc, ja trasē tā nav, atstāj tukšu."
+  score_link: "Izlasi pilno punktu skaitīšanas ceļvedi"
+  app_title: "Aizmirsi zīmuli?"
+  app_body: "{app} saskaita tavā vietā. Pieskaries plusam un mīnusam katram spēlētājam, un draugi var sekot līdzi savos tālruņos."

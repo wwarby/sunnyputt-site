@@ -3,19 +3,20 @@
 {%- assign localised = '/assets/img/badges/app-store-' | append: page.lang | append: '.svg' -%}
 {%- for f in site.static_files -%}{%- if f.path == localised -%}{%- assign badge = localised -%}{%- endif -%}{%- endfor -%}
 {%- assign placement = include.placement | default: "body" -%}
+{%- if placement == "hero" -%}{%- assign lazy = "" -%}{%- else -%}{%- assign lazy = ' loading="lazy"' -%}{%- endif -%}
 <span class="store-badges" data-placement="{{ placement }}">
 <a class="store-badge" href="{% include store-url.html store='apple' placement=placement %}" rel="noopener" data-store-link>
-  <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" height="56">
+  <img src="{{ badge }}" alt="{{ t.store.badge_alt }}" width="{{ site.data.badges[badge] }}" height="56"{{ lazy }}>
 </a>
 {%- comment -%} Google's localised badge (English where Google has none, cropped to the badge), linking to Google Play. {%- endcomment -%}
 {%- if site.store.play_url -%}
 {%- assign gbadge = '' -%}
-{%- assign gen = '/assets/img/badges/google-play-en.png' -%}
-{%- assign gloc = '/assets/img/badges/google-play-' | append: page.lang | append: '.png' -%}
+{%- assign gen = '/assets/img/badges/google-play-en.webp' -%}
+{%- assign gloc = '/assets/img/badges/google-play-' | append: page.lang | append: '.webp' -%}
 {%- for f in site.static_files -%}{%- if f.path == gen and gbadge == '' -%}{%- assign gbadge = gen -%}{%- endif -%}{%- if f.path == gloc -%}{%- assign gbadge = gloc -%}{%- endif -%}{%- endfor -%}
 {%- if gbadge != '' %}
 <a class="store-badge store-badge--play" href="{% include store-url.html store='play' placement=placement %}" rel="noopener">
-  <img src="{{ gbadge }}" alt="{{ t.store.play_badge_alt }}" height="56">
+  <img src="{{ gbadge }}" alt="{{ t.store.play_badge_alt }}" width="{{ site.data.badges[gbadge] }}" height="56"{{ lazy }}>
 </a>
 {%- endif -%}
 {%- endif -%}

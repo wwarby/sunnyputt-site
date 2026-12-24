@@ -7,8 +7,7 @@ layout: base
       <div class="hero__sky" aria-hidden="true"><span class="cloud cloud--a"></span><span class="cloud cloud--b"></span>{% include sun.html class="sun--hero" %}</div>
       <div class="wrap hero__grid">
         <div class="hero__copy">
-          <p class="eyebrow">{{ t.hero.eyebrow }}</p>
-          <h1 class="wordmark wordmark--hero">{app}</h1>
+          <h1 class="hero__title"><span class="eyebrow">{{ t.hero.eyebrow }}</span> <span class="wordmark wordmark--hero">{app}</span></h1>
           <p class="hero__tagline">{{ t.hero.tagline }}</p>
           <p class="hero__lede">{{ t.hero.lede }}</p>
         </div>
@@ -154,7 +153,7 @@ layout: base
           <p>{{ item.a }}</p>
         </details>
         {%- endfor %}
-        <p class="faq__more"><a href="{{ base }}/support/">{{ t.footer.support }} →</a></p>
+        <p class="faq__more"><a href="{{ base }}/how-to-keep-score/">{{ t.score.title }}</a><a href="{{ base }}/printable-scorecard/">{{ t.print.title }}</a><a href="{{ base }}/support/">{{ t.footer.support }}</a></p>
       </div>
     </section>
 

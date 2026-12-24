@@ -84,7 +84,9 @@ p { margin: 0 0 1em; }
 @media (max-width: 440px) { .store-badges { flex-wrap: nowrap; gap: 10px; } .store-badge img { height: 46px; } }
 .store-badge { display: inline-block; line-height: 0; border-radius: 12px; transition: transform .15s; }
 .store-badge:hover { transform: translateY(-2px) rotate(-1deg); }
-.store-badge img { height: 56px; width: auto; }
+.store-badge { min-width: 0; }
+/* Two badges too wide for a small phone shrink together, never squashed. */
+.store-badge img { height: 56px; width: auto; object-fit: contain; }
 
 /* Navigation */
 .nav { position: sticky; top: 0; z-index: 50; background: rgb(255 248 236 / .86); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); transition: box-shadow .2s; }
@@ -150,6 +152,8 @@ p { margin: 0 0 1em; }
 .wordmark--sm { font-size: 28px; }
 .hero__tagline { font: 600 clamp(26px, 3.4vw, 38px)/1.1 var(--font-display); margin-bottom: 16px; }
 .hero__tagline { background: linear-gradient(90deg, var(--p0), var(--p1), var(--p3), var(--p4)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero__title { margin: 0; font: inherit; letter-spacing: inherit; }
+.hero__title > span { display: block; }
 .hero__lede { font-size: 20px; color: var(--ink-2); max-width: 34em; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 10px 0 16px; }
 .hero__note { font-size: 15px; font-weight: 700; color: var(--ink-3); margin: 0; }
@@ -344,7 +348,7 @@ p { margin: 0 0 1em; }
 .qa summary::after { content: ""; position: absolute; inset-inline-end: 18px; top: 50%; translate: 0 -50%; width: 30px; height: 30px; border-radius: 50%; background: var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%231B1A33' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 14px no-repeat; transition: rotate .2s; }
 .qa[open] summary::after { rotate: 45deg; }
 .qa p { padding: 0 22px 20px; margin: 0; color: var(--ink-2); }
-.faq__more { text-align: center; margin-top: 24px; font-weight: 800; }
+.faq__more { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: 24px; text-align: center; font-weight: 800; }
 
 /* Closing */
 .closing { text-align: center; padding-bottom: 120px; }
@@ -376,6 +380,50 @@ p { margin: 0 0 1em; }
 .doc__updated { color: var(--ink-3); font-weight: 700; font-size: 15px; }
 .doc .qa { box-shadow: inset 0 0 0 2px rgb(27 26 51 / .08); }
 .notfound { text-align: center; }
+
+/* Guides: the worked example, and the invitation at the end */
+.tally { width: 100%; border-collapse: separate; border-spacing: 0 var(--space-2); margin-bottom: var(--space-4); font: 600 20px/1.2 var(--font-display); text-align: center; }
+.tally th, .tally td { padding: var(--space-3) var(--space-2); }
+.tally thead th { padding-block: 0; color: var(--ink-3); font-weight: 600; font-size: 17px; }
+.tally tbody th { text-align: start; padding-inline-start: var(--space-4); font-weight: 600; border-start-start-radius: 16px; border-end-start-radius: 16px; }
+.tally tbody :is(th, td) { background: var(--paper); }
+.tally tbody tr:first-child :is(th, td) { background: var(--sun); }
+.tally tbody td:last-child { font-weight: 700; border-start-end-radius: 16px; border-end-end-radius: 16px; }
+.doc__next { margin-top: var(--space-6); padding-top: var(--space-6); border-top: 3px dashed var(--paper-2); text-align: center; }
+.doc__next .btn + h2 { margin-top: var(--space-6); }
+.doc__next .store-badges { justify-content: center; }
+
+/* Printable scorecard */
+.choice { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); border: 0; margin: 0; padding: 0; min-width: 0; }
+.choice legend { padding: 0; margin-bottom: var(--space-2); font: 600 18px/1.2 var(--font-display); }
+.cardmaker__choices { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-5); margin-bottom: var(--space-5); }
+.golfcard { border: 3px solid var(--ink); border-radius: 20px; padding: var(--space-4); background: #fff; }
+.golfcard__head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin-bottom: var(--space-4); }
+.ball--golfcard { width: 48px; flex: none; }
+.golfcard__line { flex: 1 1 130px; border-bottom: 2px solid var(--ink-3); padding: var(--space-3) 0 2px; font-weight: 700; font-size: 16px; }
+.golfcard__table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: center; font: 600 16px/1.1 var(--font-display); }
+.golfcard__table :is(th, td) { height: 34px; padding: 2px; border: 1.5px solid var(--ink); overflow-wrap: anywhere; font-weight: 600; }
+.golfcard__table thead :is(th, td) { height: 48px; }
+.golfcard__table tr > :first-child { width: 4.4em; }
+.golfcard__table tr > :nth-child(2) { width: 3.2em; }
+.golfcard__table :is(thead, tfoot) :is(th, td) { background: var(--paper-2); }
+.golfcard__table tbody tr:nth-child(even) > * { background: var(--paper); }
+.golfcard__site { margin: var(--space-3) 0 0; text-align: center; font-weight: 700; font-size: 15px; color: var(--ink-3); }
+.cardmaker:has([name="holes"][value="9"]:checked) tbody tr:nth-child(n + 10) { display: none; }
+.cardmaker:has([name="players"][value="2"]:checked) tr > :nth-child(n + 5),
+.cardmaker:has([name="players"][value="3"]:checked) tr > :nth-child(n + 6),
+.cardmaker:has([name="players"][value="4"]:checked) tr > :nth-child(n + 7),
+.cardmaker:has([name="players"][value="5"]:checked) tr > :nth-child(n + 8) { display: none; }
+@media print {
+  .page-print :is(.nav, .footer, .doc__head, .cardmaker__choices, .skip), .page-print .doc__body > :not(.cardmaker) { display: none; }
+  .page-print, .page-print .card { background: #fff; box-shadow: none; }
+  .page-print :is(.doc, .doc__body) { padding: 0; }
+  .page-print .wrap { width: 100%; max-width: none; }
+  .page-print .golfcard { border: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page-print .golfcard__table :is(th, td) { height: 10.4mm; }
+  .page-print .cardmaker:has([name="holes"][value="9"]:checked) .golfcard__table :is(th, td) { height: 18mm; }
+  @page { margin: 12mm; }
+}
 
 /* Support form */
 .form { display: grid; gap: 18px; margin-bottom: 10px; }
@@ -543,7 +591,7 @@ p { margin: 0 0 1em; }
 .sheet { width: min(100% - 32px, 380px); padding: 0; border: 0; border-radius: 28px; background: var(--card); color: var(--ink); box-shadow: 0 6px 0 rgb(27 26 51 / .15), 0 30px 60px -20px rgb(27 26 51 / .5); }
 .sheet::backdrop { background: rgb(27 26 51 / .45); }
 .sheet__inner { display: grid; justify-items: center; gap: var(--space-2); padding: var(--card-pad); text-align: center; }
-.ball--sheet { width: 64px; }
+.ball--golfcard { width: 64px; }
 .sheet__title { font-size: 24px; margin: 0; overflow-wrap: anywhere; }
 .sheet__body { color: var(--ink-2); font-weight: 700; margin: 0 0 var(--space-4); }
 .sheet__buttons { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); width: 100%; }

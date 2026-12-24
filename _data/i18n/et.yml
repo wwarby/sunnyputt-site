@@ -1,7 +1,7 @@
 meta:
   locale: et_EE
-  title: "{app}: minigolfi tulemuskaart iPhone'ile, Androidile ja Apple Watchile"
-  description: "Pea minigolfis arvet ilma pliiatsita. Suured sõbralikud nupud, kuni 6 mängijat, sõbrad liituvad koodi skannimisega mis tahes telefonist, tulemused Apple Watchis ja lõpus jagatav tulemuskaart."
+  title: "Minigolfi tulemuskaart iPhone'ile ja Androidile | {app}"
+  description: "Pea minigolfis arvet ilma pliiatsita. Suured nupud, kuni 6 mängijat, sõbrad liituvad koodi skannimisega, tulemused Apple Watchis ja jagatav tulemuskaart."
   og_title: "{app}: minigolfi tulemuskaart"
   og_description: "Puuduta, et lugeda, skanni, et liituda, jaga võitjat. Kõige lihtsam minigolfi tulemuskaart iPhone'ile, Androidile, iPadile ja Apple Watchile."
   og_image_alt: "{app}i tulemuskaart telefonis koos naeratava golfipalliga"
@@ -256,3 +256,44 @@ notfound:
   title: "Lehte ei leitud"
   body: "See kukkus vette. Viime su tagasi rajale."
   back: "Tagasi esimesele rajale"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Kuidas minigolfis tulemusi pidada"
+  meta_description: "Minigolfi tulemuste lihtne selgitus: mis loeb löögiks, löögipiirangud, karistused, par, lastele händikäp ja mida teha viigi korral."
+  lede: "Loe kõik löögid, kirjuta pärast iga rada tulemus üles ja liida lõpus kõik kokku. Võidab madalaim koguarv. Ongi kõik."
+  example_title: "Kiire näide"
+  example_body: "Kolm rada, kolm mängijat. {name} kasutas kõige vähem lööke, seega võidab {name}."
+  sections:
+    - title: "Mis loetakse löögiks?"
+      body: "Iga kord, kui putter palli puudutab, on see üks löök, isegi kui see oli vaid kerge puudutus. Loetakse ka löök, mis viib palli auku. Harjutuslöök, mis palli ei taba, ei lähe arvesse."
+    - title: "Kas igal rajal on piirang?"
+      body: "Tavaliselt on, ja see on sageli kuus lööki. Kui pall pole ikka sees, tõsta see üles, märgi kirja piirang ja mine edasi. Nii liigub järjekord. Esimese raja silt ütleb tavaliselt raja piirangu."
+    - title: "Mis juhtub, kui pall lendab rajalt välja?"
+      body: "Aseta see sinna tagasi, kust see välja läks, ja lisa üks karistuslöök. Vesi ja teised takistused toimivad tavaliselt samamoodi. Kui pall jääb vastu seina, lubab enamik radu seda ilma karistuseta nihutada umbes putteri pea pikkuse võrra."
+    - title: "Kes alustab?"
+      body: "Esimesel rajal võib alustada kes tahes. Pärast seda on hea traditsioon, et eelmise raja võitja alustab järgmist. Rahvarohkel rajal jää lihtsalt sama järjekorra juurde."
+    - title: "Mida tähendab par?"
+      body: "Par on löökide arv, mida hea mängija vajaks minigolfi rajal, tavaliselt kaks või kolm. Võitja leidmiseks seda ei vaja. See on lihtsalt lõbus viis näha, kuidas läheb: üks löök vähem kui par tähendab üks alla pari."
+    - title: "Kuidas teha see lastele õiglaseks?"
+      body: "Anna noorematele mängijatele händikäp: võta igalt rajalt nende tulemusest üks või kaks lööki maha, aga mitte kunagi alla ühe. Leppige kokku enne algust, siis on kõigil päriselt võimalus võita."
+    - title: "Mis siis, kui on viik?"
+      body: "Jagage võit või lugege, kellel oli kõige rohkem radu ühe löögiga. Kui tahate ühte meistrit, mängige viimane rada uuesti, kuni keegi selle võidab."
+  print_link: "Trüki tasuta tulemuskaart"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Prinditav minigolfi tulemuskaart"
+  meta_description: "Tasuta prinditav minigolfi tulemuskaart. Vali 9 või 18 rada ja kuni 6 mängijat, trüki üks leht ja mine mängima. Registreerimine pole vajalik."
+  lede: "Vali rajad ja mängijad, trüki üks leht ja oled valmis esimeseks löögiks. See on tasuta ega nõua registreerumist."
+  holes: "Rajad"
+  players: "Mängijad"
+  button: "Trüki tulemuskaart"
+  course: "Rada"
+  date: "Kuupäev"
+  names: "Kirjuta mängijate nimed lehe ülaossa."
+  how_title: "Kuidas täita"
+  how_body: "Pärast iga rada kirjuta üles, mitu lööki iga mängija tegi. Liida veerud lõpus kokku. Võidab madalaim koguarv. Par on valikuline, seega jäta tühjaks, kui rajal seda pole."
+  score_link: "Loe täielikku punktiarvestuse juhendit"
+  app_title: "Unustasid pliiatsi?"
+  app_body: "{app} liidab kokku sinu eest. Puuduta iga mängija juures plussi ja miinust ning sõbrad saavad jälgida oma telefonidest."

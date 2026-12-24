@@ -12,6 +12,8 @@
 {%- case page.key -%}
   {%- when 'privacy' -%}{%- assign page_title = t.privacy.title -%}{%- assign page_desc = t.privacy.meta_description -%}
   {%- when 'support' -%}{%- assign page_title = t.support.title -%}{%- assign page_desc = t.support.meta_description -%}
+  {%- when 'score' -%}{%- assign page_title = t.score.title -%}{%- assign page_desc = t.score.meta_description -%}
+  {%- when 'print' -%}{%- assign page_title = t.print.title -%}{%- assign page_desc = t.print.meta_description -%}
   {%- when 'join' -%}{%- assign page_title = t.join.title -%}{%- assign page_desc = t.join.meta_description -%}
   {%- when '404' -%}{%- assign page_title = t.notfound.title -%}{%- assign page_desc = t.notfound.body -%}
   {%- else -%}{%- assign page_title = t.meta.title -%}{%- assign page_desc = t.meta.description -%}

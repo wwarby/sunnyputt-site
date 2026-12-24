@@ -1,7 +1,7 @@
 meta:
   locale: ca_ES
-  title: "{app}: la targeta de puntuació de minigolf per a iPhone, Android i Apple Watch"
-  description: "Porta la puntuació del minigolf sense llapis. Botons grans i amables, fins a 6 jugadors, els amics s'hi uneixen escanejant un codi amb qualsevol mòbil, punts a l'Apple Watch i una targeta per compartir al final."
+  title: "Puntuació de minigolf per a iPhone i Android | {app}"
+  description: "Porta la puntuació del minigolf sense llapis. Botons grans, fins a 6 jugadors, els amics s'hi uneixen amb un codi i els punts, a l'Apple Watch."
   og_title: "{app}: la targeta de minigolf"
   og_description: "Toca per puntuar, escaneja per unir-te, comparteix el guanyador. La targeta de minigolf més senzilla per a iPhone, Android, iPad i Apple Watch."
   og_image_alt: "La targeta de {app} en un mòbil, amb una pilota de golf somrient"
@@ -256,3 +256,44 @@ notfound:
   title: "No s'ha trobat la pàgina"
   body: "Aquesta ha caigut a l'aigua. Tornem al camp."
   back: "Torna al primer forat"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Com es puntua al minigolf"
+  meta_description: "Puntuació del minigolf explicada fàcil: què és un cop, límits de cops, penalitzacions, par, hàndicap per als nens i què fer en cas d'empat."
+  lede: "Compta cada cop de la pilota, apunta-ho després de cada forat i suma-ho tot al final. Guanya qui tingui el total més baix. Això és tot."
+  example_title: "Un exemple ràpid"
+  example_body: "Tres forats, tres jugadors. {name} ha fet menys cops, així que {name} guanya."
+  sections:
+    - title: "Què es compta com a cop?"
+      body: "Cada vegada que el putter toca la pilota, és un cop, encara que només sigui un toc suau. El cop que fa entrar la pilota al forat també compta. Un swing d'entrenament que no toca la pilota, no."
+    - title: "Hi ha un límit a cada forat?"
+      body: "Normalment sí, i sovint són sis cops. Si la pilota encara no ha entrat, agafa-la, apunta el límit i passa al següent. Així la cua es mou. El cartell del primer forat sol indicar el límit del camp."
+    - title: "Què passa si la pilota surt del camp?"
+      body: "Torna-la al lloc d'on ha sortit i afegeix un cop de penalització. L'aigua i altres obstacles solen funcionar igual. Si la pilota es queda just contra una paret, la majoria de camps et deixen moure-la la llargada d'un cap de putter sense penalització."
+    - title: "Qui comença?"
+      body: "Tria qui vulguis per al primer forat. Després, una bona tradició és que el guanyador de l'anterior comenci el següent. En un camp ple de gent, manteniu sempre el mateix ordre."
+    - title: "Què vol dir par?"
+      body: "El par és el nombre de cops que necessitaria un bon jugador en un forat de minigolf, normalment dos o tres. No cal per trobar el guanyador. És una manera divertida de veure com vas: un cop menys que el par és un sota par."
+    - title: "Com ho fem just per als nens?"
+      body: "Dona als jugadors més petits un hàndicap: resta'ls un o dos cops a cada forat, però sense baixar mai d'un. Acordeu-ho abans de començar i tothom tindrà una oportunitat real de guanyar."
+    - title: "I si hi ha empat?"
+      body: "Compartiu la victòria, o compteu qui ha fet més forats amb un sol cop. Si voleu un únic campió, repetiu l'últim forat fins que algú el guanyi."
+  print_link: "Imprimeix una targeta gratuïta"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Targeta de minigolf per imprimir"
+  meta_description: "Targeta de minigolf gratuïta per imprimir. Tria 9 o 18 forats i fins a 6 jugadors, imprimeix-la en una pàgina i a jugar. Sense registre ni descàrregues."
+  lede: "Tria els forats i els jugadors, imprimeix una pàgina i ja ets a punt per a la primera sortida. És gratis i no cal registrar-se."
+  holes: "Forats"
+  players: "Jugadors"
+  button: "Imprimeix la targeta"
+  course: "Camp"
+  date: "Data"
+  names: "Escriu els noms dels jugadors a dalt."
+  how_title: "Com s'omple"
+  how_body: "Després de cada forat, apunta quants cops ha fet cada jugador. Suma les columnes al final. Guanya el total més baix. El par és opcional, així que deixa'l buit si el camp no en té."
+  score_link: "Llegeix la guia completa de puntuació"
+  app_title: "T'has oblidat del llapis?"
+  app_body: "{app} suma els punts per tu. Toca més i menys per a cada jugador, i els amics poden seguir-ho des dels seus mòbils."

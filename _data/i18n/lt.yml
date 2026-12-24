@@ -1,7 +1,7 @@
 meta:
   locale: lt_LT
-  title: "{app}: minigolfo rezultatų kortelė iPhone, Android ir Apple Watch"
-  description: "Skaičiuokite minigolfo taškus be pieštuko. Dideli draugiški mygtukai, iki 6 žaidėjų, draugai prisijungia nuskenavę kodą bet kuriuo telefonu, rezultatai Apple Watch ir kortelė, kuria pasidalinsite pabaigoje."
+  title: "Minigolfo taškų kortelė: iPhone ir Android | {app}"
+  description: "Skaičiuokite minigolfo taškus be pieštuko. Dideli mygtukai, iki 6 žaidėjų, draugai prisijungia nuskenavę kodą bet kuriuo telefonu, rezultatai Apple Watch."
   og_title: "{app}: minigolfo rezultatų kortelė"
   og_description: "Bakstelėkite ir užrašykite, nuskenuokite ir prisijunkite, pasidalinkite nugalėtoju. Paprasčiausia minigolfo rezultatų kortelė iPhone, Android, iPad ir Apple Watch."
   og_image_alt: "{app} rezultatų kortelė telefone su besišypsančiu golfo kamuoliuku"
@@ -256,3 +256,44 @@ notfound:
   title: "Puslapis nerastas"
   body: "Šis įkrito į vandenį. Grįžkime į aikštyną."
   back: "Atgal prie pirmos duobutės"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Kaip skaičiuoti taškus minigolfe"
+  meta_description: "Minigolfo taškai paprastai: kas laikoma smūgiu, smūgių riba, baudos, par, vaikų pranašumas ir ką daryti, jei lygu."
+  lede: "Suskaičiuokite kiekvieną smūgį, įrašykite po kiekvienos duobutės ir pabaigoje sudėkite viską. Nugali mažiausias bendras skaičius. Tiek ir viso."
+  example_title: "Trumpas pavyzdys"
+  example_body: "Trys duobutės, trys žaidėjai. {name} atliko mažiausiai smūgių, todėl {name} laimi."
+  sections:
+    - title: "Kas laikoma smūgiu?"
+      body: "Kiekvienas lazdos prisilietimas prie kamuoliuko yra vienas smūgis, net jei tai tik lengvas stumtelėjimas. Smūgis, po kurio kamuoliukas įkrenta į duobutę, taip pat skaičiuojamas. Bandomasis užsimojimas, kai kamuoliuko nepaliečiate, neskaičiuojamas."
+    - title: "Ar kiekvienoje duobutėje yra riba?"
+      body: "Paprastai yra, dažniausiai šeši smūgiai. Jei kamuoliukas vis dar nepateko, pakelkite jį, užrašykite ribą ir judėkite toliau. Taip eilė nesustoja ir niekas neužstringa vienoje nelemtoje duobutėje. Pirmosios duobutės lentelėje paprastai nurodyta aikštyno riba."
+    - title: "Kas, jei kamuoliukas išrieda už aikštyno ribų?"
+      body: "Padėkite jį ten, kur išriedėjo, ir pridėkite vieną baudos smūgį. Vandens ir kitos kliūtys paprastai tvarkomos taip pat. Jei kamuoliukas sustojo tiesiai prie sienos, daugelyje aikštynų galite jį be baudos smūgio patraukti maždaug per lazdos galvutės ilgį."
+    - title: "Kas pradeda pirmas?"
+      body: "Pirmai duobutei galima pasirinkti bet ką. Vėliau gera tradicija, kad paskutinės duobutės nugalėtojas pradeda kitą. Užimtame aikštyne tiesiog išlaikykite tą pačią eilę."
+    - title: "Ką reiškia par?"
+      body: "Par yra smūgių skaičius, kurio reikia geram žaidėjui, paprastai du ar trys minigolfo duobutėje. Nugalėtojui nustatyti jo nereikia. Tai tiesiog smagus būdas pažiūrėti, kaip sekasi: vienu smūgiu mažiau nei par reiškia vienu žemiau par."
+    - title: "Kaip padaryti, kad vaikams būtų sąžininga?"
+      body: "Duokite jaunesniems žaidėjams pranašumą: kiekvienoje duobutėje atimkite po vieną ar du smūgius, bet duobutės rezultatas negali būti mažesnis nei vienas. Susitarkite prieš pradedant, ir visi turės tikrą galimybę laimėti."
+    - title: "Kas, jei lygu?"
+      body: "Pasidalinkite pergalę arba skaičiuokite, kas daugiausia kartų pataikė į duobutę iš pirmo smūgio. Jei norite vieno čempiono, kartokite paskutinę duobutę tol, kol kas nors ją laimės."
+  print_link: "Spausdinti nemokamą kortelę"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Spausdinama minigolfo taškų kortelė"
+  meta_description: "Nemokama minigolfo kortelė spausdinimui: 9 ar 18 duobučių, iki 6 žaidėjų, viename lape. Registruotis ar atsisiųsti nereikia."
+  lede: "Pasirinkite duobutes ir žaidėjus, išspausdinkite vieną lapą ir būsite pasiruošę pirmajai duobutei. Nemokama, registruotis nereikia."
+  holes: "Duobutės"
+  players: "Žaidėjai"
+  button: "Spausdinti kortelę"
+  course: "Aikštynas"
+  date: "Data"
+  names: "Surašykite žaidėjų vardus viršuje."
+  how_title: "Kaip pildyti"
+  how_body: "Po kiekvienos duobutės įrašykite, kiek smūgių padarė kiekvienas žaidėjas. Pabaigoje sudėkite stulpelius. Nugali mažiausias bendras skaičius. Par nebūtinas, todėl jei aikštyne jo nėra, palikite tuščią."
+  score_link: "Perskaitykite visą taškų skaičiavimo vadovą"
+  app_title: "Pamiršote pieštuką?"
+  app_body: "{app} sudeda už jus. Bakstelėkite pliusą ir minusą kiekvienam žaidėjui, o draugai gali sekti savo telefonuose."

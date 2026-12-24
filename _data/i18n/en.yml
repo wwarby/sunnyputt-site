@@ -4,8 +4,8 @@
 
 meta:
   locale: en_GB
-  title: "{app}: the mini golf scorecard for iPhone, Android and Apple Watch"
-  description: "Keep score at mini golf and crazy golf without the pencil. Big friendly buttons, up to 6 players, friends join by scanning a code on any phone, scores on Apple Watch, and a scorecard to share when you're done."
+  title: "Mini Golf Scorecard App for iPhone & Android | {app}"
+  description: "Keep score at mini golf and crazy golf without the pencil. Big buttons, up to 6 players, friends join with a quick scan, and scores on your Apple Watch."
   og_title: "{app}: the mini golf scorecard"
   og_description: "Tap to score, scan to join, share the winner. The simplest mini golf scorecard for iPhone, Android, iPad and Apple Watch."
   og_image_alt: "The {app} scorecard on a phone, with a smiling golf ball"
@@ -260,3 +260,44 @@ notfound:
   title: "Page not found"
   body: "That one went in the water. Let's get you back on the course."
   back: "Back to the first hole"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "How to keep score in mini golf"
+  meta_description: "Mini golf scoring made simple: what counts as a stroke, stroke limits, penalties, par, handicaps for kids, and what to do about a tie."
+  lede: "Count every hit of the ball, write it down after each hole, and add it all up at the end. The lowest total wins. That's really all there is to it."
+  example_title: "A quick example"
+  example_body: "Three holes, three players. {name} used the fewest strokes, so {name} wins."
+  sections:
+    - title: "What counts as a stroke?"
+      body: "Every time your putter hits the ball, that's one stroke, even if it was only a nudge. The putt that drops in the hole counts too. A practice swing that misses the ball doesn't."
+    - title: "Is there a limit on each hole?"
+      body: "Usually, and it's often six strokes. If the ball still isn't in, pick it up, write down the limit and move on. It keeps the queue moving and saves anyone from a disaster hole. The sign at the first hole normally tells you the course's limit."
+    - title: "What if the ball leaves the course?"
+      body: "Put it back where it went out and add one penalty stroke. Water and other traps usually work the same way. If the ball stops right against a wall, most courses let you move it about the length of a putter head without a penalty."
+    - title: "Who goes first?"
+      body: "Pick anyone for the first hole. After that, a nice tradition is that the winner of the last hole starts the next one. On a busy course, just keep the same order."
+    - title: "What does par mean?"
+      body: "Par is the number of strokes a good player would need, usually two or three on a mini golf hole. You don't need it to find the winner. It's just a fun way to see how you're doing: one stroke fewer than par is one under."
+    - title: "How do you make it fair for children?"
+      body: "Give younger players a handicap: take one or two strokes off their score on every hole, but never go below one. Agree on it before you start, and everyone has a real chance of winning."
+    - title: "What if it's a tie?"
+      body: "Share the win, or count who had the most holes in one. If you want a single champion, replay the last hole until somebody wins it."
+  print_link: "Print a free scorecard"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Printable mini golf scorecard"
+  meta_description: "A free printable mini golf scorecard. Choose 9 or 18 holes and up to 6 players, print it on one page and go. No sign up and nothing to download."
+  lede: "Choose your holes and players, print one page, and you're ready for the first tee. It's free, with nothing to sign up for."
+  holes: "Holes"
+  players: "Players"
+  button: "Print the scorecard"
+  course: "Course"
+  date: "Date"
+  names: "Write the players' names along the top."
+  how_title: "How to fill it in"
+  how_body: "After each hole, write how many strokes each player took. Add up the columns at the end. The lowest total wins. Par is optional, so leave it empty if the course doesn't have one."
+  score_link: "Read the full scoring guide"
+  app_title: "Forgot the pencil?"
+  app_body: "{app} does the adding up for you. Tap plus and minus for each player, and friends can follow along on their own phones."

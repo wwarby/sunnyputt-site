@@ -1,3 +1,5 @@
+{%- case page.key -%}
+{%- when 'home' -%}
 {%- assign enabled_langs = site.data.languages | where: "enabled", true | map: "hreflang" -%}
 <script type="application/ld+json">
 {
@@ -29,3 +31,34 @@
   ]
 }
 </script>
+{%- if base == '' %}
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "WebSite", "name": "{app}", "url": "{{ site.url }}/" }
+</script>
+{%- endif %}
+{%- when 'score', 'print' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page_title | jsonify }},
+  "description": {{ page_desc | jsonify }},
+  "image": "{{ site.url }}/assets/img/og.png",
+  "inLanguage": "{{ lang.hreflang }}",
+  "mainEntityOfPage": "{{ site.url }}{{ base }}/{{ page.path_suffix }}",
+  "datePublished": "2026-12-24",
+  "dateModified": "{{ site.updated[page.key] }}",
+  "author": { "@type": "Person", "name": "{developer}", "url": "{{ site.app.developer_url }}" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "{app}", "item": "{{ site.url }}{{ base }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ page_title | jsonify }} }
+  ]
+}
+</script>
+{%- endcase -%}

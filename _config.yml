@@ -29,6 +29,15 @@ store:
 # The date the privacy policy last changed (shown on every language's privacy page).
 privacy_updated: 2026-12-19
 
+# When each page's content last really changed, for the sitemap. Bump a page's date with its
+# text: search engines stop trusting dates that move on every build.
+updated:
+  home: 2026-12-24
+  score: 2026-12-24
+  print: 2026-12-24
+  support: 2026-12-08
+  privacy: 2026-12-19
+
 # The relay that carries live games and support messages (see the app repo's relay/ folder).
 relay: https://sunnyputt-relay.wwarby.com
 

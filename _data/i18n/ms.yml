@@ -1,7 +1,7 @@
 meta:
   locale: ms_MY
-  title: "{app}: kad skor golf mini untuk iPhone, Android dan Apple Watch"
-  description: "Catat skor golf mini tanpa pensel. Butang besar yang mesra, sehingga 6 pemain, kawan menyertai dengan mengimbas kod dari mana-mana telefon, skor di Apple Watch dan kad skor untuk dikongsi di akhir permainan."
+  title: "Kad skor golf mini untuk iPhone dan Android | {app}"
+  description: "Catat skor golf mini tanpa pensel. Butang besar, sehingga 6 pemain, kawan menyertai dengan mengimbas kod dari mana-mana telefon, dan skor pada Apple Watch."
   og_title: "{app}: kad skor golf mini"
   og_description: "Ketik untuk catat, imbas untuk sertai, kongsi pemenang. Kad skor golf mini paling mudah untuk iPhone, Android, iPad dan Apple Watch."
   og_image_alt: "Kad skor {app} pada telefon, dengan bola golf yang tersenyum"
@@ -256,3 +256,44 @@ notfound:
   title: "Halaman tidak ditemui"
   body: "Yang ini jatuh ke dalam air. Mari kembali ke padang."
   back: "Kembali ke lubang pertama"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Cara mengira skor golf mini"
+  meta_description: "Pengiraan skor golf mini mudah: apa yang dikira sebagai pukulan, had pukulan, penalti, par, handikap untuk kanak-kanak dan cara menangani seri."
+  lede: "Kira setiap pukulan bola, tulis selepas setiap lubang, dan jumlahkan semuanya pada akhir. Jumlah terendah menang. Itu sahaja."
+  example_title: "Contoh ringkas"
+  example_body: "Tiga lubang, tiga pemain. Pukulan {name} paling sedikit, jadi {name} menang."
+  sections:
+    - title: "Apakah yang dikira sebagai pukulan?"
+      body: "Setiap kali putter memukul bola, itu satu pukulan, walaupun hanya cuitan perlahan. Pukulan yang masuk ke dalam lubang turut dikira. Ayunan latihan yang tidak mengena bola tidak dikira."
+    - title: "Adakah had pada setiap lubang?"
+      body: "Biasanya ada, selalunya enam pukulan. Jika bola masih belum masuk, angkat bola, tulis had itu dan teruskan. Ini memastikan giliran bergerak dan tiada siapa yang terperangkap dalam satu lubang yang buruk. Papan tanda di lubang pertama biasanya menunjukkan had padang itu."
+    - title: "Bagaimana jika bola keluar dari padang?"
+      body: "Letakkan semula di tempat ia keluar dan tambah satu pukulan penalti. Air dan halangan lain biasanya dikira dengan cara yang sama. Jika bola berhenti betul-betul di dinding, kebanyakan padang membenarkan anda mengalihkannya sejauh panjang kepala putter tanpa pukulan penalti."
+    - title: "Siapa mula dahulu?"
+      body: "Pilih sesiapa sahaja untuk lubang pertama. Selepas itu, tradisi yang bagus ialah pemenang lubang terakhir memulakan lubang seterusnya. Di padang yang sibuk, kekalkan susunan yang sama."
+    - title: "Apa maksud par?"
+      body: "Par ialah bilangan pukulan yang diperlukan oleh pemain yang baik, biasanya dua atau tiga pada satu lubang golf mini. Anda tidak memerlukannya untuk menentukan pemenang. Ia cara seronok untuk melihat prestasi anda: satu pukulan kurang daripada par ialah satu di bawah par."
+    - title: "Bagaimana membuat permainan adil untuk kanak-kanak?"
+      body: "Berikan pemain yang lebih muda handikap: tolak satu atau dua pukulan daripada skor mereka pada setiap lubang, tetapi jangan sekali-kali turun di bawah satu. Bersetuju sebelum mula, dan semua orang berpeluang sebenar untuk menang."
+    - title: "Bagaimana jika seri?"
+      body: "Kongsi kemenangan, atau kira siapa yang paling banyak mendapat hole-in-one. Jika anda mahukan seorang juara, ulang lubang terakhir sehingga seseorang memenanginya."
+  print_link: "Cetak kad skor percuma"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Kad skor golf mini untuk dicetak"
+  meta_description: "Kad skor golf mini percuma untuk dicetak. Pilih 9 atau 18 lubang dan sehingga 6 pemain, cetak pada satu halaman. Tiada pendaftaran atau muat turun."
+  lede: "Pilih lubang dan pemain anda, cetak satu halaman, dan anda sedia untuk tee pertama. Percuma, tanpa perlu mendaftar."
+  holes: "Lubang"
+  players: "Pemain"
+  button: "Cetak kad skor"
+  course: "Padang"
+  date: "Tarikh"
+  names: "Tulis nama pemain di bahagian atas."
+  how_title: "Cara mengisinya"
+  how_body: "Selepas setiap lubang, tulis berapa pukulan setiap pemain. Jumlahkan lajur pada akhir. Jumlah terendah menang. Par adalah pilihan, jadi biarkan kosong jika padang tidak mempunyainya."
+  score_link: "Baca panduan skor sepenuhnya"
+  app_title: "Terlupa pensel?"
+  app_body: "{app} mengira untuk anda. Ketik tambah dan tolak untuk setiap pemain, dan kawan boleh mengikuti di telefon mereka sendiri."

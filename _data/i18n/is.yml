@@ -1,7 +1,7 @@
 meta:
   locale: is_IS
-  title: "{app}: skorkort fyrir mínígolf á iPhone, Android og Apple Watch"
-  description: "Haltu skori í mínígolfi án blýants. Stórir og vinalegir hnappar, allt að 6 leikmenn, vinir taka þátt með því að skanna kóða með hvaða síma sem er, skor á Apple Watch og skorkort til að deila í lokin."
+  title: "Skorkort fyrir mínígolf í iPhone og Android | {app}"
+  description: "Haltu skori í mínígolfi án blýants. Stórir hnappar, allt að 6 leikmenn, vinir taka þátt með því að skanna kóða og sjá skorið á Apple Watch."
   og_title: "{app}: skorkort fyrir mínígolf"
   og_description: "Ýttu til að skrá, skannaðu til að vera með, deildu sigurvegaranum. Einfaldasta skorkortið fyrir mínígolf á iPhone, Android, iPad og Apple Watch."
   og_image_alt: "{app}-skorkortið í síma, með brosandi golfbolta"
@@ -256,3 +256,44 @@ notfound:
   title: "Síða fannst ekki"
   body: "Þessi lenti í vatninu. Komum þér aftur á völlinn."
   back: "Aftur á fyrstu holu"
+
+# Guide: /how-to-keep-score/
+score:
+  title: "Svona heldurðu skori í mínígolfi"
+  meta_description: "Stigagjöf í mínígolfi einfaldlega útskýrð: hvað telst högg, hámark högga, refsihögg, par, forgjöf fyrir börn og hvað gera skal ef jafnt er."
+  lede: "Teldu hvert högg, skrifaðu niður eftir hverja holu og leggðu allt saman í lokin. Lægsta samtalan vinnur. Það er í raun allt og sumt."
+  example_title: "Stutt dæmi"
+  example_body: "Þrjár holur, þrír leikmenn. {name} fékk fæst högg og vinnur."
+  sections:
+    - title: "Hvað telst sem högg?"
+      body: "Í hvert skipti sem kylfan hittir boltann telst það eitt högg, jafnvel þótt það sé bara létt snerting. Höggið sem setur boltann ofan í holuna telur líka. Æfingasveifla sem hittir ekki boltann telst ekki."
+    - title: "Er hámark á hverri holu?"
+      body: "Venjulega, og oft er það sex högg. Ef boltinn er enn ekki kominn ofan í, taktu hann upp, skrifaðu niður hámarkið og haltu áfram. Þannig heldur röðin áfram og enginn festist á einni slæmri holu. Skiltið við fyrstu holuna sýnir yfirleitt hámark vallarins."
+    - title: "Hvað ef boltinn fer af vellinum?"
+      body: "Settu boltann aftur þar sem hann fór út og bættu við einu refsihöggi. Vatn og aðrar hindranir virka yfirleitt eins. Ef boltinn stöðvast alveg við vegg, máttu á flestum völlum færa hann frá um sem nemur lengd kylfuhaussins án refsihöggs."
+    - title: "Hver byrjar?"
+      body: "Á fyrstu holu má velja hvern sem er. Eftir það er fín hefð að sigurvegari síðustu holu byrji þá næstu. Á fjölmennum velli er einfaldlega best að halda sömu röð."
+    - title: "Hvað þýðir par?"
+      body: "Par er fjöldi högga sem góður leikmaður þarf á einni holu, venjulega tvö eða þrjú í mínígolfi. Það þarf ekki til að finna sigurvegarann. Þetta er skemmtileg leið til að sjá hvernig gengur: einu höggi færri en par er einn undir."
+    - title: "Hvernig gerum við leikinn sanngjarnan fyrir börn?"
+      body: "Gefðu yngri leikmönnum forgjöf: dragðu eitt eða tvö högg frá skori þeirra á hverri holu, en aldrei niður fyrir eitt. Komið ykkur saman um það áður en þið byrjið, þá eiga allir raunverulega möguleika á sigri."
+    - title: "Hvað ef það verður jafnt?"
+      body: "Deilið sigrinum, eða teljið hver fékk oftast holu í höggi. Ef þið viljið einn meistara, spilið síðustu holuna aftur þar til einhver vinnur hana."
+  print_link: "Prentaðu ókeypis skorkort"
+
+# Guide: /printable-scorecard/
+print:
+  title: "Prentanlegt skorkort fyrir mínígolf"
+  meta_description: "Ókeypis prentanlegt skorkort fyrir mínígolf. Veldu 9 eða 18 holur og allt að 6 leikmenn, prentaðu á eina síðu og farðu af stað. Engin skráning."
+  lede: "Veldu holur og leikmenn, prentaðu eina síðu og þá er allt tilbúið á fyrsta teig. Það er ókeypis og engin skráning."
+  holes: "Holur"
+  players: "Leikmenn"
+  button: "Prenta skorkortið"
+  course: "Völlur"
+  date: "Dagsetning"
+  names: "Skrifaðu nöfn leikmanna efst."
+  how_title: "Svona fyllirðu það út"
+  how_body: "Eftir hverja holu skrifarðu hversu mörg högg hver leikmaður tók. Leggðu saman dálkana í lokin. Lægsta samtalan vinnur. Par er valfrjálst, svo skildu það eftir autt ef völlurinn er ekki með par."
+  score_link: "Lestu allar leiðbeiningarnar um skor"
+  app_title: "Gleymdirðu blýantinum?"
+  app_body: "{app} leggur saman fyrir þig. Ýttu á plús og mínus fyrir hvern leikmann, og vinir geta fylgst með í sínum eigin símum."

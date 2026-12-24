@@ -1,0 +1,28 @@
+{%- include i18n.html -%}
+{%- assign ph_name = '{name}' -%}
+{%- assign names = t.demo.players -%}
+<p class="doc__lede">{{ t.score.lede }}</p>
+
+<h2>{{ t.score.example_title }}</h2>
+{%- comment -%} One row per player: strokes on each hole, then the total. {%- endcomment -%}
+{%- assign rows = "2,1,3,6|3,2,2,7|2,4,3,9" | split: "|" %}
+<table class="tally">
+  <thead><tr><th scope="col"><span class="visually-hidden">{{ t.print.players }}</span></th>{% for h in (1..3) %}<th scope="col"><span class="visually-hidden">{{ t.demo.hole }} </span>{{ h }}</th>{% endfor %}<th scope="col">{{ t.demo.score_total }}</th></tr></thead>
+  <tbody>
+    {%- for row in rows %}{% assign cells = row | split: "," %}
+    <tr><th scope="row">{{ names[forloop.index0] }}</th>{% for c in cells %}<td>{{ c }}</td>{% endfor %}</tr>
+    {%- endfor %}
+  </tbody>
+</table>
+<p>{{ t.score.example_body | replace: ph_name, names[0] }}</p>
+
+{% for s in t.score.sections %}
+<h2>{{ s.title }}</h2>
+<p>{{ s.body }}</p>
+{% endfor %}
+<aside class="doc__next">
+  <a class="btn btn--sun" href="{{ base }}/printable-scorecard/">{{ t.score.print_link }}</a>
+  <h2>{{ t.print.app_title }}</h2>
+  <p>{{ t.print.app_body }}</p>
+  {% include store-button.html placement='score' %}
+</aside>

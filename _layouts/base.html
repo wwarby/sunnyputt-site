@@ -52,8 +52,13 @@ layout: null
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {%- comment -%} The other alphabets' fonts would otherwise only be found once the CSS is read. {%- endcomment -%}
+  {%- assign fonts = lang.fonts | default: '' | split: ' ' -%}
+  {%- for f in fonts %}
+  <link rel="preload" href="/assets/fonts/{{ f }}.woff2" as="font" type="font/woff2" crossorigin>
+  {%- endfor %}
   <link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
-  {%- if page.key == 'home' %}{% include structured-data.html %}{% endif %}
+  {% include structured-data.html %}
 </head>
 <body class="page-{{ page.key }}">
   <a class="skip" href="#main">{{ t.nav.skip }}</a>
@@ -94,6 +99,8 @@ layout: null
       </div>
       <nav class="footer__links" aria-label="{{ t.footer.support }}">
         <a href="{{ base }}/support/">{{ t.footer.support }}</a>
+        <a href="{{ base }}/how-to-keep-score/">{{ t.score.title }}</a>
+        <a href="{{ base }}/printable-scorecard/">{{ t.print.title }}</a>
         <a href="{{ base }}/privacy/">{{ t.footer.privacy }}</a>
         <a href="{{ site.app.developer_url }}">{{ t.footer.more_by }}</a>
         {% include lang-menu.html %}
