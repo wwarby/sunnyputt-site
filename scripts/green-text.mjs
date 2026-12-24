@@ -1,7 +1,7 @@
 // William's rule: text on the light (turf) green is always black, never white or cream.
 // greenTextProblems(page) walks every visible text in the page, finds what it sits on
 // (background colour or the first colour of a gradient, up through its ancestors) and
-// reports text on a light green that isn't near-black. Used by scripts/test-play.mjs.
+// reports text on a light green that isn't near-black. Used by tests/browser/.
 export async function greenTextProblems(page) {
   return page.evaluate(() => {
     const parse = (s) => { const m = s.match(/rgba?\(([^)]+)\)/); if (!m) return null; const [r, g, b, a = 1] = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return { r, g, b, a }; };

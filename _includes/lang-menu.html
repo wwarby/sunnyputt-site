@@ -1,5 +1,6 @@
-{%- comment -%} Language picker: lists every enabled language, each linking to this page in that language. {%- endcomment -%}
+{%- comment -%} Language picker: lists every enabled language, each linking to this page in that language (from the not-found page, to that language's home page). {%- endcomment -%}
 {%- assign enabled_langs = site.data.languages | where: "enabled", true -%}
+{%- assign lang_suffix = page.path_suffix -%}{%- if page.key == '404' -%}{%- assign lang_suffix = '' -%}{%- endif -%}
 {%- if enabled_langs.size > 1 -%}
 <label class="lang {{ include.class }}">
   <span class="visually-hidden">{{ t.store.language }}</span>
@@ -8,7 +9,7 @@
   {%- comment -%} The real (native) menu lies invisibly over the pill, so the pill fits the chosen name, not the longest one. {%- endcomment %}
   <select data-lang-menu aria-label="{{ t.store.language }}">
     {%- for l in enabled_langs %}
-    <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ page.path_suffix }}" data-code="{{ l.code }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
+    <option value="{% if l.slug != '' %}/{{ l.slug }}{% endif %}/{{ lang_suffix }}" data-code="{{ l.code }}" lang="{{ l.hreflang }}"{% if l.code == page.lang %} selected{% endif %}>{{ l.name }}</option>
     {%- endfor %}
   </select>
 </label>

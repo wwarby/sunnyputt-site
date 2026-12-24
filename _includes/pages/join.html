@@ -95,10 +95,11 @@
       <section class="invite__apps" data-apps hidden>
         <h2 class="invite__apps-title">{{ t.join.app_title }}</h2>
         <p>{{ t.join.app_body }}</p>
-        <button class="invite__code" type="button" data-copy hidden aria-label="{{ t.join.copy }}">
+        <button class="invite__code" type="button" data-copy hidden>
           <span class="invite__code-label">{{ t.join.code_label }}</span>
           <b class="invite__code-value" data-code></b>
           <svg class="invite__copy-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+          <span class="visually-hidden">{{ t.join.copy }}</span>
           <span class="invite__copied" data-copied role="status"></span>
         </button>
         {% include store-button.html placement='join' %}

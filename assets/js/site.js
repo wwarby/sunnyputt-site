@@ -64,6 +64,11 @@
       try { localStorage.setItem('lang', opt.getAttribute('data-code')); } catch (e) { /* private mode */ }
       window.location.href = menu.value + window.location.search + window.location.hash;
     });
+    // Coming back with the Back button, the browser may leave the menu on the language
+    // chosen last, which could then not be chosen again: show the page's own.
+    window.addEventListener('pageshow', function () {
+      for (var i = 0; i < menu.options.length; i++) if (menu.options[i].defaultSelected) menu.selectedIndex = i;
+    });
   });
 
   if ('IntersectionObserver' in window && !reduced) {
@@ -121,9 +126,10 @@
       return { toPar: t, played: n, total: state.scores[p].reduce(function (a, s) { return a + (s == null ? 0 : Math.min(s, CAP)); }, 0) };
     }
     function standings() {
-      var lines = players.map(function (pl, i) { var r = toPar(i); r.i = i; return r; });
-      var ranked = lines.slice().sort(function (a, b) { return a.toPar - b.toPar; });
-      ranked.forEach(function (l, k) { l.pos = k > 0 && l.toPar === ranked[k - 1].toPar ? ranked[k - 1].pos : k + 1; });
+      var lines = players.map(function (pl, i) { var r = toPar(i); r.i = i; r.key = r.played ? r.toPar : Infinity; return r; });
+      // Someone with no scores yet isn't level par: they come after everyone who has played.
+      var ranked = lines.slice().sort(function (a, b) { return a.key === b.key ? a.i - b.i : a.key - b.key; });
+      ranked.forEach(function (l, k) { l.pos = k > 0 && l.key === ranked[k - 1].key ? ranked[k - 1].pos : k + 1; });
       return ranked;
     }
     // "2 under par" reads more easily than "−2".
@@ -140,6 +146,28 @@
       });
     }
 
+    // The rows are made once and kept, so the button just pressed keeps the keyboard's focus.
+    function build() {
+      list.innerHTML = '';
+      players.forEach(function (pl, i) {
+        var li = document.createElement('li');
+        li.className = 'prow';
+        li.style.setProperty('--c', pl.colour);
+        li.innerHTML =
+          '<div class="prow__who"><span class="prow__badge" aria-hidden="true"></span><div><span class="prow__name"></span><span class="prow__total"></span></div></div>' +
+          '<div class="prow__step"><button class="prow__btn" type="button" data-minus>−</button>' +
+          '<span class="prow__score" data-score></span>' +
+          '<button class="prow__btn prow__btn--plus" type="button" data-plus>+</button></div>';
+        li.querySelector('.prow__badge').textContent = pl.name.charAt(0);
+        li.querySelector('.prow__name').textContent = pl.name;
+        var minus = li.querySelector('[data-minus]'), plus = li.querySelector('[data-plus]');
+        minus.setAttribute('aria-label', fmt(text.fewer, pl.name));
+        plus.setAttribute('aria-label', fmt(text.more, pl.name));
+        minus.addEventListener('click', function () { change(i, -1); });
+        plus.addEventListener('click', function () { change(i, +1); });
+        list.appendChild(li);
+      });
+    }
     function render() {
       $('[data-hole]').textContent = state.hole + 1;
       $('[data-holes]').textContent = HOLES;
@@ -154,31 +182,14 @@
         if (h === state.hole) d.className = 'is-here';
         dots.appendChild(d);
       }
-      list.innerHTML = '';
       players.forEach(function (pl, i) {
-        var s = state.scores[i][state.hole], r = toPar(i);
-        var li = document.createElement('li');
-        li.className = 'prow';
-        li.style.setProperty('--c', pl.colour);
-        li.innerHTML =
-          '<div class="prow__who"><span class="prow__badge" aria-hidden="true"></span><div><span class="prow__name"></span><span class="prow__total"></span></div></div>' +
-          '<div class="prow__step"><button class="prow__btn" type="button" data-minus>−</button>' +
-          '<span class="prow__score" data-score></span>' +
-          '<button class="prow__btn prow__btn--plus" type="button" data-plus>+</button></div>';
-        li.querySelector('.prow__badge').textContent = pl.name.charAt(0);
-        li.querySelector('.prow__name').textContent = pl.name;
+        var s = state.scores[i][state.hole], r = toPar(i), li = list.children[i];
         stats(li.querySelector('.prow__total'), r.played ? r.total : null, r.played ? r.toPar : null);
         var sc = li.querySelector('[data-score]');
         sc.textContent = s == null ? '–' : (s >= CAP ? CAP + '+' : s);
         sc.classList.toggle('is-empty', s == null);
-        var minus = li.querySelector('[data-minus]'), plus = li.querySelector('[data-plus]');
-        minus.setAttribute('aria-label', fmt(text.fewer, pl.name));
-        plus.setAttribute('aria-label', fmt(text.more, pl.name));
-        minus.disabled = s == null;
-        plus.disabled = s != null && s >= CAP;
-        minus.addEventListener('click', function () { change(i, -1); });
-        plus.addEventListener('click', function () { change(i, +1); });
-        list.appendChild(li);
+        li.querySelector('[data-minus]').disabled = s == null;
+        li.querySelector('[data-plus]').disabled = s != null && s >= CAP;
       });
       var ranked = standings(), anyPlayed = ranked.some(function (l) { return l.played; });
       var leaders = ranked.filter(function (l) { return l.pos === 1; });
@@ -194,7 +205,7 @@
       state.scores[i][state.hole] = next;
       render();
       var el = list.children[i].querySelector('[data-score]');
-      el.classList.add('pop');
+      el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
     }
     function toast() {
       var t = $('[data-toast]');
@@ -241,12 +252,14 @@
     $('[data-again]').addEventListener('click', reset);
 
     // Swipe between holes, like the app.
-    var x0 = null;
-    root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    // Scrolling at a slant and pinching to zoom aren't swipes; right-to-left pages turn the other way.
+    var from = null;
+    root.addEventListener('touchstart', function (e) { from = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; }, { passive: true });
+    root.addEventListener('touchcancel', function () { from = null; });
     root.addEventListener('touchend', function (e) {
-      if (x0 == null || !$('[data-done]').hidden) return;
-      var dx = e.changedTouches[0].clientX - x0; x0 = null;
-      if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+      if (!from || !$('[data-done]').hidden) return;
+      var dx = e.changedTouches[0].clientX - from.x, dy = e.changedTouches[0].clientY - from.y; from = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) go((dx < 0 ? 1 : -1) * (document.dir === 'rtl' ? -1 : 1));
     });
 
     // Confetti in the six player colours.
@@ -269,6 +282,7 @@
       }
     }
 
+    build();
     reset();
   }
 
@@ -285,14 +299,17 @@
       if (message.length < 3) { show('too_short', 'error'); form.message.focus(); return; }
       if (email && !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(email)) { show('bad_email', 'error'); form.email.focus(); return; }
       send.disabled = true; show('sending');
+      // A request that hangs on a weak signal counts as failed, so the button comes back.
+      var stop = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (stop) stop.abort(); }, 20000);
       fetch(form.action, {
-        method: 'POST', headers: { 'content-type': 'application/json' },
+        method: 'POST', signal: stop ? stop.signal : undefined, headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ kind: data.get('kind'), message: message, email: email, website: data.get('website') || '', source: 'website', locale: document.documentElement.lang, page: location.pathname, device: navigator.userAgent.slice(0, 40) })
       }).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         form.reset(); show('sent', 'ok');
       }).catch(function () { show('failed', 'error'); })
-        .then(function () { send.disabled = false; });
+        .then(function () { clearTimeout(timer); send.disabled = false; });
     });
   }
 

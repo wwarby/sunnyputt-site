@@ -52,6 +52,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts
+  - tests
   - vendor
 
 defaults:
