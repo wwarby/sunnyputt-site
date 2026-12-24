@@ -37,20 +37,23 @@ async function lose(signal) { signal.lost = true; for (const w of [...signal.wir
 async function regain(signal, page) { signal.lost = false; await page.evaluate(() => window.dispatchEvent(new Event("online"))); }
 
 test.describe("the invite", () => {
-  test("says whose game it is, offers the app, and copies the code", async ({ page, relay }) => {
+  test("says whose game it is, offers the app, and copies the code", async ({ page, relay }, info) => {
     const code = await relay.host();
     await page.addInitScript(() => Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: (t) => { window.__copied = t; return Promise.resolve(); } } }));
     await page.goto(`/join/?c=${code}`);
     await expect(page.locator("[data-invite-game]")).toHaveText("Pier");
     await expect(page.locator("[data-invite-meta]")).toHaveText("9 holes · With Dad and Mum");
     await expect(page.locator("[data-start]")).toBeVisible();
+    // No Android app yet: friends there play in the browser, so the app and its code to type in stay away
+    if (info.project.name === "android") return expect(page.locator("[data-apps]")).toBeHidden();
     await expect(page.locator("[data-apps] .store-badge").first()).toBeVisible();
     await page.locator("[data-copy]").click();
     await expect(page.locator("[data-copied]")).not.toBeEmpty();
     expect(await page.evaluate(() => window.__copied)).toBe(code);
   });
 
-  test("the code still copies where the clipboard is refused or missing", async ({ site, relay }) => {
+  test("the code still copies where the clipboard is refused or missing", async ({ site, relay }, info) => {
+    test.skip(info.project.name === "android", "no app to type the code into");
     const code = await relay.host();
     for (const kind of ["refused", "missing"]) {
       const { page } = await site.open();
@@ -75,11 +78,11 @@ test.describe("the invite", () => {
     }
   });
 
-  test("without a code, or with nonsense for one, it explains what to do", async ({ page }) => {
+  test("without a code, or with nonsense for one, it explains what to do", async ({ page }, info) => {
     for (const query of ["", "?c=", "?c=nope", "?c=%3Cscript%3E"]) {
       await page.goto(`/join/${query}`);
       await expect(screen(page, "nocode")).toBeVisible();
-      await expect(page.locator("[data-apps]")).toBeVisible();
+      await expect(page.locator("[data-apps]")).toBeVisible({ visible: info.project.name !== "android" });
       await expect(page.locator("[data-copy]")).toBeHidden();
     }
   });

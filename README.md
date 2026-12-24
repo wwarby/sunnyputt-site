@@ -1,6 +1,6 @@
 # Sunny Putt website
 
-The marketing site for [Sunny Putt](https://sunnyputt.wwarby.com), the mini golf scorecard for iPhone, iPad, Apple Watch and Android. Plain Jekyll, built by GitHub Pages on every push to `main`, served at `sunnyputt.wwarby.com` (a Cloudflare CNAME to `wwarby.github.io`, DNS only).
+The marketing site for [Sunny Putt](https://sunnyputt.wwarby.com), the mini golf scorecard for iPhone, iPad and Apple Watch. Plain Jekyll, built by GitHub Pages on every push to `main`, served at `sunnyputt.wwarby.com` (a Cloudflare CNAME to `wwarby.github.io`, DNS only).
 
 ```sh
 bundle install && bundle exec jekyll serve   # http://localhost:4000

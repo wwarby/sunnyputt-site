@@ -1,9 +1,9 @@
 "meta":
   "locale": "hu_HU"
-  "title": "Minigolf-eredménykártya iPhone-ra és Androidra | {app}"
+  "title": "Minigolf-eredménykártya iPhone-ra és iPadre | {app}"
   "description": "Számolja a minigolf pontjait ceruza nélkül. Nagy, barátságos gombok, legfeljebb 6 játékos, a barátok QR-kóddal csatlakoznak, pontok az Apple Watchon."
   "og_title": "{app}: minigolf eredménylap"
-  "og_description": "Koppints a pontért, szkennelj a csatlakozáshoz, oszd meg a győztest. A legegyszerűbb minigolf-eredménykártya iPhone-ra, Androidra, iPadre és Apple Watchra."
+  "og_description": "Koppints a pontért, szkennelj a csatlakozáshoz, oszd meg a győztest. A legegyszerűbb minigolf-eredménykártya iPhone-ra, iPadre és Apple Watchra."
   "og_image_alt": "A {app} eredménykártyája egy telefonon, egy mosolygó golflabdával"
 "nav":
   "skip": "Ugrás a tartalomhoz"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Letöltés az App Store-ból"
   "play_badge_alt": "Szerezd be a Google Playen"
-  "platform": "iPhone, iPad, Apple Watch és Android"
+  "platform": "iPhone, iPad és Apple Watch"
   "language": "Nyelv"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Kalandgolf"
@@ -85,7 +85,7 @@
     "body": "Pontozzon a csuklójáról, a telefon maradjon a zsebben. A Digital Crown tekerésével vált lyukat."
   - "icon": "ipad"
     "title": "Nagy táblázat tableteken"
-    "body": "Tegyél egy iPadet vagy Androidos tabletet a pulthoz, és lásd egyszerre az összes pálya összes pontját."
+    "body": "Tegyél egy iPadet a pulthoz, és lásd egyszerre az összes pálya összes pontját."
   - "icon": "share"
     "title": "Ossza meg a győztest"
     "body": "A végén a {app} színes eredménylapot készít olyan díjakkal, mint az Ászgép és a Forró széria, a csoportos csevegésbe készen."
@@ -102,7 +102,7 @@
   "free_price": "0 Ft"
   "free_items":
   - "Csatlakozzon bármely barát játékához"
-  - "Pontozz iPhone-on, Androidon, iPaden és Apple Watchon"
+  - "Pontozz iPhone-on, iPaden és Apple Watchon, vagy bármely más telefonon a böngészőben"
   - "Őrizze meg és ossza meg az eredményeket"
   "host_title": "Saját játékok"
   "host_price": "Egyszer {price}"
@@ -117,7 +117,7 @@
   - "q": "Ingyenes a {app}?"
     "a": "A {app} letöltése és egy barát játékához csatlakozás ingyenes. Saját játékok indításához egyetlen {price} összegű vásárlás kell, egyszer, előfizetés és reklám nélkül."
   - "q": "A barátaimnak le kell tölteniük valamit?"
-    "a": "Nem. A telefon kamerájával beszkennelik a kódodat. iPhone-on a {app} azonnal megnyílik App Clipként, Androidon pedig egy eredménykártya nyílik meg a böngészőben. Egyik esetben sem kell semmit telepíteni. Ha kérik az appot, ingyenes."
+    "a": "Nem. A telefon kamerájával beszkennelik a kódodat. iPhone-on a {app} azonnal megnyílik App Clipként, Androidon pedig egy eredménykártya nyílik meg a böngészőben. Egyik esetben sem kell semmit telepíteni. Ha kérik az appot az iPhone-jukra, ingyenes."
   - "q": "Játszhatnak együtt iPhone-os és androidos játékosok?"
     "a": "Igen. Mindenki ugyanazt az eredménykártyát látja élőben, bármilyen telefonja van, és bárki csatlakozhat, akinek van telefonja és böngészője."
   - "q": "Együtt kell maradnunk?"
@@ -131,7 +131,7 @@
   - "q": "Hogyan működik a hendikep?"
     "a": "Adjon egy játékosnak bónuszütéseket, és minden lyuknál levonódnak a pontjából, de soha nem megy 1 alá. Igazságos mód, hogy a kicsik legyőzhessék a nagyokat."
   - "q": "Másik eszközön vettem meg. Hogyan kapom vissza?"
-    "a": "Nyisd meg a {app} alkalmazást, menj a Beállításokba, és koppints a Vásárlás visszaállítására. Ingyenes minden eszközön ugyanazzal az Apple-fiókkal vagy Google-fiókkal, iPhone-on pedig a családnak is a Családi megosztással."
+    "a": "Nyisd meg a {app} alkalmazást, menj a Beállításokba, és koppints a Vásárlás visszaállítására. Ingyenes minden eszközön ugyanazzal az Apple-fiókkal, valamint a családnak is a Családi megosztással."
 "cta":
   "title": "A következő kör a miénk"
   "body": "Töltse le a {app}ot, mielőtt a pályára ér. Egy játék elindítása tíz másodperc."
@@ -140,7 +140,7 @@
   "support": "Súgó és visszajelzés"
   "more_by": "További alkalmazások: {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Az Apple, az Apple logó, az iPhone, az iPad és az Apple Watch az Apple Inc. védjegyei. Az App Store az Apple Inc. szolgáltatási védjegye. A Google Play és a Google Play logó a Google LLC védjegyei."
+  "trademark": "Az Apple, az Apple logó, az iPhone, az iPad és az Apple Watch az Apple Inc. védjegyei. Az App Store az Apple Inc. szolgáltatási védjegye. Az Android a Google LLC védjegye."
 "support":
   "title": "Súgó és visszajelzés"
   "meta_description": "Kérjen segítséget a {app}hoz, javasoljon fejlesztést vagy jelentsen hibát. Minden üzenetet elolvasunk."
@@ -163,7 +163,7 @@
   "in_app_title": "Az alkalmazásból"
   "in_app_body": "A {app}ban koppintson a Beállítások, majd a Súgó és visszajelzés pontra. Az alkalmazás verziója automatikusan bekerül, így gyorsabban javíthatjuk a hibákat."
   "restore_title": "Vásárlás visszaállítása"
-  "restore_body": "Az új telefonon nyisd meg a {app} alkalmazást, menj a Beállításokba, és koppints a Vásárlás visszaállítására. Ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy Google-fiókkal vagy bejelentkezve, amellyel vásároltál."
+  "restore_body": "Az új telefonon nyisd meg a {app} alkalmazást, menj a Beállításokba, és koppints a Vásárlás visszaállítására. Ellenőrizd, hogy ugyanazzal az Apple-fiókkal vagy bejelentkezve, amellyel vásároltál."
   "join_title": "Csatlakozás egy játékhoz"
   "join_body": "Kérje meg a szervezőt, hogy koppintson a Meghívás gombra, majd irányítsa a kamerát a QR-kódra, írja be a 6 karakteres kódot a Csatlakozás egy barát játékához részben, vagy nyissa meg a {app}ot a közelben, és várja meg, amíg a játék megjelenik."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Az ön által küldött üzenetek</h2>
     <p>Ha az alkalmazásból vagy erről az oldalról ír nekünk, megkapjuk az üzenetét, a megadott e-mail címet, az alkalmazás verzióját és az eszköz típusát. Csak a válaszadásra használjuk őket.</p>
     <h2>Vásárlások</h2>
-    <p>A vásárlásokat az Apple vagy a Google kezeli. A fizetési adataidat soha nem látjuk.</p>
+    <p>A vásárlásokat az Apple kezeli. A fizetési adataidat soha nem látjuk.</p>
     <h2>Gyerekek</h2>
     <p>A {app} minden korosztálynak megfelelő, és nem gyűjt személyes adatokat gyerekektől.</p>
 "join":

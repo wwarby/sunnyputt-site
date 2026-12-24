@@ -1,9 +1,9 @@
 "meta":
   "locale": "pt_BR"
-  "title": "Placar de minigolfe para iPhone e Android | {app}"
+  "title": "Placar de minigolfe para iPhone e iPad | {app}"
   "description": "Marque os pontos do minigolfe sem lápis, com botões grandes, até 6 jogadores, amigos que entram escaneando um código e pontuação no Apple Watch."
   "og_title": "{app}: o placar de minigolfe"
-  "og_description": "Toque para marcar, escaneie para entrar, compartilhe o vencedor. O placar de minigolfe mais simples para iPhone, Android, iPad e Apple Watch."
+  "og_description": "Toque para marcar, escaneie para entrar, compartilhe o vencedor. O placar de minigolfe mais simples para iPhone, iPad e Apple Watch."
   "og_image_alt": "O placar do {app} em um celular, com uma bola de golfe sorridente"
 "nav":
   "skip": "Pular para o conteúdo"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Baixar na App Store"
   "play_badge_alt": "Disponível no Google Play"
-  "platform": "iPhone, iPad, Apple Watch e Android"
+  "platform": "iPhone, iPad e Apple Watch"
   "language": "Idioma"
 "hero":
   "eyebrow": "Minigolfe · Crazy golf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Marque pelo pulso e deixe o celular no bolso. Gire a Digital Crown para trocar de buraco."
   - "icon": "ipad"
     "title": "Tabela grande em tablets"
-    "body": "Deixe um iPad ou tablet Android no balcão e veja todos os pontos de todos os buracos de uma vez."
+    "body": "Deixe um iPad no balcão e veja todos os pontos de todos os buracos de uma vez."
   - "icon": "share"
     "title": "Compartilhe o vencedor"
     "body": "No fim, o {app} cria um placar colorido com prêmios como Máquina de Aces e Sequência Quente, pronto para o grupo."
@@ -102,7 +102,7 @@
   "free_price": "R$ 0"
   "free_items":
   - "Entre na partida de qualquer amigo"
-  - "Marque no iPhone, Android, iPad e Apple Watch"
+  - "Marque no iPhone, iPad e Apple Watch, ou no navegador de qualquer outro celular"
   - "Guarde e compartilhe seus resultados"
   "host_title": "Crie suas próprias partidas"
   "host_price": "{price} uma vez"
@@ -117,7 +117,7 @@
   - "q": "O {app} é grátis?"
     "a": "Baixar o {app} e entrar na partida de um amigo é grátis. Para criar suas próprias partidas, há uma única compra de {price}, uma vez, sem assinatura e sem anúncios."
   - "q": "Meus amigos precisam baixar alguma coisa?"
-    "a": "Não. Eles escaneiam seu código com a câmera do celular. No iPhone o {app} abre na hora como App Clip, e no Android um placar abre no navegador. Nos dois casos não há nada para instalar. Se quiserem o app, ele é grátis."
+    "a": "Não. Eles escaneiam seu código com a câmera do celular. No iPhone o {app} abre na hora como App Clip, e no Android um placar abre no navegador. Nos dois casos não há nada para instalar. Se quiserem o app no iPhone deles, ele é grátis."
   - "q": "Jogadores de iPhone e Android podem jogar juntos?"
     "a": "Sim. Todos veem o mesmo placar ao vivo, seja qual for o celular, e qualquer pessoa com celular e navegador pode entrar."
   - "q": "A gente precisa ficar perto?"
@@ -131,7 +131,7 @@
   - "q": "Como funciona o handicap?"
     "a": "Dê tacadas bônus a um jogador e elas saem da pontuação dele em cada buraco, nunca abaixo de 1. Um jeito justo de os pequenos vencerem os grandes."
   - "q": "Comprei em outro aparelho. Como recupero?"
-    "a": "Abra o {app}, vá em Ajustes e toque em Restaurar compra. É grátis em todos os aparelhos com a mesma Conta Apple ou Conta do Google, e no iPhone para a família com o Compartilhamento Familiar."
+    "a": "Abra o {app}, vá em Ajustes e toque em Restaurar compra. É grátis em todos os aparelhos com a mesma Conta Apple, e para a família com o Compartilhamento Familiar."
 "cta":
   "title": "A próxima rodada é por nossa conta"
   "body": "Baixe o {app} antes de chegar ao campo. Começar uma partida leva dez segundos."
@@ -140,7 +140,7 @@
   "support": "Ajuda e sugestões"
   "more_by": "Mais apps de {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, o logotipo da Apple, iPhone, iPad e Apple Watch são marcas comerciais da Apple Inc. App Store é uma marca de serviço da Apple Inc. Google Play e o logotipo do Google Play são marcas registradas da Google LLC."
+  "trademark": "Apple, o logotipo da Apple, iPhone, iPad e Apple Watch são marcas comerciais da Apple Inc. App Store é uma marca de serviço da Apple Inc. Android é uma marca registrada da Google LLC."
 "support":
   "title": "Ajuda e sugestões"
   "meta_description": "Tenha ajuda com o {app}, sugira uma melhoria ou relate um problema. Lemos todas as mensagens."
@@ -163,7 +163,7 @@
   "in_app_title": "Pelo app"
   "in_app_body": "No {app}, toque em Ajustes e depois em Ajuda e sugestões. A versão do app vai junto, o que nos ajuda a corrigir problemas mais rápido."
   "restore_title": "Restaurar a compra"
-  "restore_body": "No celular novo, abra o {app}, vá em Ajustes e toque em Restaurar compra. Confira se você entrou com a mesma Conta Apple ou Conta do Google usada na compra."
+  "restore_body": "No celular novo, abra o {app}, vá em Ajustes e toque em Restaurar compra. Confira se você entrou com a mesma Conta Apple usada na compra."
   "join_title": "Entrar numa partida"
   "join_body": "Peça para quem organiza tocar em Convidar e aponte a câmera para o QR code, digite o código de 6 caracteres em Entrar na partida de um amigo, ou abra o {app} por perto e espere a partida aparecer."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Mensagens que você envia</h2>
     <p>Se você escrever pelo app ou por este site, recebemos sua mensagem, o e-mail informado, a versão do app e o tipo de aparelho. Usamos só para responder você.</p>
     <h2>Compras</h2>
-    <p>As compras são feitas pela Apple ou pelo Google. Nunca vemos seus dados de pagamento.</p>
+    <p>As compras são feitas pela Apple. Nunca vemos seus dados de pagamento.</p>
     <h2>Crianças</h2>
     <p>O {app} é adequado para todas as idades e não coleta dados pessoais de crianças.</p>
 "join":

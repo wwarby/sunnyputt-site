@@ -9,7 +9,7 @@
   "description": {{ t.meta.description | jsonify }},
   "applicationCategory": "SportsApplication",
   "applicationSubCategory": "Mini golf scorecard",
-  "operatingSystem": "iOS 17.0 or later, watchOS 10.0 or later, Android 8.0 or later",
+  "operatingSystem": "iOS 17.0 or later, watchOS 10.0 or later{% if site.store.play_url %}, Android 8.0 or later{% endif %}",
   "url": "{{ site.url }}{{ base }}/",
   "image": "{{ site.url }}/assets/img/og.png",
   "inLanguage": {{ enabled_langs | jsonify }},

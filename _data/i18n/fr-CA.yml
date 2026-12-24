@@ -1,9 +1,9 @@
 "meta":
   "locale": "fr_CA"
-  "title": "Carte de pointage mini-golf : iPhone et Android | {app}"
+  "title": "Carte de pointage mini-golf : iPhone et iPad | {app}"
   "description": "Comptez les points au mini-golf sans crayon. Gros boutons, jusqu'à 6 joueurs, les amis rejoignent en scannant un code, pointage sur Apple Watch."
   "og_title": "{app} : la carte de score de mini-putt"
-  "og_description": "Touchez pour marquer, scannez pour vous joindre, partagez le gagnant. La carte de pointage de mini-golf la plus simple pour iPhone, Android, iPad et Apple Watch."
+  "og_description": "Touchez pour marquer, scannez pour vous joindre, partagez le gagnant. La carte de pointage de mini-golf la plus simple pour iPhone, iPad et Apple Watch."
   "og_image_alt": "La carte de pointage {app} sur un téléphone, avec une balle de golf souriante"
 "nav":
   "skip": "Aller au contenu"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Télécharger dans l'App Store"
   "play_badge_alt": "Disponible sur Google Play"
-  "platform": "iPhone, iPad, Apple Watch et Android"
+  "platform": "iPhone, iPad et Apple Watch"
   "language": "Langue"
 "hero":
   "eyebrow": "Mini-putt · Crazy golf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Marquez depuis votre poignet et gardez le cellulaire dans la poche. Tournez la Digital Crown pour changer de trou."
   - "icon": "ipad"
     "title": "Grand tableau sur tablette"
-    "body": "Posez un iPad ou une tablette Android à l'accueil et voyez tous les scores de tous les trous d'un coup."
+    "body": "Posez un iPad à l'accueil et voyez tous les scores de tous les trous d'un coup."
   - "icon": "share"
     "title": "Partagez le gagnant"
     "body": "À la fin, {app} crée une carte de score colorée avec des récompenses comme Machine à As et Série en Feu, prête pour le groupe."
@@ -102,7 +102,7 @@
   "free_price": "0 $"
   "free_items":
   - "Rejoindre la partie de n'importe quel ami"
-  - "Comptez sur iPhone, Android, iPad et Apple Watch"
+  - "Comptez sur iPhone, iPad et Apple Watch, ou dans le navigateur sur n'importe quel autre téléphone"
   - "Garder et partager vos résultats"
   "host_title": "Lancez vos propres parties"
   "host_price": "{price} une fois"
@@ -117,7 +117,7 @@
   - "q": "{app} est-il gratuit?"
     "a": "Télécharger {app} et rejoindre la partie d'un ami est gratuit. Pour lancer vos propres parties, il y a un seul achat de {price}, une fois, sans abonnement ni pub."
   - "q": "Mes amis doivent-ils télécharger quelque chose?"
-    "a": "Non. Ils scannent votre code avec la caméra de leur téléphone. Sur iPhone, {app} s'ouvre aussitôt en App Clip, et sur Android une carte de pointage s'ouvre dans le navigateur. Rien à installer dans les deux cas. S'ils veulent l'app, elle est gratuite."
+    "a": "Non. Ils scannent votre code avec la caméra de leur téléphone. Sur iPhone, {app} s'ouvre aussitôt en App Clip, et sur Android une carte de pointage s'ouvre dans le navigateur. Rien à installer dans les deux cas. S'ils veulent l'app sur leur iPhone, elle est gratuite."
   - "q": "Les joueurs iPhone et Android peuvent-ils jouer ensemble ?"
     "a": "Oui. Tout le monde voit la même carte en direct, quel que soit son téléphone, et toute personne avec un téléphone et un navigateur peut rejoindre."
   - "q": "Faut-il rester les uns près des autres?"
@@ -131,7 +131,7 @@
   - "q": "Comment marchent les handicaps?"
     "a": "Donnez des coups bonus à un joueur et ils sont retirés de son score à chaque trou, sans jamais descendre sous 1. Une façon juste de laisser les petits battre les grands."
   - "q": "J'ai acheté sur un autre appareil. Comment le récupérer?"
-    "a": "Ouvrez {app}, allez dans Réglages et touchez Restaurer l'achat. C'est gratuit sur tous les appareils avec le même compte Apple ou Google, et sur iPhone pour votre famille avec le Partage familial."
+    "a": "Ouvrez {app}, allez dans Réglages et touchez Restaurer l'achat. C'est gratuit sur tous les appareils avec le même compte Apple, et pour votre famille avec le Partage familial."
 "cta":
   "title": "La prochaine partie est pour nous"
   "body": "Téléchargez {app} avant d'arriver au parcours. Il faut dix secondes pour lancer une partie."
@@ -140,7 +140,7 @@
   "support": "Aide et suggestions"
   "more_by": "Plus d'apps de {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, le logo Apple, iPhone, iPad et Apple Watch sont des marques d'Apple Inc. App Store est une marque de service d'Apple Inc. Google Play et le logo Google Play sont des marques de Google LLC."
+  "trademark": "Apple, le logo Apple, iPhone, iPad et Apple Watch sont des marques d'Apple Inc. App Store est une marque de service d'Apple Inc. Android est une marque de Google LLC."
 "support":
   "title": "Aide et suggestions"
   "meta_description": "Obtenez de l'aide pour {app}, proposez une amélioration ou signalez un problème. Nous lisons chaque message."
@@ -163,7 +163,7 @@
   "in_app_title": "Depuis l'app"
   "in_app_body": "Dans {app}, touchez Réglages, puis Aide et suggestions. La version de l'app est ajoutée pour vous, ce qui nous aide à corriger plus vite."
   "restore_title": "Restaurer votre achat"
-  "restore_body": "Sur le nouveau téléphone, ouvrez {app}, allez dans Réglages et touchez Restaurer l'achat. Vérifiez que vous êtes connecté avec le même compte Apple ou Google que lors de l'achat."
+  "restore_body": "Sur le nouveau téléphone, ouvrez {app}, allez dans Réglages et touchez Restaurer l'achat. Vérifiez que vous êtes connecté avec le même compte Apple que lors de l'achat."
   "join_title": "Rejoindre une partie"
   "join_body": "Demandez à l'organisateur de toucher Inviter, puis visez le QR code avec l'appareil photo, tapez le code à 6 caractères sous Rejoindre la partie d'un ami, ou ouvrez simplement {app} à proximité et attendez que la partie apparaisse."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Les messages que vous nous envoyez</h2>
     <p>Si vous nous écrivez depuis l'app ou ce site, nous recevons votre message, l'adresse courriel que vous indiquez, ainsi que la version de l'app et le type d'appareil. Nous les utilisons uniquement pour vous répondre.</p>
     <h2>Achats</h2>
-    <p>Les achats sont gérés par Apple ou Google. Nous ne voyons jamais vos informations de paiement.</p>
+    <p>Les achats sont gérés par Apple. Nous ne voyons jamais vos informations de paiement.</p>
     <h2>Enfants</h2>
     <p>{app} convient à tous les âges et ne collecte aucune donnée personnelle sur les enfants.</p>
 "join":

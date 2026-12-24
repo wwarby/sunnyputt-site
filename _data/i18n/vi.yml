@@ -1,9 +1,9 @@
 meta:
   locale: vi_VN
-  title: "Bảng điểm golf mini cho iPhone và Android | {app}"
+  title: "Bảng điểm golf mini cho iPhone và iPad | {app}"
   description: "Ghi điểm golf mini không cần bút chì. Nút to dễ bấm, tối đa 6 người chơi, bạn bè quét mã để tham gia, điểm hiển thị trên Apple Watch."
   og_title: "{app}: bảng điểm golf mini"
-  og_description: "Chạm để ghi điểm, quét để tham gia, chia sẻ người thắng. Bảng điểm golf mini đơn giản nhất cho iPhone, Android, iPad và Apple Watch."
+  og_description: "Chạm để ghi điểm, quét để tham gia, chia sẻ người thắng. Bảng điểm golf mini đơn giản nhất cho iPhone, iPad và Apple Watch."
   og_image_alt: "Bảng điểm {app} trên điện thoại, cùng một quả bóng golf đang cười"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Tải về trên App Store"
   play_badge_alt: "Tải nội dung trên Google Play"
-  platform: "iPhone, iPad, Apple Watch và Android"
+  platform: "iPhone, iPad và Apple Watch"
   language: "Ngôn ngữ"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Ghi điểm từ cổ tay và để điện thoại trong túi. Xoay Digital Crown để đổi lỗ."
     - icon: ipad
       title: "Bảng lớn trên máy tính bảng"
-      body: "Đặt iPad hoặc máy tính bảng Android ở quầy và xem mọi điểm của mọi lỗ cùng lúc."
+      body: "Đặt iPad ở quầy và xem mọi điểm của mọi lỗ cùng lúc."
     - icon: share
       title: "Chia sẻ người thắng"
       body: "Chơi xong, {app} tạo một ảnh bảng điểm rực rỡ, với giải thưởng như Ace Machine và Hot Streak, sẵn sàng cho nhóm chat."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Tham gia trận của bất kỳ người bạn nào"
-    - "Ghi điểm trên iPhone, Android, iPad và Apple Watch"
+    - "Ghi điểm trên iPhone, iPad và Apple Watch, hoặc trong trình duyệt trên bất kỳ điện thoại nào khác"
     - "Lưu và chia sẻ kết quả"
   host_title: "Tự tổ chức trận đấu"
   host_price: "{price} một lần"
@@ -122,7 +122,7 @@ faq:
     - q: "{app} có miễn phí không?"
       a: "Tải {app} và tham gia trận của bạn bè là miễn phí. Để tự bắt đầu trận đấu, có một lần mua {price}, chỉ một lần, không thuê bao và không quảng cáo."
     - q: "Bạn bè tôi có cần tải gì không?"
-      a: "Không. Họ quét mã của bạn bằng camera điện thoại. Trên iPhone {app} mở ngay dưới dạng App Clip, còn trên Android một bảng điểm mở trong trình duyệt. Dù cách nào cũng không cần cài đặt. Nếu muốn ứng dụng, nó miễn phí."
+      a: "Không. Họ quét mã của bạn bằng camera điện thoại. Trên iPhone {app} mở ngay dưới dạng App Clip, còn trên Android một bảng điểm mở trong trình duyệt. Dù cách nào cũng không cần cài đặt. Nếu muốn ứng dụng trên iPhone của họ, nó miễn phí."
     - q: "Người dùng iPhone và Android có chơi chung được không?"
       a: "Được. Mọi người thấy cùng một bảng điểm trực tiếp, dù dùng điện thoại nào, và ai có điện thoại và trình duyệt đều tham gia được."
     - q: "Chúng tôi có phải ở gần nhau không?"
@@ -136,7 +136,7 @@ faq:
     - q: "Điểm chấp hoạt động thế nào?"
       a: "Cho một người chơi gậy thưởng và chừng ấy gậy được trừ khỏi điểm của họ ở mỗi lỗ, nhưng không bao giờ dưới 1. Một cách công bằng để các bé thắng người lớn."
     - q: "Tôi đã mua trên thiết bị khác. Làm sao lấy lại?"
-      a: "Mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Miễn phí trên mọi thiết bị dùng cùng Tài khoản Apple hoặc Tài khoản Google, và trên iPhone cho gia đình qua Chia sẻ trong gia đình."
+      a: "Mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Miễn phí trên mọi thiết bị dùng cùng Tài khoản Apple, và cho gia đình qua Chia sẻ trong gia đình."
 
 cta:
   title: "Vòng chơi tới để chúng tôi lo"
@@ -147,7 +147,7 @@ footer:
   support: "Trợ giúp và góp ý"
   more_by: "Ứng dụng khác của {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, logo Apple, iPhone, iPad và Apple Watch là nhãn hiệu của Apple Inc. App Store là nhãn hiệu dịch vụ của Apple Inc. Google Play và logo Google Play là nhãn hiệu của Google LLC."
+  trademark: "Apple, logo Apple, iPhone, iPad và Apple Watch là nhãn hiệu của Apple Inc. App Store là nhãn hiệu dịch vụ của Apple Inc. Android là nhãn hiệu của Google LLC."
 
 support:
   title: "Trợ giúp và góp ý"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Từ ứng dụng"
   in_app_body: "Trong {app}, chạm Cài đặt, rồi Trợ giúp và góp ý. Phiên bản ứng dụng được tự động thêm vào, giúp chúng tôi sửa lỗi nhanh hơn."
   restore_title: "Khôi phục giao dịch mua"
-  restore_body: "Trên điện thoại mới, mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Đảm bảo bạn đã đăng nhập cùng Tài khoản Apple hoặc Tài khoản Google đã dùng để mua."
+  restore_body: "Trên điện thoại mới, mở {app}, vào Cài đặt và chạm Khôi phục giao dịch mua. Đảm bảo bạn đã đăng nhập cùng Tài khoản Apple đã dùng để mua."
   join_title: "Tham gia một trận"
   join_body: "Nhờ chủ trận chạm Mời, rồi hướng camera vào mã QR, nhập mã 6 chữ cái ở Tham gia trận của bạn bè, hoặc chỉ cần mở {app} ở gần và chờ trận của họ xuất hiện."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Tin nhắn bạn gửi cho chúng tôi</h2>
     <p>Nếu bạn liên hệ từ ứng dụng hoặc trang web này, chúng tôi nhận tin nhắn, địa chỉ email bạn cung cấp, phiên bản ứng dụng và loại thiết bị. Chúng tôi chỉ dùng chúng để trả lời bạn.</p>
     <h2>Mua hàng</h2>
-    <p>Giao dịch mua do Apple hoặc Google xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn.</p>
+    <p>Giao dịch mua do Apple xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn.</p>
     <h2>Trẻ em</h2>
     <p>{app} phù hợp với mọi lứa tuổi và không thu thập thông tin cá nhân nào từ trẻ em.</p>
 

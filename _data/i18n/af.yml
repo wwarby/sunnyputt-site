@@ -1,9 +1,9 @@
 meta:
   locale: af_ZA
-  title: "Mini-gholf-telkaart: app vir iPhone en Android | {app}"
+  title: "Mini-gholf-telkaart: app vir iPhone en iPad | {app}"
   description: "Hou telling by mini-gholf en crazy golf sonder die potlood. Groot knoppies, tot 6 spelers, vriende sluit aan met 'n kode en tellings op Apple Watch."
   og_title: "{app}: die mini-gholf-telkaart"
-  og_description: "Tik om te tel, skandeer om aan te sluit, deel die wenner. Die eenvoudigste mini-gholf-telkaart vir iPhone, Android, iPad en Apple Watch."
+  og_description: "Tik om te tel, skandeer om aan te sluit, deel die wenner. Die eenvoudigste mini-gholf-telkaart vir iPhone, iPad en Apple Watch."
   og_image_alt: "Die {app}-telkaart op 'n foon, met 'n glimlaggende gholfbal"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Laai af in die App Store"
   play_badge_alt: "Kry dit op Google Play"
-  platform: "iPhone, iPad, Apple Watch en Android"
+  platform: "iPhone, iPad en Apple Watch"
   language: "Taal"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Hou telling van jou pols af en los jou foon in jou sak. Draai die Digital Crown om putjies te verander."
     - icon: ipad
       title: "Groot tabel op tablette"
-      body: "Sit 'n iPad of Android-tablet by die klubhuis neer en sien elke telling vir elke putjie gelyk."
+      body: "Sit 'n iPad by die klubhuis neer en sien elke telling vir elke putjie gelyk."
     - icon: share
       title: "Deel die wenner"
       body: "Klaar, en {app} maak 'n helder telkaartprent, met toekennings soos Ace Machine en Hot Streak, gereed vir die groepklets."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Sluit by enige vriend se spel aan"
-    - "Tel op iPhone, Android, iPad en Apple Watch"
+    - "Tel op iPhone, iPad en Apple Watch, of in die blaaier op enige ander foon"
     - "Hou en deel jou uitslae"
   host_title: "Begin jou eie spelle"
   host_price: "{price} een keer"
@@ -122,7 +122,7 @@ faq:
     - q: "Is {app} gratis?"
       a: "Om {app} af te laai en by 'n vriend se spel aan te sluit is gratis. Om jou eie spelle te begin, is daar 'n enkele aankoop van {price}, een keer, sonder intekening en sonder advertensies."
     - q: "Moet my vriende iets aflaai?"
-      a: "Nee. Hulle skandeer jou kode met hul foonkamera. Op iPhone maak {app} dadelik oop as 'n App Clip, en op Android maak 'n telkaart in die blaaier oop. Niks om te installeer nie. As hulle die app wil hê, is dit gratis."
+      a: "Nee. Hulle skandeer jou kode met hul foonkamera. Op iPhone maak {app} dadelik oop as 'n App Clip, en op Android maak 'n telkaart in die blaaier oop. Niks om te installeer nie. As hulle die app op hul iPhone wil hê, is dit gratis."
     - q: "Kan iPhone- en Android-spelers saam speel?"
       a: "Ja. Almal sien dieselfde telkaart regstreeks, watter foon hulle ook al het, en enigiemand met 'n foon en 'n blaaier kan aansluit."
     - q: "Moet ons naby mekaar bly?"
@@ -136,7 +136,7 @@ faq:
     - q: "Hoe werk voorgee?"
       a: "Gee 'n speler bonushoue en soveel word op elke putjie van hul telling afgetrek, maar nooit onder 1 nie. Dis 'n regverdige manier vir kleintjies om die grootmense te klop."
     - q: "Ek het dit op 'n ander toestel gekoop. Hoe kry ek dit terug?"
-      a: "Maak {app} oop, gaan na Instellings en tik Herstel aankoop. Dis gratis op elke toestel met dieselfde Apple-rekening of Google-rekening, en op iPhone vir jou gesin met Gesinsdeling."
+      a: "Maak {app} oop, gaan na Instellings en tik Herstel aankoop. Dis gratis op elke toestel met dieselfde Apple-rekening, en vir jou gesin met Gesinsdeling."
 
 cta:
   title: "Jou volgende rondte is op ons"
@@ -147,7 +147,7 @@ footer:
   support: "Hulp en terugvoer"
   more_by: "Meer apps deur {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, die Apple-logo, iPhone, iPad en Apple Watch is handelsmerke van Apple Inc. App Store is 'n diensmerk van Apple Inc. Google Play en die Google Play-logo is handelsmerke van Google LLC."
+  trademark: "Apple, die Apple-logo, iPhone, iPad en Apple Watch is handelsmerke van Apple Inc. App Store is 'n diensmerk van Apple Inc. Android is 'n handelsmerk van Google LLC."
 
 support:
   title: "Hulp en terugvoer"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Uit die app"
   in_app_body: "Tik in {app} op Instellings, dan Hulp en terugvoer. Jou app-weergawe word bygevoeg, wat ons help om probleme vinniger reg te maak."
   restore_title: "Herstel jou aankoop"
-  restore_body: "Maak {app} op 'n nuwe foon oop, gaan na Instellings en tik Herstel aankoop. Maak seker jy is aangemeld met dieselfde Apple-rekening of Google-rekening waarmee jy dit gekoop het."
+  restore_body: "Maak {app} op 'n nuwe foon oop, gaan na Instellings en tik Herstel aankoop. Maak seker jy is aangemeld met dieselfde Apple-rekening waarmee jy dit gekoop het."
   join_title: "By 'n spel aansluit"
   join_body: "Vra die gasheer om Nooi uit te tik, rig dan jou kamera op die QR-kode, tik die kode van 6 letters by Sluit by 'n vriend se spel aan, of maak net {app} naby oop en wag dat hul spel verskyn."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Boodskappe wat jy vir ons stuur</h2>
     <p>As jy ons uit die app of hierdie webwerf kontak, ontvang ons jou boodskap, die e-posadres wat jy gee, en jou app-weergawe en toesteltipe. Ons gebruik dit net om jou te antwoord.</p>
     <h2>Aankope</h2>
-    <p>Aankope word deur Apple of Google hanteer. Ons sien nooit jou betaalbesonderhede nie.</p>
+    <p>Aankope word deur Apple hanteer. Ons sien nooit jou betaalbesonderhede nie.</p>
     <h2>Kinders</h2>
     <p>{app} is geskik vir alle ouderdomme en samel geen persoonlike inligting van kinders in nie.</p>
 

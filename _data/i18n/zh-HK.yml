@@ -1,9 +1,9 @@
 "meta":
   "locale": "zh_HK"
-  "title": "迷你高爾夫記分卡 App（iPhone 及 Android） | {app}"
+  "title": "迷你高爾夫記分卡 App（iPhone 及 iPad） | {app}"
   "description": "打迷你高爾夫不用紙筆記分。大按鈕易用，最多 6 位玩家，朋友掃碼即可加入，Apple Watch 上也能查看分數。"
   "og_title": "{app}：迷你高爾夫記分卡"
-  "og_description": "輕點記分，掃碼加入，分享贏家。最簡單的迷你高爾夫計分卡，支援 iPhone、Android、iPad 和 Apple Watch。"
+  "og_description": "輕點記分，掃碼加入，分享贏家。最簡單的迷你高爾夫計分卡，支援 iPhone、iPad 和 Apple Watch。"
   "og_image_alt": "手機上的 {app} 計分卡，旁邊是一顆微笑的高爾夫球"
 "nav":
   "skip": "跳到內容"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "在 App Store 下載"
   "play_badge_alt": "立即前往 Google Play 下載"
-  "platform": "iPhone、iPad、Apple Watch 和 Android"
+  "platform": "iPhone、iPad 和 Apple Watch"
   "language": "語言"
 "hero":
   "eyebrow": "迷你高爾夫 · 瘋狂高爾夫 · 推杆高爾夫"
@@ -85,7 +85,7 @@
     "body": "手機放口袋，在手腕上記分。轉動數碼錶冠切換球洞。"
   - "icon": "ipad"
     "title": "平板上的大表格"
-    "body": "把 iPad 或 Android 平板放在櫃枱，一眼看到所有球洞的所有分數。"
+    "body": "把 iPad 放在櫃枱，一眼看到所有球洞的所有分數。"
   - "icon": "share"
     "title": "分享冠軍"
     "body": "結束後 {app} 會生成一張多彩記分卡，附帶「一杆王」「手感火熱」等獎項，直接發到羣裏。"
@@ -102,7 +102,7 @@
   "free_price": "HK$0"
   "free_items":
   - "加入任何朋友的比賽"
-  - "在 iPhone、Android、iPad 和 Apple Watch 上記分"
+  - "在 iPhone、iPad 和 Apple Watch 上記分，其他手機可在瀏覽器裡記分"
   - "保存並分享成績"
   "host_title": "自己開局"
   "host_price": "一次性 {price}"
@@ -117,7 +117,7 @@
   - "q": "{app} 免費嗎？"
     "a": "下載 {app} 和加入朋友的比賽都是免費的。想自己開局，只需一次性購買 {price}，沒有訂閲，沒有廣告。"
   - "q": "朋友需要下載什麼嗎？"
-    "a": "不需要。他們用手機相機掃描你的條碼。在 iPhone 上 {app} 會以 App Clip 立即開啟，在 Android 上會在瀏覽器裡開啟計分卡。兩種方式都無需安裝。如果他們想要 App，也是免費的。"
+    "a": "不需要。他們用手機相機掃描你的條碼。在 iPhone 上 {app} 會以 App Clip 立即開啟，在 Android 上會在瀏覽器裡開啟計分卡。兩種方式都無需安裝。如果他們想在 iPhone 上使用 App，也是免費的。"
   - "q": "iPhone 和 Android 玩家可以一起玩嗎？"
     "a": "可以。無論用什麼手機，大家都能即時看到同一張計分卡，只要有手機和瀏覽器就能加入。"
   - "q": "我們需要待在一起嗎？"
@@ -131,7 +131,7 @@
   - "q": "讓杆怎麼算？"
     "a": "給某位球員設置讓杆後，每洞都會從他的成績中減去相應杆數，但最低為 1。讓小朋友也能公平地贏大人。"
   - "q": "我在另一台設備上買過，怎麼恢復？"
-    "a": "打開 {app}，進入設定，點一下「恢復購買」。在使用同一 Apple 帳戶或 Google 帳戶的所有裝置上免費，在 iPhone 上還可透過家人共享給家人使用。"
+    "a": "打開 {app}，進入設定，點一下「恢復購買」。在使用同一 Apple 帳戶的所有裝置上免費，還可透過家人共享給家人使用。"
 "cta":
   "title": "下一局我們請"
   "body": "到球場前先下載 {app}，十秒就能開局。"
@@ -140,7 +140,7 @@
   "support": "幫助與反饋"
   "more_by": "{developer} 的更多 App"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple、Apple 標誌、iPhone、iPad 和 Apple Watch 是 Apple Inc. 的商標。App Store 是 Apple Inc. 的服務商標。 Google Play 和 Google Play 標誌是 Google LLC 的商標。"
+  "trademark": "Apple、Apple 標誌、iPhone、iPad 和 Apple Watch 是 Apple Inc. 的商標。App Store 是 Apple Inc. 的服務商標。 Android 是 Google LLC 的商標。"
 "support":
   "title": "幫助與反饋"
   "meta_description": "獲取 {app} 幫助、提出改進建議或報告問題。每條消息我們都會閲讀。"
@@ -163,7 +163,7 @@
   "in_app_title": "在 App 中"
   "in_app_body": "在 {app} 中點「設置」，再點「幫助與反饋」。會自動附上 App 版本，幫我們更快修復問題。"
   "restore_title": "回復購買"
-  "restore_body": "在新手機上打開 {app}，進入設定，點一下「恢復購買」。請確認登入的是購買時使用的同一 Apple 帳戶或 Google 帳戶。"
+  "restore_body": "在新手機上打開 {app}，進入設定，點一下「恢復購買」。請確認登入的是購買時使用的同一 Apple 帳戶。"
   "join_title": "加入比賽"
   "join_body": "請開局的人點「邀請」，然後用相機對準QR 碼，在「加入朋友的比賽」中輸入 6 位代碼，或在附近打開 {app} 等比賽出現。"
 "privacy":
@@ -188,7 +188,7 @@
     <h2>你發給我們的消息</h2>
     <p>如果你通過 App 或本網站聯繫我們，我們會收到你的留言、你提供的電子郵件地址、App 版本和設備類型，僅用於回覆你。</p>
     <h2>購買</h2>
-    <p>購買由 Apple 或 Google 處理。我們永遠看不到你的付款資訊。</p>
+    <p>購買由 Apple 處理。我們永遠看不到你的付款資訊。</p>
     <h2>兒童</h2>
     <p>{app} 適合所有年齡，不收集兒童的任何個人信息。</p>
 "join":

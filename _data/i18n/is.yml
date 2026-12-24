@@ -1,9 +1,9 @@
 meta:
   locale: is_IS
-  title: "Skorkort fyrir mínígolf í iPhone og Android | {app}"
+  title: "Skorkort fyrir mínígolf í iPhone og iPad | {app}"
   description: "Haltu skori í mínígolfi án blýants. Stórir hnappar, allt að 6 leikmenn, vinir taka þátt með því að skanna kóða og sjá skorið á Apple Watch."
   og_title: "{app}: skorkort fyrir mínígolf"
-  og_description: "Ýttu til að skrá, skannaðu til að vera með, deildu sigurvegaranum. Einfaldasta skorkortið fyrir mínígolf á iPhone, Android, iPad og Apple Watch."
+  og_description: "Ýttu til að skrá, skannaðu til að vera með, deildu sigurvegaranum. Einfaldasta skorkortið fyrir mínígolf á iPhone, iPad og Apple Watch."
   og_image_alt: "{app}-skorkortið í síma, með brosandi golfbolta"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Sækja í App Store"
   play_badge_alt: "Fáðu það á Google Play"
-  platform: "iPhone, iPad, Apple Watch og Android"
+  platform: "iPhone, iPad og Apple Watch"
   language: "Tungumál"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Skráðu skor af úlnliðnum og hafðu símann í vasanum. Snúðu Digital Crown til að skipta um holu."
     - icon: ipad
       title: "Stór tafla á spjaldtölvum"
-      body: "Stilltu iPad eða Android-spjaldtölvu upp við afgreiðsluna og sjáðu öll skor á öllum holum í einu."
+      body: "Stilltu iPad upp við afgreiðsluna og sjáðu öll skor á öllum holum í einu."
     - icon: share
       title: "Deildu sigurvegaranum"
       body: "Í lokin býr {app} til litríka mynd af skorkortinu, með verðlaunum eins og Ace Machine og Hot Streak, tilbúna fyrir hópspjallið."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Taktu þátt í leik hvaða vinar sem er"
-    - "Skráðu skor á iPhone, Android, iPad og Apple Watch"
+    - "Skráðu skor á iPhone, iPad og Apple Watch, eða í vafranum í hvaða öðrum síma sem er"
     - "Geymdu og deildu úrslitunum"
   host_title: "Haltu eigin leiki"
   host_price: "{price} einu sinni"
@@ -122,7 +122,7 @@ faq:
     - q: "Er {app} ókeypis?"
       a: "Það er ókeypis að sækja {app} og taka þátt í leik vinar. Til að byrja eigin leiki eru ein kaup upp á {price}, einu sinni, án áskriftar og án auglýsinga."
     - q: "Þurfa vinir mínir að sækja eitthvað?"
-      a: "Nei. Þeir skanna kóðann þinn með myndavél símans. Á iPhone opnast {app} strax sem App Clip og á Android opnast skorkort í vafranum. Ekkert þarf að setja upp. Ef þeir vilja appið er það ókeypis."
+      a: "Nei. Þeir skanna kóðann þinn með myndavél símans. Á iPhone opnast {app} strax sem App Clip og á Android opnast skorkort í vafranum. Ekkert þarf að setja upp. Ef þeir vilja appið í iPhone-símann sinn er það ókeypis."
     - q: "Geta iPhone- og Android-leikmenn spilað saman?"
       a: "Já. Allir sjá sama skorkortið í beinni, sama hvaða síma þeir eru með, og hver sem er með síma og vafra getur verið með."
     - q: "Þurfum við að vera nálægt hvert öðru?"
@@ -136,7 +136,7 @@ faq:
     - q: "Hvernig virkar forgjöf?"
       a: "Gefðu leikmanni aukahögg og jafnmörg dragast frá skori hans á hverri holu, en aldrei undir 1. Sanngjörn leið fyrir litlu krakkana til að vinna fullorðna fólkið."
     - q: "Ég keypti það í öðru tæki. Hvernig fæ ég það aftur?"
-      a: "Opnaðu {app}, farðu í Stillingar og ýttu á Endurheimta kaup. Það er ókeypis í öllum tækjum með sama Apple- eða Google-aðgangi, og á iPhone fyrir fjölskylduna með Fjölskyldudeilingu."
+      a: "Opnaðu {app}, farðu í Stillingar og ýttu á Endurheimta kaup. Það er ókeypis í öllum tækjum með sama Apple-aðgangi, og fyrir fjölskylduna með Fjölskyldudeilingu."
 
 cta:
   title: "Næsti hringur er í boði okkar"
@@ -147,7 +147,7 @@ footer:
   support: "Hjálp og ábendingar"
   more_by: "Fleiri öpp frá {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple-merkið, iPhone, iPad og Apple Watch eru vörumerki Apple Inc. App Store er þjónustumerki Apple Inc. Google Play og Google Play-merkið eru vörumerki Google LLC."
+  trademark: "Apple, Apple-merkið, iPhone, iPad og Apple Watch eru vörumerki Apple Inc. App Store er þjónustumerki Apple Inc. Android er vörumerki Google LLC."
 
 support:
   title: "Hjálp og ábendingar"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Úr appinu"
   in_app_body: "Í {app} skaltu ýta á Stillingar og svo Hjálp og ábendingar. Útgáfa appsins fylgir sjálfkrafa, sem hjálpar okkur að laga vandamál hraðar."
   restore_title: "Endurheimta kaup"
-  restore_body: "Í nýjum síma skaltu opna {app}, fara í Stillingar og ýta á Endurheimta kaup. Gakktu úr skugga um að þú sért skráður inn með sama Apple- eða Google-aðgangi og þú keyptir með."
+  restore_body: "Í nýjum síma skaltu opna {app}, fara í Stillingar og ýta á Endurheimta kaup. Gakktu úr skugga um að þú sért skráður inn með sama Apple-aðgangi og þú keyptir með."
   join_title: "Taka þátt í leik"
   join_body: "Biddu gestgjafann að ýta á Bjóða, beindu svo myndavélinni að QR-kóðanum, sláðu inn 6 stafa kóðann undir Taka þátt í leik vinar, eða opnaðu bara {app} nálægt og bíddu eftir að leikurinn birtist."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Skilaboð sem þú sendir okkur</h2>
     <p>Ef þú hefur samband úr appinu eða af þessari vefsíðu fáum við skilaboðin, netfangið sem þú gefur upp, útgáfu appsins og tegund tækis. Við notum það eingöngu til að svara þér.</p>
     <h2>Kaup</h2>
-    <p>Apple eða Google sjá um kaup. Við sjáum aldrei greiðsluupplýsingarnar þínar.</p>
+    <p>Apple sér um kaup. Við sjáum aldrei greiðsluupplýsingarnar þínar.</p>
     <h2>Börn</h2>
     <p>{app} hentar öllum aldurshópum og safnar engum persónuupplýsingum frá börnum.</p>
 

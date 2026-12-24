@@ -1,9 +1,9 @@
 "meta":
   "locale": "fi_FI"
-  "title": "Minigolfin tuloskortti: iPhone ja Android | {app}"
+  "title": "Minigolfin tuloskortti: iPhone ja iPad | {app}"
   "description": "Pidä minigolfin pisteet ilman kynää. Isot napit, jopa 6 pelaajaa, kaverit liittyvät skannaamalla koodin ja pisteet näkyvät Apple Watchissa."
   "og_title": "{app}: minigolfin tuloskortti"
-  "og_description": "Napauta pisteet, skannaa mukaan, jaa voittaja. Helpoin minigolfin tuloskortti iPhonelle, Androidille, iPadille ja Apple Watchille."
+  "og_description": "Napauta pisteet, skannaa mukaan, jaa voittaja. Helpoin minigolfin tuloskortti iPhonelle, iPadille ja Apple Watchille."
   "og_image_alt": "{app}-tuloskortti puhelimessa ja hymyilevä golfpallo"
 "nav":
   "skip": "Siirry sisältöön"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Lataa App Storesta"
   "play_badge_alt": "Lataa Google Playsta"
-  "platform": "iPhone, iPad, Apple Watch ja Android"
+  "platform": "iPhone, iPad ja Apple Watch"
   "language": "Kieli"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Seikkailugolf"
@@ -85,7 +85,7 @@
     "body": "Merkitse ranteesta ja pidä puhelin taskussa. Vaihda reikää kiertämällä Digital Crownia."
   - "icon": "ipad"
     "title": "Iso taulukko tableteilla"
-    "body": "Laita iPad tai Android-tabletti kassalle ja näe kaikkien väylien kaikki pisteet kerralla."
+    "body": "Laita iPad kassalle ja näe kaikkien väylien kaikki pisteet kerralla."
   - "icon": "share"
     "title": "Jaa voittaja"
     "body": "Lopuksi {app} tekee värikkään tuloskortin, jossa on palkintoja kuten Ässäkone ja Kuuma putki, valmiina ryhmächattiin."
@@ -102,7 +102,7 @@
   "free_price": "0 €"
   "free_items":
   - "Liity minkä tahansa kaverin peliin"
-  - "Merkitse pisteet iPhonella, Androidilla, iPadilla ja Apple Watchilla"
+  - "Merkitse pisteet iPhonella, iPadilla ja Apple Watchilla tai selaimessa millä tahansa muulla puhelimella"
   - "Tallenna ja jaa tulokset"
   "host_title": "Omat pelit"
   "host_price": "{price} kerran"
@@ -117,7 +117,7 @@
   - "q": "Onko {app} ilmainen?"
     "a": "{app}in lataaminen ja kaverin peliin liittyminen on ilmaista. Omien pelien aloittamiseen on yksi {price} hintainen kertaosto, ilman tilausta ja mainoksia."
   - "q": "Pitääkö kavereiden ladata jotain?"
-    "a": "Ei. He skannaavat koodisi puhelimen kameralla. iPhonessa {app} aukeaa heti App Clipinä, ja Androidilla tuloskortti aukeaa selaimeen. Kummassakaan ei tarvitse asentaa mitään. Jos he haluavat sovelluksen, se on ilmainen."
+    "a": "Ei. He skannaavat koodisi puhelimen kameralla. iPhonessa {app} aukeaa heti App Clipinä, ja Androidilla tuloskortti aukeaa selaimeen. Kummassakaan ei tarvitse asentaa mitään. Jos he haluavat sovelluksen iPhoneensa, se on ilmainen."
   - "q": "Voivatko iPhone- ja Android-pelaajat pelata yhdessä?"
     "a": "Kyllä. Kaikki näkevät saman tuloskortin reaaliajassa puhelimesta riippumatta, ja kuka tahansa, jolla on puhelin ja selain, voi liittyä."
   - "q": "Pitääkö meidän pysyä yhdessä?"
@@ -131,7 +131,7 @@
   - "q": "Miten tasoitus toimii?"
     "a": "Anna pelaajalle bonuslyöntejä, niin ne vähennetään hänen tuloksestaan joka reiällä, mutta ei koskaan alle 1:n. Reilu tapa antaa pienten voittaa isot."
   - "q": "Ostin toisella laitteella. Miten saan sen takaisin?"
-    "a": "Avaa {app}, mene Asetuksiin ja napauta Palauta osto. Se on ilmaista kaikilla laitteilla, joissa on sama Apple-tili tai Google-tili, ja iPhonessa myös perheelle Perhejaon kautta."
+    "a": "Avaa {app}, mene Asetuksiin ja napauta Palauta osto. Se on ilmaista kaikilla laitteilla, joissa on sama Apple-tili, ja myös perheelle Perhejaon kautta."
 "cta":
   "title": "Seuraava kierros on meidän piikkiin"
   "body": "Lataa {app} ennen kuin tulet radalle. Pelin aloittaminen vie kymmenen sekuntia."
@@ -140,7 +140,7 @@
   "support": "Apua ja palautetta"
   "more_by": "Lisää sovelluksia: {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, Apple-logo, iPhone, iPad ja Apple Watch ovat Apple Inc:n tavaramerkkejä. App Store on Apple Inc:n palvelumerkki. Google Play ja Google Play -logo ovat Google LLC:n tavaramerkkejä."
+  "trademark": "Apple, Apple-logo, iPhone, iPad ja Apple Watch ovat Apple Inc:n tavaramerkkejä. App Store on Apple Inc:n palvelumerkki. Android on Google LLC:n tavaramerkki."
 "support":
   "title": "Apua ja palautetta"
   "meta_description": "Saa apua {app}iin, ehdota parannusta tai ilmoita ongelmasta. Luemme jokaisen viestin."
@@ -163,7 +163,7 @@
   "in_app_title": "Sovelluksesta"
   "in_app_body": "Napauta {app}issa Asetukset ja sitten Apua ja palautetta. Sovelluksen versio lisätään automaattisesti, mikä auttaa korjaamaan ongelmat nopeammin."
   "restore_title": "Oston palauttaminen"
-  "restore_body": "Avaa {app} uudessa puhelimessa, mene Asetuksiin ja napauta Palauta osto. Varmista, että olet kirjautunut samalla Apple-tilillä tai Google-tilillä, jolla ostit."
+  "restore_body": "Avaa {app} uudessa puhelimessa, mene Asetuksiin ja napauta Palauta osto. Varmista, että olet kirjautunut samalla Apple-tilillä, jolla ostit."
   "join_title": "Peliin liittyminen"
   "join_body": "Pyydä järjestäjää napauttamaan Kutsu, ja osoita kameralla QR-koodia, kirjoita 6-merkkinen koodi kohtaan Liity kaverin peliin tai avaa {app} lähellä ja odota, että peli ilmestyy."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Meille lähettämäsi viestit</h2>
     <p>Jos otat yhteyttä sovelluksesta tai tältä sivustolta, saamme viestisi, antamasi sähköpostiosoitteen sekä sovelluksen version ja laitetyypin. Käytämme niitä vain vastataksemme sinulle.</p>
     <h2>Ostot</h2>
-    <p>Ostot hoitaa Apple tai Google. Emme koskaan näe maksutietojasi.</p>
+    <p>Ostot hoitaa Apple. Emme koskaan näe maksutietojasi.</p>
     <h2>Lapset</h2>
     <p>{app} sopii kaikenikäisille eikä kerää lasten henkilötietoja.</p>
 "join":

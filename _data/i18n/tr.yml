@@ -1,9 +1,9 @@
 "meta":
   "locale": "tr_TR"
-  "title": "Mini golf skor kartı: iPhone ve Android | {app}"
+  "title": "Mini golf skor kartı: iPhone ve iPad | {app}"
   "description": "Mini golfte kalemsiz skor tutun. Büyük düğmeler, en fazla 6 oyuncu, arkadaşlar kodu tarayarak katılır, skorlar Apple Watch'ta görünür."
   "og_title": "{app}: mini golf skor kartı"
-  "og_description": "Dokun ve yaz, tara ve katıl, kazananı paylaş. iPhone, Android, iPad ve Apple Watch için en basit mini golf skor kartı."
+  "og_description": "Dokun ve yaz, tara ve katıl, kazananı paylaş. iPhone, iPad ve Apple Watch için en basit mini golf skor kartı."
   "og_image_alt": "Telefonda {app} skor kartı ve gülümseyen bir golf topu"
 "nav":
   "skip": "İçeriğe geç"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "App Store'dan indirin"
   "play_badge_alt": "Google Play'den alın"
-  "platform": "iPhone, iPad, Apple Watch ve Android"
+  "platform": "iPhone, iPad ve Apple Watch"
   "language": "Dil"
 "hero":
   "eyebrow": "Mini golf · Crazy golf · Macera golfü"
@@ -85,7 +85,7 @@
     "body": "Telefon cebinizde kalsın, bileğinizden skor tutun. Delik değiştirmek için Digital Crown'u çevirin."
   - "icon": "ipad"
     "title": "Tabletlerde büyük tablo"
-    "body": "Bir iPad'i ya da Android tableti kasaya koyun, tüm deliklerin tüm skorlarını tek bakışta görün."
+    "body": "Bir iPad'i kasaya koyun, tüm deliklerin tüm skorlarını tek bakışta görün."
   - "icon": "share"
     "title": "Kazananı paylaş"
     "body": "Sonunda {app}, As Makinesi ve Sıcak Seri gibi ödüllerle renkli bir skor kartı hazırlar, grup sohbetine hazır."
@@ -102,7 +102,7 @@
   "free_price": "0 ₺"
   "free_items":
   - "Herhangi bir arkadaşın oyununa katılın"
-  - "iPhone, Android, iPad ve Apple Watch'ta skor tutun"
+  - "iPhone, iPad ve Apple Watch'ta ya da başka herhangi bir telefonda tarayıcıdan skor tutun"
   - "Sonuçları saklayın ve paylaşın"
   "host_title": "Kendi oyunlarınız"
   "host_price": "Bir kez {price}"
@@ -117,7 +117,7 @@
   - "q": "{app} ücretsiz mi?"
     "a": "{app}'u indirmek ve bir arkadaşın oyununa katılmak ücretsiz. Kendi oyunlarınızı başlatmak için tek seferlik {price} tutarında bir satın alma var, abonelik ve reklam yok."
   - "q": "Arkadaşlarımın bir şey indirmesi gerekiyor mu?"
-    "a": "Hayır. Kodunuzu telefon kamerasıyla tararlar. iPhone'da {app} hemen App Clip olarak açılır, Android'de ise tarayıcıda bir skor kartı açılır. İkisinde de bir şey yüklemek gerekmez. Uygulamayı isterlerse ücretsizdir."
+    "a": "Hayır. Kodunuzu telefon kamerasıyla tararlar. iPhone'da {app} hemen App Clip olarak açılır, Android'de ise tarayıcıda bir skor kartı açılır. İkisinde de bir şey yüklemek gerekmez. Uygulamayı iPhone'larına isterlerse ücretsizdir."
   - "q": "iPhone ve Android oyuncuları birlikte oynayabilir mi?"
     "a": "Evet. Telefonu ne olursa olsun herkes aynı skor kartını canlı görür ve telefonu ve tarayıcısı olan herkes katılabilir."
   - "q": "Birlikte durmamız gerekiyor mu?"
@@ -131,7 +131,7 @@
   - "q": "Handikap nasıl çalışır?"
     "a": "Bir oyuncuya bonus vuruş verin, her delikte skorundan düşülür ama asla 1'in altına inmez. Küçüklerin büyükleri yenmesinin adil yolu."
   - "q": "Başka bir cihazda satın aldım. Nasıl geri alırım?"
-    "a": "{app}'u açın, Ayarlar'a gidin ve Satın Alımı Geri Yükle'ye dokunun. Aynı Apple Hesabı veya Google Hesabı ile tüm cihazlarda ücretsizdir, iPhone'da Aile Paylaşımı ile aileniz için de geçerlidir."
+    "a": "{app}'u açın, Ayarlar'a gidin ve Satın Alımı Geri Yükle'ye dokunun. Aynı Apple Hesabı ile tüm cihazlarda ücretsizdir, Aile Paylaşımı ile aileniz için de geçerlidir."
 "cta":
   "title": "Sıradaki tur bizden"
   "body": "Sahaya gitmeden önce {app}'u indirin. Oyun başlatmak on saniye sürer."
@@ -140,7 +140,7 @@
   "support": "Yardım ve geri bildirim"
   "more_by": "{developer} tarafından diğer uygulamalar"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, Apple logosu, iPhone, iPad ve Apple Watch, Apple Inc.'in ticari markalarıdır. App Store, Apple Inc.'in hizmet markasıdır. Google Play ve Google Play logosu Google LLC'nin ticari markalarıdır."
+  "trademark": "Apple, Apple logosu, iPhone, iPad ve Apple Watch, Apple Inc.'in ticari markalarıdır. App Store, Apple Inc.'in hizmet markasıdır. Android, Google LLC'nin ticari markasıdır."
 "support":
   "title": "Yardım ve geri bildirim"
   "meta_description": "{app} için yardım alın, iyileştirme önerin ya da sorun bildirin. Her mesajı okuyoruz."
@@ -163,7 +163,7 @@
   "in_app_title": "Uygulamadan"
   "in_app_body": "{app}'ta Ayarlar'a, ardından Yardım ve geri bildirim'e dokunun. Uygulama sürümünüz otomatik eklenir, bu da sorunları daha hızlı çözmemize yardım eder."
   "restore_title": "Satın alımı geri yükleme"
-  "restore_body": "Yeni telefonda {app}'u açın, Ayarlar'a gidin ve Satın Alımı Geri Yükle'ye dokunun. Satın aldığınız Apple Hesabı veya Google Hesabı ile giriş yaptığınızdan emin olun."
+  "restore_body": "Yeni telefonda {app}'u açın, Ayarlar'a gidin ve Satın Alımı Geri Yükle'ye dokunun. Satın aldığınız Apple Hesabı ile giriş yaptığınızdan emin olun."
   "join_title": "Oyuna katılma"
   "join_body": "Düzenleyenden Davet Et'e dokunmasını isteyin; sonra kamerayı QR koda tutun, Arkadaşın oyununa katıl bölümüne 6 karakterli kodu yazın ya da yakında {app}'u açıp oyunun görünmesini bekleyin."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Bize gönderdiğiniz mesajlar</h2>
     <p>Uygulamadan ya da bu siteden bize yazarsanız mesajınızı, verdiğiniz e-posta adresini, uygulama sürümünü ve cihaz türünü alırız. Yalnızca size yanıt vermek için kullanırız.</p>
     <h2>Satın almalar</h2>
-    <p>Satın alımları Apple veya Google yönetir. Ödeme bilgilerinizi asla görmeyiz.</p>
+    <p>Satın alımları Apple yönetir. Ödeme bilgilerinizi asla görmeyiz.</p>
     <h2>Çocuklar</h2>
     <p>{app} her yaşa uygundur ve çocuklardan kişisel bilgi toplamaz.</p>
 "join":

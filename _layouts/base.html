@@ -79,7 +79,7 @@ layout: null
       </nav>
       {%- endif %}
       {% include lang-menu.html class="lang--nav" %}
-      <a class="btn btn--sun btn--sm nav__cta" href="{% include store-url.html store='apple' placement='nav' %}" rel="noopener" data-store-link data-placement="nav"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='nav' %}"{% endif %}>{{ t.nav.get }}</a>
+      <a class="btn btn--sun btn--sm nav__cta" href="{% include store-url.html store='apple' placement='nav' %}" rel="noopener" data-store-link data-placement="nav"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='nav' %}"{% else %} data-demo-url="{{ base }}/#play" data-demo-text="{{ t.nav.play }}"{% endif %}>{{ t.nav.get }}</a>
     </div>
   </header>
 

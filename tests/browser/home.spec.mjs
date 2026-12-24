@@ -95,11 +95,16 @@ test("section links land on their sections, and questions open", async ({ page }
   await expect(second.locator("p")).toBeVisible();
 });
 
-test("store links say where they were pressed, and Android's one-button links go to Google Play", async ({ page }, info) => {
+test("store links say where they were pressed, and nothing offers an Android app", async ({ page }, info) => {
   await page.goto("/");
   await expect(page.locator(".hero .store-badge").first()).toHaveAttribute("href", "https://apps.apple.com/app/id6843992344?ct=site-hero&mt=8&pt=16016");
-  await expect(page.locator(".hero .store-badge--play")).toHaveAttribute("href", /play\.google\.com.*id=com\.wwarby\.sunnyputt&utm_source=.*utm_campaign=hero$/);
-  await expect(page.locator(".nav__cta")).toHaveAttribute("href", info.project.name === "android" ? /play\.google\.com/ : /apps\.apple\.com/);
+  await expect(page.locator(".store-badge--play, [href*='play.google.com']")).toHaveCount(0);
+  const cta = page.locator(".nav__cta");
+  if (info.project.name === "android") {
+    await expect(cta).toHaveAttribute("href", "/#play");
+    await cta.click();
+    await expect(page.locator("#play .phone")).toBeInViewport();
+  } else await expect(cta).toHaveAttribute("href", /apps\.apple\.com/);
 });
 
 test.describe("language", () => {

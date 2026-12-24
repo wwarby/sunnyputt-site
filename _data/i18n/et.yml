@@ -1,9 +1,9 @@
 meta:
   locale: et_EE
-  title: "Minigolfi tulemuskaart iPhone'ile ja Androidile | {app}"
+  title: "Minigolfi tulemuskaart iPhone'ile ja iPadile | {app}"
   description: "Pea minigolfis arvet ilma pliiatsita. Suured nupud, kuni 6 mängijat, sõbrad liituvad koodi skannimisega, tulemused Apple Watchis ja jagatav tulemuskaart."
   og_title: "{app}: minigolfi tulemuskaart"
-  og_description: "Puuduta, et lugeda, skanni, et liituda, jaga võitjat. Kõige lihtsam minigolfi tulemuskaart iPhone'ile, Androidile, iPadile ja Apple Watchile."
+  og_description: "Puuduta, et lugeda, skanni, et liituda, jaga võitjat. Kõige lihtsam minigolfi tulemuskaart iPhone'ile, iPadile ja Apple Watchile."
   og_image_alt: "{app}i tulemuskaart telefonis koos naeratava golfipalliga"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Laadi alla App Store'ist"
   play_badge_alt: "Hangi see Google Playst"
-  platform: "iPhone, iPad, Apple Watch ja Android"
+  platform: "iPhone, iPad ja Apple Watch"
   language: "Keel"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Märgi tulemusi randmelt ja jäta telefon taskusse. Keera Digital Crowni, et rada vahetada."
     - icon: ipad
       title: "Suur tabel tahvelarvutis"
-      body: "Pane iPad või Androidi tahvel leti peale ja näe kõiki tulemusi kõigil radadel korraga."
+      body: "Pane iPad leti peale ja näe kõiki tulemusi kõigil radadel korraga."
     - icon: share
       title: "Jaga võitjat"
       body: "Lõpus teeb {app} ereda tulemuskaardi pildi, auhindadega nagu Ace Machine ja Hot Streak, valmis grupivestluseks."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Liitu iga sõbra mänguga"
-    - "Märgi tulemusi iPhone'is, Androidis, iPadis ja Apple Watchis"
+    - "Märgi tulemusi iPhone'is, iPadis ja Apple Watchis või brauseris mis tahes muus telefonis"
     - "Hoia ja jaga oma tulemusi"
   host_title: "Korralda oma mänge"
   host_price: "{price} ühe korra"
@@ -122,7 +122,7 @@ faq:
     - q: "Kas {app} on tasuta?"
       a: "{app}i allalaadimine ja sõbra mänguga liitumine on tasuta. Oma mängude alustamiseks on üks {price} ost, ühe korra, ilma tellimuse ja reklaamideta."
     - q: "Kas mu sõbrad peavad midagi alla laadima?"
-      a: "Ei. Nad skannivad su koodi telefoni kaameraga. iPhone'is avaneb {app} kohe App Clipina ja Androidis avaneb tulemuskaart brauseris. Kummalgi juhul pole vaja midagi paigaldada. Kui nad äppi tahavad, on see tasuta."
+      a: "Ei. Nad skannivad su koodi telefoni kaameraga. iPhone'is avaneb {app} kohe App Clipina ja Androidis avaneb tulemuskaart brauseris. Kummalgi juhul pole vaja midagi paigaldada. Kui nad äppi oma iPhone'i tahavad, on see tasuta."
     - q: "Kas iPhone'i ja Androidi mängijad saavad koos mängida?"
       a: "Jah. Kõik näevad sama tulemuskaarti reaalajas, ükskõik mis telefon neil on, ja liituda saab igaüks, kellel on telefon ja brauser."
     - q: "Kas peame koos püsima?"
@@ -136,7 +136,7 @@ faq:
     - q: "Kuidas händikäp töötab?"
       a: "Anna mängijale boonuslööke ja nii palju lahutatakse tema tulemusest igal rajal, kuid mitte kunagi alla 1. Õiglane viis, kuidas pisikesed suuri võita saavad."
     - q: "Ostsin selle teises seadmes. Kuidas see tagasi saada?"
-      a: "Ava {app}, mine Seadetesse ja puuduta Taasta ost. See on tasuta igas seadmes sama Apple'i konto või Google'i kontoga ning iPhone'is ka perele Pere jagamise kaudu."
+      a: "Ava {app}, mine Seadetesse ja puuduta Taasta ost. See on tasuta igas seadmes sama Apple'i konto ning ka perele Pere jagamise kaudu."
 
 cta:
   title: "Järgmine ring on meie kulul"
@@ -147,7 +147,7 @@ footer:
   support: "Abi ja tagasiside"
   more_by: "Veel äppe arendajalt {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple'i logo, iPhone, iPad ja Apple Watch on Apple Inc. kaubamärgid. App Store on Apple Inc. teenusemärk. Google Play ja Google Play logo on Google LLC kaubamärgid."
+  trademark: "Apple, Apple'i logo, iPhone, iPad ja Apple Watch on Apple Inc. kaubamärgid. App Store on Apple Inc. teenusemärk. Android on Google LLC kaubamärk."
 
 support:
   title: "Abi ja tagasiside"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Äpist"
   in_app_body: "Puuduta {app}is Seaded ja siis Abi ja tagasiside. Äpi versioon lisatakse automaatselt, mis aitab meil probleeme kiiremini parandada."
   restore_title: "Ostu taastamine"
-  restore_body: "Ava uues telefonis {app}, mine Seadetesse ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i konto või Google'i kontoga, millega ostsid."
+  restore_body: "Ava uues telefonis {app}, mine Seadetesse ja puuduta Taasta ost. Veendu, et oled sisse logitud sama Apple'i konto, millega ostsid."
   join_title: "Mänguga liitumine"
   join_body: "Palu korraldajal puudutada Kutsu, suuna kaamera QR-koodile, sisesta 6-täheline kood jaotises Liitu sõbra mänguga või ava lihtsalt {app} lähedal ja oota, kuni mäng ilmub."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Sõnumid, mida meile saadad</h2>
     <p>Kui võtad meiega ühendust äpist või sellelt veebilehelt, saame su sõnumi, antud e-posti aadressi ning äpi versiooni ja seadme tüübi. Kasutame neid ainult sulle vastamiseks.</p>
     <h2>Ostud</h2>
-    <p>Oste haldab Apple või Google. Me ei näe kunagi su makseandmeid.</p>
+    <p>Oste haldab Apple. Me ei näe kunagi su makseandmeid.</p>
     <h2>Lapsed</h2>
     <p>{app} sobib igas vanuses inimestele ega kogu lastelt isikuandmeid.</p>
 

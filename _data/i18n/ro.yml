@@ -1,9 +1,9 @@
 "meta":
   "locale": "ro_RO"
-  "title": "Fișă de scor minigolf pentru iPhone și Android | {app}"
+  "title": "Fișă de scor minigolf pentru iPhone și iPad | {app}"
   "description": "Notează scorul la minigolf fără creion. Butoane mari, până la 6 jucători, prietenii intră scanând un cod și scorurile se văd pe Apple Watch."
   "og_title": "{app}: fișă de scor pentru minigolf"
-  "og_description": "Atinge pentru scor, scanează ca să intri, arată-l pe câștigător. Cea mai simplă fișă de scor pentru minigolf pe iPhone, Android, iPad și Apple Watch."
+  "og_description": "Atinge pentru scor, scanează ca să intri, arată-l pe câștigător. Cea mai simplă fișă de scor pentru minigolf pe iPhone, iPad și Apple Watch."
   "og_image_alt": "Fișa de scor {app} pe un telefon, cu o minge de golf zâmbitoare"
 "nav":
   "skip": "Salt la conținut"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Descărcați din App Store"
   "play_badge_alt": "Descarcă de pe Google Play"
-  "platform": "iPhone, iPad, Apple Watch și Android"
+  "platform": "iPhone, iPad și Apple Watch"
   "language": "Limbă"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Notați de pe încheietură și lăsați telefonul în buzunar. Rotiți Digital Crown pentru a schimba gaura."
   - "icon": "ipad"
     "title": "Tabel mare pe tablete"
-    "body": "Pune un iPad sau o tabletă Android la recepție și vezi toate scorurile de la toate găurile dintr-o privire."
+    "body": "Pune un iPad la recepție și vezi toate scorurile de la toate găurile dintr-o privire."
   - "icon": "share"
     "title": "Lăudați-vă cu câștigătorul"
     "body": "La final, {app} face o fișă de scor colorată cu premii ca Mașina de așii și Seria fierbinte, gata pentru chatul de grup."
@@ -102,7 +102,7 @@
   "free_price": "0 lei"
   "free_items":
   - "Intrați în jocul oricărui prieten"
-  - "Ține scorul pe iPhone, Android, iPad și Apple Watch"
+  - "Ține scorul pe iPhone, iPad și Apple Watch sau în browser pe orice alt telefon"
   - "Păstrați și distribuiți rezultatele"
   "host_title": "Jocurile voastre"
   "host_price": "{price} o singură dată"
@@ -117,7 +117,7 @@
   - "q": "{app} este gratuit?"
     "a": "Descărcarea {app} și intrarea în jocul unui prieten sunt gratuite. Pentru a porni propriile jocuri există o singură achiziție de {price}, o dată, fără abonament și fără reclame."
   - "q": "Prietenii mei trebuie să descarce ceva?"
-    "a": "Nu. Îți scanează codul cu camera telefonului. Pe iPhone {app} se deschide imediat ca App Clip, iar pe Android se deschide o fișă de scor în browser. În niciun caz nu trebuie instalat ceva. Dacă vor aplicația, e gratuită."
+    "a": "Nu. Îți scanează codul cu camera telefonului. Pe iPhone {app} se deschide imediat ca App Clip, iar pe Android se deschide o fișă de scor în browser. În niciun caz nu trebuie instalat ceva. Dacă vor aplicația pe iPhone-ul lor, e gratuită."
   - "q": "Pot juca împreună jucătorii cu iPhone și cu Android?"
     "a": "Da. Toți văd aceeași fișă de scor în timp real, indiferent de telefon, și oricine are un telefon și un browser poate intra."
   - "q": "Trebuie să stăm împreună?"
@@ -131,7 +131,7 @@
   - "q": "Cum funcționează handicapul?"
     "a": "Dați unui jucător lovituri bonus și ele se scad din scorul lui la fiecare gaură, dar niciodată sub 1. Un mod corect ca cei mici să-i bată pe cei mari."
   - "q": "Am cumpărat pe alt dispozitiv. Cum îl recuperez?"
-    "a": "Deschide {app}, mergi la Configurări și atinge Restaurează achiziția. E gratuit pe toate dispozitivele cu același cont Apple sau Google, iar pe iPhone și pentru familie prin Partajare familială."
+    "a": "Deschide {app}, mergi la Configurări și atinge Restaurează achiziția. E gratuit pe toate dispozitivele cu același cont Apple, iar pentru familie prin Partajare familială."
 "cta":
   "title": "Runda următoare e din partea noastră"
   "body": "Descărcați {app} înainte să ajungeți pe teren. Pornirea unui joc durează zece secunde."
@@ -140,7 +140,7 @@
   "support": "Ajutor și feedback"
   "more_by": "Mai multe aplicații de la {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, sigla Apple, iPhone, iPad și Apple Watch sunt mărci comerciale ale Apple Inc. App Store este o marcă de servicii a Apple Inc. Google Play și sigla Google Play sunt mărci comerciale ale Google LLC."
+  "trademark": "Apple, sigla Apple, iPhone, iPad și Apple Watch sunt mărci comerciale ale Apple Inc. App Store este o marcă de servicii a Apple Inc. Android este o marcă comercială a Google LLC."
 "support":
   "title": "Ajutor și feedback"
   "meta_description": "Obțineți ajutor cu {app}, sugerați o îmbunătățire sau raportați o problemă. Citim fiecare mesaj."
@@ -163,7 +163,7 @@
   "in_app_title": "Din aplicație"
   "in_app_body": "În {app}, atingeți Setări, apoi Ajutor și feedback. Versiunea aplicației se adaugă automat, ceea ce ne ajută să rezolvăm problemele mai repede."
   "restore_title": "Restaurarea achiziției"
-  "restore_body": "Pe telefonul nou, deschide {app}, mergi la Configurări și atinge Restaurează achiziția. Asigură-te că ești conectat cu același cont Apple sau Google cu care ai cumpărat."
+  "restore_body": "Pe telefonul nou, deschide {app}, mergi la Configurări și atinge Restaurează achiziția. Asigură-te că ești conectat cu același cont Apple cu care ai cumpărat."
   "join_title": "Intrarea într-un joc"
   "join_body": "Rugați organizatorul să atingă Invită, apoi îndreptați camera spre codul QR, introduceți codul de 6 caractere în Intră în jocul unui prieten sau deschideți {app} în apropiere și așteptați să apară jocul."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Mesajele pe care ni le trimiteți</h2>
     <p>Dacă ne scrieți din aplicație sau de pe acest site, primim mesajul, adresa de e-mail dată, versiunea aplicației și tipul dispozitivului. Le folosim doar pentru a vă răspunde.</p>
     <h2>Achiziții</h2>
-    <p>Achizițiile sunt gestionate de Apple sau Google. Nu vedem niciodată datele tale de plată.</p>
+    <p>Achizițiile sunt gestionate de Apple. Nu vedem niciodată datele tale de plată.</p>
     <h2>Copii</h2>
     <p>{app} este potrivit pentru toate vârstele și nu colectează date personale de la copii.</p>
 "join":

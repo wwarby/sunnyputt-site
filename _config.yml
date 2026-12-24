@@ -14,20 +14,23 @@ app:
   team_id: 57KPKGV2SY
   launched: 2026
 
-# Store details. The download buttons link to store.url and play_url.
+# Store details. The download buttons link to store.url (and play_url when set).
 # app_id turns on Safari's Smart App Banner.
 store:
   url: https://apps.apple.com/app/id6843992344   # the app's Apple ID; the link works once the app is released
   app_id: 6843992344          # numeric Apple ID
   provider_token: 16016        # App Store Connect provider ID (pt= on store links); App Analytics → Campaigns shows it
   currency: GBP
-  play_url: https://play.google.com/store/apps/details?id=com.wwarby.sunnyputt   # works once the Play listing is live
+  # There is no Android app yet (friends on Android join in the browser), so play_url is off. While it is,
+  # Google Play badges are hidden and Android phones get the demo instead of an App Store button. When the
+  # Play listing is live, turn it on and put Android back in the words (_data/i18n).
+  # play_url: https://play.google.com/store/apps/details?id=com.wwarby.sunnyputt
   host_price: "$0.99"          # shown as {price}: the default when JavaScript is off or the country is unknown.
                                # site.js swaps in the visitor's own App Store price from _data/prices.json,
                                # which the app repo's Tools/Release/iap-prices.mjs writes from App Store Connect.
 
 # The date the privacy policy last changed (shown on every language's privacy page).
-privacy_updated: 2026-12-19
+privacy_updated: 2026-12-24
 
 # When each page's content last really changed, for the sitemap. Bump a page's date with its
 # text: search engines stop trusting dates that move on every build.
@@ -35,8 +38,8 @@ updated:
   home: 2026-12-24
   score: 2026-12-24
   print: 2026-12-24
-  support: 2026-12-08
-  privacy: 2026-12-19
+  support: 2026-12-24
+  privacy: 2026-12-24
 
 # The relay that carries live games and support messages (see the app repo's relay/ folder).
 relay: https://sunnyputt-relay.wwarby.com

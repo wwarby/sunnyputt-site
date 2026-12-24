@@ -4,10 +4,10 @@
 
 meta:
   locale: en_GB
-  title: "Mini Golf Scorecard App for iPhone & Android | {app}"
+  title: "Mini Golf Scorecard App for iPhone & iPad | {app}"
   description: "Keep score at mini golf and crazy golf without the pencil. Big buttons, up to 6 players, friends join with a quick scan, and scores on your Apple Watch."
   og_title: "{app}: the mini golf scorecard"
-  og_description: "Tap to score, scan to join, share the winner. The simplest mini golf scorecard for iPhone, Android, iPad and Apple Watch."
+  og_description: "Tap to score, scan to join, share the winner. The simplest mini golf scorecard for iPhone, iPad and Apple Watch."
   og_image_alt: "The {app} scorecard on a phone, with a smiling golf ball"
 
 nav:
@@ -24,7 +24,7 @@ nav:
 store:
   badge_alt: "Download on the App Store"
   play_badge_alt: "Get it on Google Play"
-  platform: "iPhone, iPad, Apple Watch and Android"
+  platform: "iPhone, iPad and Apple Watch"
   language: "Language"
 
 hero:
@@ -92,7 +92,7 @@ features:
       body: "Keep score from your wrist and leave your phone in your pocket. Turn the Digital Crown to change holes."
     - icon: ipad
       title: "Big table on tablets"
-      body: "Prop an iPad or Android tablet up at the clubhouse and see every score for every hole at once."
+      body: "Prop an iPad up at the clubhouse and see every score for every hole at once."
     - icon: share
       title: "Share the winner"
       body: "Finish and {app} makes a bright scorecard picture, with awards like Ace Machine and Hot Streak, ready for the group chat."
@@ -110,7 +110,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Join any friend's game"
-    - "Score on iPhone, Android, iPad and Apple Watch"
+    - "Score on iPhone, iPad and Apple Watch, or in the browser on any other phone"
     - "Keep and share your results"
   host_title: "Host your own games"
   host_price: "{price} once"
@@ -126,7 +126,7 @@ faq:
     - q: "Is {app} free?"
       a: "Downloading {app} and joining a friend's game is free. To start your own games, there's a single {price} purchase, once, with no subscription and no ads."
     - q: "Do my friends need to download anything?"
-      a: "No. They scan your code with their phone camera. On iPhone {app} opens instantly as an App Clip, and on Android it opens a scorecard in the browser. Nothing to install either way. If they'd like the app, it's a free download."
+      a: "No. They scan your code with their phone camera. On iPhone {app} opens instantly as an App Clip, and on Android it opens a scorecard in the browser. Nothing to install either way. If they'd like the app on their iPhone, it's a free download."
     - q: "Can iPhone and Android players share a game?"
       a: "Yes. Everyone sees the same scorecard live, whatever phone they have, and anyone with a phone and a browser can join."
     - q: "Do we need to stay close together?"
@@ -140,7 +140,7 @@ faq:
     - q: "How do handicaps work?"
       a: "Give a player bonus strokes and that many come off their score on every hole, though never below 1. It's a fair way for little ones to beat the grown-ups."
     - q: "I bought it on another device. How do I get it back?"
-      a: "Open {app}, go to Settings and tap Restore purchase. It's free on every device that uses the same Apple Account or Google account, and on iPhone for your family with Family Sharing."
+      a: "Open {app}, go to Settings and tap Restore purchase. It's free on every device that uses the same Apple Account, and for your family with Family Sharing."
 
 cta:
   title: "Your next round is on us"
@@ -151,7 +151,7 @@ footer:
   support: "Help and feedback"
   more_by: "More apps by {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, the Apple logo, iPhone, iPad and Apple Watch are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC."
+  trademark: "Apple, the Apple logo, iPhone, iPad and Apple Watch are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Android is a trademark of Google LLC."
 
 support:
   title: "Help and feedback"
@@ -175,7 +175,7 @@ support:
   in_app_title: "From the app"
   in_app_body: "In {app}, tap Settings, then Help and feedback. Your app version is added for you, which helps us fix problems faster."
   restore_title: "Restoring your purchase"
-  restore_body: "On a new phone, open {app}, go to Settings and tap Restore purchase. Make sure you're signed in with the same Apple Account or Google account you bought it with."
+  restore_body: "On a new phone, open {app}, go to Settings and tap Restore purchase. Make sure you're signed in with the same Apple Account you bought it with."
   join_title: "Joining a game"
   join_body: "Ask the host to tap Invite, then point your camera at the QR code, type the 6 letter code under Join a friend's game, or just open {app} nearby and wait for their game to appear."
 
@@ -201,7 +201,7 @@ privacy:
     <h2>Messages you send us</h2>
     <p>If you contact us from the app or this website, we receive your message, the email address you give us, and your app version and device type. We use them only to answer you.</p>
     <h2>Purchases</h2>
-    <p>Purchases are handled by Apple or Google. We never see your payment details.</p>
+    <p>Purchases are handled by Apple. We never see your payment details.</p>
     <h2>Children</h2>
     <p>{app} is suitable for all ages and collects no personal information from children.</p>
 

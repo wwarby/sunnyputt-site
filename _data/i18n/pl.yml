@@ -1,9 +1,9 @@
 "meta":
   "locale": "pl_PL"
-  "title": "Karta wyników do minigolfa na iPhone i Android | {app}"
+  "title": "Karta wyników do minigolfa na iPhone i iPad | {app}"
   "description": "Licz punkty w minigolfie bez ołówka. Duże przyciski, do 6 graczy, znajomi dołączają, skanując kod dowolnym telefonem, a wyniki widać na Apple Watch."
   "og_title": "{app}: karta wyników minigolfa"
-  "og_description": "Stuknij, by zapisać, zeskanuj, by dołączyć, pochwal się zwycięzcą. Najprostsza karta wyników do minigolfa na iPhone'a, Androida, iPada i Apple Watch."
+  "og_description": "Stuknij, by zapisać, zeskanuj, by dołączyć, pochwal się zwycięzcą. Najprostsza karta wyników do minigolfa na iPhone'a, iPada i Apple Watch."
   "og_image_alt": "Karta wyników {app} na telefonie z uśmiechniętą piłeczką golfową"
 "nav":
   "skip": "Przejdź do treści"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Pobierz z App Store"
   "play_badge_alt": "Pobierz z Google Play"
-  "platform": "iPhone, iPad, Apple Watch i Android"
+  "platform": "iPhone, iPad i Apple Watch"
   "language": "Język"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Licz z nadgarstka, a telefon zostaw w kieszeni. Obracaj Digital Crown, by zmieniać dołki."
   - "icon": "ipad"
     "title": "Duża tabela na tabletach"
-    "body": "Postaw iPada lub tablet z Androidem przy kasie i zobacz wszystkie wyniki ze wszystkich dołków naraz."
+    "body": "Postaw iPada przy kasie i zobacz wszystkie wyniki ze wszystkich dołków naraz."
   - "icon": "share"
     "title": "Pochwal się zwycięzcą"
     "body": "Na koniec {app} tworzy kolorową kartę z nagrodami jak Maszyna do asów i Gorąca seria, gotową na czat grupy."
@@ -102,7 +102,7 @@
   "free_price": "0 zł"
   "free_items":
   - "Dołącz do gry dowolnego znajomego"
-  - "Licz na iPhonie, Androidzie, iPadzie i Apple Watch"
+  - "Licz na iPhonie, iPadzie i Apple Watch albo w przeglądarce na każdym innym telefonie"
   - "Zapisuj i udostępniaj wyniki"
   "host_title": "Własne gry"
   "host_price": "{price} jednorazowo"
@@ -117,7 +117,7 @@
   - "q": "Czy {app} jest darmowa?"
     "a": "Pobranie {app} i dołączenie do gry znajomego jest darmowe. Aby zakładać własne gry, wystarczy jeden zakup za {price}, jednorazowo, bez subskrypcji i reklam."
   - "q": "Czy znajomi muszą coś pobierać?"
-    "a": "Nie. Skanują Twój kod aparatem telefonu. Na iPhonie {app} otwiera się od razu jako App Clip, a na Androidzie karta otwiera się w przeglądarce. Tak czy inaczej nic nie trzeba instalować. Jeśli chcą aplikację, jest darmowa."
+    "a": "Nie. Skanują Twój kod aparatem telefonu. Na iPhonie {app} otwiera się od razu jako App Clip, a na Androidzie karta otwiera się w przeglądarce. Tak czy inaczej nic nie trzeba instalować. Jeśli chcą aplikację na swoim iPhonie, jest darmowa."
   - "q": "Czy gracze z iPhone'ami i Androidami mogą grać razem?"
     "a": "Tak. Wszyscy widzą tę samą kartę na żywo, niezależnie od telefonu, a dołączyć może każdy, kto ma telefon i przeglądarkę."
   - "q": "Czy musimy trzymać się razem?"
@@ -131,7 +131,7 @@
   - "q": "Jak działa handicap?"
     "a": "Daj graczowi dodatkowe uderzenia, a na każdym dołku zostaną odjęte od jego wyniku, ale nigdy poniżej 1. Uczciwy sposób, by maluchy mogły pokonać dorosłych."
   - "q": "Kupiłem na innym urządzeniu. Jak to odzyskać?"
-    "a": "Otwórz {app}, przejdź do Ustawień i stuknij Przywróć zakup. To nic nie kosztuje na każdym urządzeniu z tym samym kontem Apple lub Google, a na iPhonie także dla rodziny przez Chmurę rodzinną."
+    "a": "Otwórz {app}, przejdź do Ustawień i stuknij Przywróć zakup. To nic nie kosztuje na każdym urządzeniu z tym samym kontem Apple, a także dla rodziny przez Chmurę rodzinną."
 "cta":
   "title": "Następna runda na nasz koszt"
   "body": "Pobierz {app}, zanim dotrzesz na pole. Założenie gry zajmuje dziesięć sekund."
@@ -140,7 +140,7 @@
   "support": "Pomoc i opinie"
   "more_by": "Więcej aplikacji od {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, logo Apple, iPhone, iPad i Apple Watch są znakami towarowymi Apple Inc. App Store jest znakiem usługowym Apple Inc. Google Play i logo Google Play są znakami towarowymi Google LLC."
+  "trademark": "Apple, logo Apple, iPhone, iPad i Apple Watch są znakami towarowymi Apple Inc. App Store jest znakiem usługowym Apple Inc. Android jest znakiem towarowym Google LLC."
 "support":
   "title": "Pomoc i opinie"
   "meta_description": "Pomoc z {app}, propozycje ulepszeń i zgłaszanie problemów. Czytamy każdą wiadomość."
@@ -163,7 +163,7 @@
   "in_app_title": "Z aplikacji"
   "in_app_body": "W {app} stuknij Ustawienia, a potem Pomoc i opinie. Wersja aplikacji zostanie dodana automatycznie, co pomaga nam szybciej naprawiać błędy."
   "restore_title": "Przywracanie zakupu"
-  "restore_body": "Na nowym telefonie otwórz {app}, przejdź do Ustawień i stuknij Przywróć zakup. Upewnij się, że jesteś zalogowany na to samo konto Apple lub Google, którego użyłeś do zakupu."
+  "restore_body": "Na nowym telefonie otwórz {app}, przejdź do Ustawień i stuknij Przywróć zakup. Upewnij się, że jesteś zalogowany na to samo konto Apple, którego użyłeś do zakupu."
   "join_title": "Dołączanie do gry"
   "join_body": "Poproś organizatora, by stuknął Zaproś, i skieruj aparat na kod QR, wpisz 6-znakowy kod w Dołącz do gry znajomego albo otwórz {app} w pobliżu i poczekaj, aż gra się pojawi."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Wiadomości do nas</h2>
     <p>Jeśli piszesz do nas z aplikacji lub z tej strony, otrzymujemy wiadomość, podany adres e-mail, wersję aplikacji i typ urządzenia. Używamy ich tylko, by Ci odpowiedzieć.</p>
     <h2>Zakupy</h2>
-    <p>Zakupy obsługuje Apple lub Google. Nigdy nie widzimy Twoich danych płatniczych.</p>
+    <p>Zakupy obsługuje Apple. Nigdy nie widzimy Twoich danych płatniczych.</p>
     <h2>Dzieci</h2>
     <p>{app} jest odpowiednia dla każdego wieku i nie zbiera danych osobowych dzieci.</p>
 "join":

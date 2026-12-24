@@ -92,7 +92,7 @@
         <canvas class="play__confetti" data-confetti aria-hidden="true"></canvas>
       </section>
 
-      <section class="invite__apps" data-apps hidden>
+      <section{% unless site.store.play_url %} data-no-android{% endunless %} class="invite__apps" data-apps hidden>
         <h2 class="invite__apps-title">{{ t.join.app_title }}</h2>
         <p>{{ t.join.app_body }}</p>
         <button class="invite__code" type="button" data-copy hidden>

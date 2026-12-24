@@ -1,9 +1,9 @@
 meta:
   locale: ms_MY
-  title: "Kad skor golf mini untuk iPhone dan Android | {app}"
+  title: "Kad skor golf mini untuk iPhone dan iPad | {app}"
   description: "Catat skor golf mini tanpa pensel. Butang besar, sehingga 6 pemain, kawan menyertai dengan mengimbas kod dari mana-mana telefon, dan skor pada Apple Watch."
   og_title: "{app}: kad skor golf mini"
-  og_description: "Ketik untuk catat, imbas untuk sertai, kongsi pemenang. Kad skor golf mini paling mudah untuk iPhone, Android, iPad dan Apple Watch."
+  og_description: "Ketik untuk catat, imbas untuk sertai, kongsi pemenang. Kad skor golf mini paling mudah untuk iPhone, iPad dan Apple Watch."
   og_image_alt: "Kad skor {app} pada telefon, dengan bola golf yang tersenyum"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Muat turun di App Store"
   play_badge_alt: "Dapatkannya di Google Play"
-  platform: "iPhone, iPad, Apple Watch dan Android"
+  platform: "iPhone, iPad dan Apple Watch"
   language: "Bahasa"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Catat skor dari pergelangan tangan dan biarkan telefon dalam poket. Putar Digital Crown untuk menukar lubang."
     - icon: ipad
       title: "Jadual besar pada tablet"
-      body: "Letakkan iPad atau tablet Android di kaunter dan lihat setiap skor untuk setiap lubang sekali gus."
+      body: "Letakkan iPad di kaunter dan lihat setiap skor untuk setiap lubang sekali gus."
     - icon: share
       title: "Kongsi pemenang"
       body: "Selesai, dan {app} menghasilkan gambar kad skor yang ceria, dengan anugerah seperti Ace Machine dan Hot Streak, sedia untuk sembang kumpulan."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Sertai permainan mana-mana kawan"
-    - "Catat skor pada iPhone, Android, iPad dan Apple Watch"
+    - "Catat skor pada iPhone, iPad dan Apple Watch, atau dalam pelayar pada mana-mana telefon lain"
     - "Simpan dan kongsi keputusan anda"
   host_title: "Anjurkan permainan sendiri"
   host_price: "{price} sekali"
@@ -122,7 +122,7 @@ faq:
     - q: "Adakah {app} percuma?"
       a: "Memuat turun {app} dan menyertai permainan kawan adalah percuma. Untuk memulakan permainan sendiri, ada satu pembelian {price}, sekali sahaja, tanpa langganan dan tanpa iklan."
     - q: "Perlukah kawan saya memuat turun apa-apa?"
-      a: "Tidak. Mereka mengimbas kod anda dengan kamera telefon. Pada iPhone {app} dibuka serta-merta sebagai App Clip, dan pada Android kad skor dibuka dalam pelayar. Tiada apa untuk dipasang. Jika mahu aplikasinya, ia percuma."
+      a: "Tidak. Mereka mengimbas kod anda dengan kamera telefon. Pada iPhone {app} dibuka serta-merta sebagai App Clip, dan pada Android kad skor dibuka dalam pelayar. Tiada apa untuk dipasang. Jika mahu aplikasinya pada iPhone mereka, ia percuma."
     - q: "Bolehkah pemain iPhone dan Android bermain bersama?"
       a: "Boleh. Semua orang nampak kad skor yang sama secara langsung, apa pun telefon mereka, dan sesiapa yang ada telefon dan pelayar boleh menyertai."
     - q: "Perlukah kami kekal berdekatan?"
@@ -136,7 +136,7 @@ faq:
     - q: "Bagaimana handikap berfungsi?"
       a: "Beri pemain pukulan bonus dan sebanyak itu ditolak daripada skornya pada setiap lubang, tetapi tidak pernah di bawah 1. Cara adil untuk si kecil mengalahkan orang dewasa."
     - q: "Saya membelinya pada peranti lain. Bagaimana mendapatkannya semula?"
-      a: "Buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Ia percuma pada setiap peranti dengan Akaun Apple atau Akaun Google yang sama, dan pada iPhone untuk keluarga anda melalui Perkongsian Keluarga."
+      a: "Buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Ia percuma pada setiap peranti dengan Akaun Apple yang sama, dan untuk keluarga anda melalui Perkongsian Keluarga."
 
 cta:
   title: "Pusingan seterusnya kami belanja"
@@ -147,7 +147,7 @@ footer:
   support: "Bantuan dan maklum balas"
   more_by: "Lebih banyak aplikasi oleh {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, logo Apple, iPhone, iPad dan Apple Watch ialah tanda dagangan Apple Inc. App Store ialah tanda perkhidmatan Apple Inc. Google Play dan logo Google Play ialah tanda dagangan Google LLC."
+  trademark: "Apple, logo Apple, iPhone, iPad dan Apple Watch ialah tanda dagangan Apple Inc. App Store ialah tanda perkhidmatan Apple Inc. Android ialah tanda dagangan Google LLC."
 
 support:
   title: "Bantuan dan maklum balas"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Dari aplikasi"
   in_app_body: "Dalam {app}, ketik Tetapan, kemudian Bantuan dan maklum balas. Versi aplikasi anda ditambah secara automatik, yang membantu kami membetulkan masalah dengan lebih pantas."
   restore_title: "Memulihkan pembelian"
-  restore_body: "Pada telefon baharu, buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Pastikan anda log masuk dengan Akaun Apple atau Akaun Google yang sama seperti semasa membeli."
+  restore_body: "Pada telefon baharu, buka {app}, pergi ke Tetapan dan ketik Pulihkan pembelian. Pastikan anda log masuk dengan Akaun Apple yang sama seperti semasa membeli."
   join_title: "Menyertai permainan"
   join_body: "Minta hos mengetik Jemput, kemudian halakan kamera ke kod QR, taip kod 6 huruf di Sertai permainan kawan, atau buka sahaja {app} berdekatan dan tunggu permainan mereka muncul."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Mesej yang anda hantar</h2>
     <p>Jika anda menghubungi kami dari aplikasi atau laman web ini, kami menerima mesej anda, alamat e-mel yang anda berikan, serta versi aplikasi dan jenis peranti. Kami hanya menggunakannya untuk membalas anda.</p>
     <h2>Pembelian</h2>
-    <p>Pembelian dikendalikan oleh Apple atau Google. Kami tidak pernah melihat butiran pembayaran anda.</p>
+    <p>Pembelian dikendalikan oleh Apple. Kami tidak pernah melihat butiran pembayaran anda.</p>
     <h2>Kanak-kanak</h2>
     <p>{app} sesuai untuk semua peringkat umur dan tidak mengumpul maklumat peribadi daripada kanak-kanak.</p>
 

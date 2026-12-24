@@ -1,9 +1,9 @@
 meta:
   locale: lv_LV
-  title: "Minigolfa rezultātu kartīte iPhone un Android | {app}"
+  title: "Minigolfa rezultātu kartīte iPhone un iPad | {app}"
   description: "Skaiti minigolfa punktus bez zīmuļa. Lielas pogas, līdz 6 spēlētājiem, draugi pievienojas, noskenējot kodu ar jebkuru tālruni, un rezultāti Apple Watch."
   og_title: "{app}: minigolfa rezultātu kartīte"
-  og_description: "Pieskaries, lai ierakstītu, skenē, lai pievienotos, dalies ar uzvarētāju. Vienkāršākā minigolfa rezultātu kartīte iPhone, Android, iPad un Apple Watch."
+  og_description: "Pieskaries, lai ierakstītu, skenē, lai pievienotos, dalies ar uzvarētāju. Vienkāršākā minigolfa rezultātu kartīte iPhone, iPad un Apple Watch."
   og_image_alt: "{app} rezultātu kartīte tālrunī ar smaidošu golfa bumbiņu"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Lejupielādēt App Store"
   play_badge_alt: "Pieejams Google Play"
-  platform: "iPhone, iPad, Apple Watch un Android"
+  platform: "iPhone, iPad un Apple Watch"
   language: "Valoda"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Skaiti no plaukstas locītavas un atstāj tālruni kabatā. Pagriez Digital Crown, lai mainītu laukumu."
     - icon: ipad
       title: "Liela tabula planšetēs"
-      body: "Noliec iPad vai Android planšeti pie letes un redzi visus visu laukumu rezultātus uzreiz."
+      body: "Noliec iPad pie letes un redzi visus visu laukumu rezultātus uzreiz."
     - icon: share
       title: "Dalies ar uzvarētāju"
       body: "Beigās {app} izveido spilgtu kartītes attēlu ar apbalvojumiem, piemēram, Ace Machine un Hot Streak, gatavu grupas tērzēšanai."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Pievienojies jebkura drauga spēlei"
-    - "Skaiti iPhone, Android, iPad un Apple Watch"
+    - "Skaiti iPhone, iPad un Apple Watch vai pārlūkā jebkurā citā tālrunī"
     - "Saglabā un dalies ar rezultātiem"
   host_title: "Rīko savas spēles"
   host_price: "{price} vienreiz"
@@ -122,7 +122,7 @@ faq:
     - q: "Vai {app} ir bez maksas?"
       a: "Lejupielādēt {app} un pievienoties drauga spēlei ir bez maksas. Lai sāktu savas spēles, ir viens {price} pirkums, vienreiz, bez abonementa un bez reklāmām."
     - q: "Vai maniem draugiem kaut kas jālejupielādē?"
-      a: "Nē. Viņi noskenē tavu kodu ar tālruņa kameru. iPhone {app} uzreiz atveras kā App Clip, bet Android pārlūkā atveras rezultātu kartīte. Nekas nav jāinstalē. Ja viņi grib lietotni, tā ir bez maksas."
+      a: "Nē. Viņi noskenē tavu kodu ar tālruņa kameru. iPhone {app} uzreiz atveras kā App Clip, bet Android pārlūkā atveras rezultātu kartīte. Nekas nav jāinstalē. Ja viņi grib lietotni savā iPhone, tā ir bez maksas."
     - q: "Vai iPhone un Android spēlētāji var spēlēt kopā?"
       a: "Jā. Visi tiešraidē redz to pašu kartīti, lai kāds būtu viņu tālrunis, un pievienoties var ikviens ar tālruni un pārlūku."
     - q: "Vai mums jāpaliek tuvu kopā?"
@@ -136,7 +136,7 @@ faq:
     - q: "Kā darbojas priekšrocība?"
       a: "Dod spēlētājam bonusa sitienus, un tik daudz tiek atņemts no viņa rezultāta katrā laukumā, bet nekad zem 1. Godīgs veids, kā mazajiem uzvarēt lielos."
     - q: "Nopirku citā ierīcē. Kā to atgūt?"
-      a: "Atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Tas ir bez maksas katrā ierīcē ar to pašu Apple vai Google kontu, bet iPhone arī ģimenei ar Ģimenes koplietošanu."
+      a: "Atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Tas ir bez maksas katrā ierīcē ar to pašu Apple kontu, kā arī ģimenei ar Ģimenes koplietošanu."
 
 cta:
   title: "Nākamais raunds uz mūsu rēķina"
@@ -147,7 +147,7 @@ footer:
   support: "Palīdzība un atsauksmes"
   more_by: "Vairāk {developer} lietotņu"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple logotips, iPhone, iPad un Apple Watch ir Apple Inc. preču zīmes. App Store ir Apple Inc. pakalpojumu zīme. Google Play un Google Play logotips ir Google LLC preču zīmes."
+  trademark: "Apple, Apple logotips, iPhone, iPad un Apple Watch ir Apple Inc. preču zīmes. App Store ir Apple Inc. pakalpojumu zīme. Android ir Google LLC preču zīme."
 
 support:
   title: "Palīdzība un atsauksmes"
@@ -171,7 +171,7 @@ support:
   in_app_title: "No lietotnes"
   in_app_body: "{app} pieskaries Iestatījumi, tad Palīdzība un atsauksmes. Lietotnes versija tiek pievienota automātiski, kas palīdz mums ātrāk labot problēmas."
   restore_title: "Pirkuma atjaunošana"
-  restore_body: "Jaunajā tālrunī atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Pārliecinies, ka esi pierakstījies ar to pašu Apple vai Google kontu, ar kuru pirki."
+  restore_body: "Jaunajā tālrunī atver {app}, ej uz Iestatījumiem un pieskaries Atjaunot pirkumu. Pārliecinies, ka esi pierakstījies ar to pašu Apple kontu, ar kuru pirki."
   join_title: "Pievienošanās spēlei"
   join_body: "Palūdz rīkotājam pieskarties Uzaicināt, tad pavērs kameru pret QR kodu, ievadi 6 burtu kodu sadaļā Pievienoties drauga spēlei vai vienkārši atver {app} tuvumā un gaidi, līdz spēle parādās."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Ziņas, ko mums sūti</h2>
     <p>Ja sazinies ar mums no lietotnes vai šīs vietnes, mēs saņemam tavu ziņu, norādīto e-pasta adresi, lietotnes versiju un ierīces veidu. Mēs tos izmantojam tikai, lai tev atbildētu.</p>
     <h2>Pirkumi</h2>
-    <p>Pirkumus apstrādā Apple vai Google. Mēs nekad neredzam tavus maksājumu datus.</p>
+    <p>Pirkumus apstrādā Apple. Mēs nekad neredzam tavus maksājumu datus.</p>
     <h2>Bērni</h2>
     <p>{app} ir piemērota visām vecuma grupām un nevāc nekādu bērnu personisko informāciju.</p>
 

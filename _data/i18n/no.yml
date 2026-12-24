@@ -1,9 +1,9 @@
 "meta":
   "locale": "nb_NO"
-  "title": "Minigolf-scorekort: app for iPhone og Android | {app}"
+  "title": "Minigolf-scorekort: app for iPhone og iPad | {app}"
   "description": "Før poeng i minigolf uten blyant. Store knapper, opptil 6 spillere, venner blir med ved å skanne en kode, og du ser poengene på Apple Watch."
   "og_title": "{app}: scorekortet for minigolf"
-  "og_description": "Trykk for å føre poeng, skann for å bli med, del vinneren. Det enkleste minigolf-scorekortet for iPhone, Android, iPad og Apple Watch."
+  "og_description": "Trykk for å føre poeng, skann for å bli med, del vinneren. Det enkleste minigolf-scorekortet for iPhone, iPad og Apple Watch."
   "og_image_alt": "{app}-scorekortet på en mobil, med en smilende golfball"
 "nav":
   "skip": "Gå til innholdet"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Last ned fra App Store"
   "play_badge_alt": "Last ned på Google Play"
-  "platform": "iPhone, iPad, Apple Watch og Android"
+  "platform": "iPhone, iPad og Apple Watch"
   "language": "Språk"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Eventyrgolf"
@@ -85,7 +85,7 @@
     "body": "Tell fra håndleddet og la telefonen ligge i lomma. Vri på Digital Crown for å bytte hull."
   - "icon": "ipad"
     "title": "Stor tabell på nettbrett"
-    "body": "Sett en iPad eller et Android-nettbrett ved kassa og se alle poeng for alle hull på en gang."
+    "body": "Sett en iPad ved kassa og se alle poeng for alle hull på en gang."
   - "icon": "share"
     "title": "Del vinneren"
     "body": "Til slutt lager {app} et fargerikt scorekort med priser som Ess-maskinen og Het rekke, klart for gruppechatten."
@@ -102,7 +102,7 @@
   "free_price": "0 kr"
   "free_items":
   - "Bli med i enhver venns spill"
-  - "Før poeng på iPhone, Android, iPad og Apple Watch"
+  - "Før poeng på iPhone, iPad og Apple Watch, eller i nettleseren på en hvilken som helst annen telefon"
   - "Lagre og del resultatene"
   "host_title": "Start egne spill"
   "host_price": "{price} én gang"
@@ -117,7 +117,7 @@
   - "q": "Er {app} gratis?"
     "a": "Det er gratis å laste ned {app} og bli med i en venns spill. For å starte egne spill er det ett kjøp på {price}, én gang, uten abonnement og uten reklame."
   - "q": "Må vennene mine laste ned noe?"
-    "a": "Nei. De skanner koden din med mobilkameraet. På iPhone åpnes {app} med en gang som App Clip, og på Android åpnes et scorekort i nettleseren. Ingenting må installeres. Vil de ha appen, er den gratis."
+    "a": "Nei. De skanner koden din med mobilkameraet. På iPhone åpnes {app} med en gang som App Clip, og på Android åpnes et scorekort i nettleseren. Ingenting må installeres. Vil de ha appen på sin iPhone, er den gratis."
   - "q": "Kan iPhone- og Android-spillere spille sammen?"
     "a": "Ja. Alle ser det samme scorekortet live, uansett mobil, og alle med en mobil og en nettleser kan bli med."
   - "q": "Må vi holde sammen?"
@@ -131,7 +131,7 @@
   - "q": "Hvordan fungerer handicap?"
     "a": "Gi en spiller bonusslag, så trekkes de fra på hvert hull, men aldri under 1. En rettferdig måte for de små å slå de store."
   - "q": "Jeg kjøpte på en annen enhet. Hvordan får jeg det tilbake?"
-    "a": "Åpne {app}, gå til Innstillinger og trykk på Gjenopprett kjøp. Det er gratis på alle enheter med samme Apple-konto eller Google-konto, og på iPhone for familien med Familiedeling."
+    "a": "Åpne {app}, gå til Innstillinger og trykk på Gjenopprett kjøp. Det er gratis på alle enheter med samme Apple-konto, og for familien med Familiedeling."
 "cta":
   "title": "Neste runde spanderer vi"
   "body": "Last ned {app} før du kommer til banen. Det tar ti sekunder å starte et spill."
@@ -140,7 +140,7 @@
   "support": "Hjelp og tilbakemelding"
   "more_by": "Flere apper fra {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, Apple-logoen, iPhone, iPad og Apple Watch er varemerker som tilhører Apple Inc. App Store er et tjenestemerke som tilhører Apple Inc. Google Play og Google Play-logoen er varemerker som tilhører Google LLC."
+  "trademark": "Apple, Apple-logoen, iPhone, iPad og Apple Watch er varemerker som tilhører Apple Inc. App Store er et tjenestemerke som tilhører Apple Inc. Android er et varemerke som tilhører Google LLC."
 "support":
   "title": "Hjelp og tilbakemelding"
   "meta_description": "Få hjelp med {app}, foreslå en forbedring eller meld fra om et problem. Vi leser hver melding."
@@ -163,7 +163,7 @@
   "in_app_title": "Fra appen"
   "in_app_body": "Trykk på Innstillinger i {app} og deretter Hjelp og tilbakemelding. Appversjonen legges ved automatisk, noe som hjelper oss å rette feil raskere."
   "restore_title": "Gjenopprette kjøpet"
-  "restore_body": "Åpne {app} på den nye mobilen, gå til Innstillinger og trykk på Gjenopprett kjøp. Sørg for at du er logget på med samme Apple-konto eller Google-konto som du kjøpte med."
+  "restore_body": "Åpne {app} på den nye mobilen, gå til Innstillinger og trykk på Gjenopprett kjøp. Sørg for at du er logget på med samme Apple-konto som du kjøpte med."
   "join_title": "Bli med i et spill"
   "join_body": "Be verten trykke på Inviter, og pek kameraet mot QR-koden, skriv den sekstegnskoden under Bli med i en venns spill, eller åpne {app} i nærheten og vent til spillet dukker opp."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Meldinger du sender oss</h2>
     <p>Hvis du kontakter oss fra appen eller dette nettstedet, mottar vi meldingen, e-postadressen du oppgir, appversjon og enhetstype. Vi bruker dem bare til å svare deg.</p>
     <h2>Kjøp</h2>
-    <p>Kjøp håndteres av Apple eller Google. Vi ser aldri betalingsopplysningene dine.</p>
+    <p>Kjøp håndteres av Apple. Vi ser aldri betalingsopplysningene dine.</p>
     <h2>Barn</h2>
     <p>{app} passer for alle aldre og samler ikke inn personopplysninger om barn.</p>
 "join":

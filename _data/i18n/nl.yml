@@ -1,9 +1,9 @@
 "meta":
   "locale": "nl_NL"
-  "title": "Minigolf-scorekaart: app voor iPhone en Android | {app}"
+  "title": "Minigolf-scorekaart: app voor iPhone en iPad | {app}"
   "description": "Houd minigolfscores bij zonder potlood. Grote knoppen, tot 6 spelers, vrienden doen mee door een code te scannen en scores op je Apple Watch."
   "og_title": "{app}: de midgetgolf scorekaart"
-  "og_description": "Tik om te scoren, scan om mee te doen, deel de winnaar. De simpelste minigolf-scorekaart voor iPhone, Android, iPad en Apple Watch."
+  "og_description": "Tik om te scoren, scan om mee te doen, deel de winnaar. De simpelste minigolf-scorekaart voor iPhone, iPad en Apple Watch."
   "og_image_alt": "De {app}-scorekaart op een telefoon, met een lachende golfbal"
 "nav":
   "skip": "Naar de inhoud"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Download in de App Store"
   "play_badge_alt": "Ontdek het op Google Play"
-  "platform": "iPhone, iPad, Apple Watch en Android"
+  "platform": "iPhone, iPad en Apple Watch"
   "language": "Taal"
 "hero":
   "eyebrow": "Midgetgolf · Minigolf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Scoor vanaf je pols en houd je telefoon in je zak. Draai aan de Digital Crown om van hole te wisselen."
   - "icon": "ipad"
     "title": "Grote tabel op tablets"
-    "body": "Zet een iPad of Android-tablet bij de kassa en zie alle scores van alle holes in één keer."
+    "body": "Zet een iPad bij de kassa en zie alle scores van alle holes in één keer."
   - "icon": "share"
     "title": "Deel de winnaar"
     "body": "Aan het eind maakt {app} een kleurrijke scorekaart met prijzen als Ace-machine en Hete Reeks, klaar voor de groepsapp."
@@ -102,7 +102,7 @@
   "free_price": "€ 0"
   "free_items":
   - "Doe mee met het spel van elke vriend"
-  - "Scoor op iPhone, Android, iPad en Apple Watch"
+  - "Scoor op iPhone, iPad en Apple Watch, of in de browser op elke andere telefoon"
   - "Bewaar en deel je uitslagen"
   "host_title": "Start je eigen spellen"
   "host_price": "{price} eenmalig"
@@ -117,7 +117,7 @@
   - "q": "Is {app} gratis?"
     "a": "{app} downloaden en meedoen met een vriend is gratis. Om zelf spellen te starten is er één aankoop van {price}, eenmalig, zonder abonnement en zonder reclame."
   - "q": "Moeten mijn vrienden iets downloaden?"
-    "a": "Nee. Ze scannen je code met de camera van hun telefoon. Op iPhone opent {app} meteen als App Clip, op Android opent een scorekaart in de browser. Hoe dan ook hoeft er niets geïnstalleerd te worden. Willen ze de app, dan is die gratis."
+    "a": "Nee. Ze scannen je code met de camera van hun telefoon. Op iPhone opent {app} meteen als App Clip, op Android opent een scorekaart in de browser. Hoe dan ook hoeft er niets geïnstalleerd te worden. Willen ze de app op hun iPhone, dan is die gratis."
   - "q": "Kunnen iPhone- en Android-spelers samen spelen?"
     "a": "Ja. Iedereen ziet live dezelfde scorekaart, welke telefoon ze ook hebben, en iedereen met een telefoon en een browser kan meedoen."
   - "q": "Moeten we bij elkaar blijven?"
@@ -131,7 +131,7 @@
   - "q": "Hoe werkt handicap?"
     "a": "Geef een speler bonusslagen en die gaan op elke hole van de score af, maar nooit onder 1. Een eerlijke manier om de kleintjes de groten te laten verslaan."
   - "q": "Ik heb hem op een ander apparaat gekocht. Hoe krijg ik hem terug?"
-    "a": "Open {app}, ga naar Instellingen en tik op Aankoop herstellen. Dat is gratis op elk apparaat met hetzelfde Apple- of Google-account, en op iPhone voor je gezin met Delen met gezin."
+    "a": "Open {app}, ga naar Instellingen en tik op Aankoop herstellen. Dat is gratis op elk apparaat met hetzelfde Apple-account, en voor je gezin met Delen met gezin."
 "cta":
   "title": "De volgende ronde is van ons"
   "body": "Download {app} voordat je bij de baan bent. Een spel starten duurt tien seconden."
@@ -140,7 +140,7 @@
   "support": "Hulp en feedback"
   "more_by": "Meer apps van {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, het Apple-logo, iPhone, iPad en Apple Watch zijn handelsmerken van Apple Inc. App Store is een dienstmerk van Apple Inc. Google Play en het Google Play-logo zijn handelsmerken van Google LLC."
+  "trademark": "Apple, het Apple-logo, iPhone, iPad en Apple Watch zijn handelsmerken van Apple Inc. App Store is een dienstmerk van Apple Inc. Android is een handelsmerk van Google LLC."
 "support":
   "title": "Hulp en feedback"
   "meta_description": "Krijg hulp met {app}, stel een verbetering voor of meld een probleem. We lezen elk bericht."
@@ -163,7 +163,7 @@
   "in_app_title": "Vanuit de app"
   "in_app_body": "Tik in {app} op Instellingen en dan op Hulp en feedback. Je appversie wordt meegestuurd, zodat we problemen sneller oplossen."
   "restore_title": "Je aankoop herstellen"
-  "restore_body": "Open {app} op de nieuwe telefoon, ga naar Instellingen en tik op Aankoop herstellen. Zorg dat je bent ingelogd met hetzelfde Apple- of Google-account waarmee je hebt gekocht."
+  "restore_body": "Open {app} op de nieuwe telefoon, ga naar Instellingen en tik op Aankoop herstellen. Zorg dat je bent ingelogd met hetzelfde Apple-account waarmee je hebt gekocht."
   "join_title": "Meedoen met een spel"
   "join_body": "Vraag de organisator op Uitnodigen te tikken, richt dan je camera op de QR-code, typ de code van 6 tekens bij Meedoen met een vriend, of open {app} in de buurt en wacht tot het spel verschijnt."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Berichten die je ons stuurt</h2>
     <p>Als je ons schrijft vanuit de app of deze website, ontvangen we je bericht, het e-mailadres dat je opgeeft, je appversie en apparaattype. We gebruiken ze alleen om je te antwoorden.</p>
     <h2>Aankopen</h2>
-    <p>Aankopen worden afgehandeld door Apple of Google. Wij zien je betaalgegevens nooit.</p>
+    <p>Aankopen worden afgehandeld door Apple. Wij zien je betaalgegevens nooit.</p>
     <h2>Kinderen</h2>
     <p>{app} is geschikt voor alle leeftijden en verzamelt geen persoonsgegevens van kinderen.</p>
 "join":

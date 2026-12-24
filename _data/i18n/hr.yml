@@ -1,9 +1,9 @@
 "meta":
   "locale": "hr_HR"
-  "title": "Kartica rezultata za minigolf: iPhone, Android | {app}"
+  "title": "Kartica rezultata za minigolf: iPhone, iPad | {app}"
   "description": "Vodite rezultat u minigolfu bez olovke. Veliki, prijateljski gumbi, do 6 igrača, prijatelji se pridružuju skeniranjem koda i rezultati na Apple Watchu."
   "og_title": "{app}: kartica rezultata za mini golf"
-  "og_description": "Dodirnite za bod, skenirajte za pridruživanje, podijelite pobjednika. Najjednostavnija kartica rezultata za minigolf na iPhoneu, Androidu, iPadu i Apple Watchu."
+  "og_description": "Dodirnite za bod, skenirajte za pridruživanje, podijelite pobjednika. Najjednostavnija kartica rezultata za minigolf na iPhoneu, iPadu i Apple Watchu."
   "og_image_alt": "Kartica rezultata {app} na mobitelu, s nasmiješenom lopticom za golf"
 "nav":
   "skip": "Preskoči na sadržaj"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Preuzmite na App Storeu"
   "play_badge_alt": "Nabavite na Google Playu"
-  "platform": "iPhone, iPad, Apple Watch i Android"
+  "platform": "iPhone, iPad i Apple Watch"
   "language": "Jezik"
 "hero":
   "eyebrow": "Mini golf · Crazy golf · Pustolovni golf"
@@ -85,7 +85,7 @@
     "body": "Bilježite sa zapešća, a mobitel neka ostane u džepu. Okrenite Digital Crown za promjenu rupe."
   - "icon": "ipad"
     "title": "Velika tablica na tabletima"
-    "body": "Stavite iPad ili Android tablet na recepciju i vidite sve rezultate svih rupa odjednom."
+    "body": "Stavite iPad na recepciju i vidite sve rezultate svih rupa odjednom."
   - "icon": "share"
     "title": "Pohvalite se pobjednikom"
     "body": "Na kraju {app} izrađuje šarenu karticu s nagradama kao što su Stroj za aseve i Vruća serija, spremnu za grupni chat."
@@ -102,7 +102,7 @@
   "free_price": "0 €"
   "free_items":
   - "Pridružite se igri bilo kojeg prijatelja"
-  - "Bilježite na iPhoneu, Androidu, iPadu i Apple Watchu"
+  - "Bilježite na iPhoneu, iPadu i Apple Watchu ili u pregledniku na bilo kojem drugom mobitelu"
   - "Čuvajte i dijelite rezultate"
   "host_title": "Vlastite igre"
   "host_price": "{price} jednom"
@@ -117,7 +117,7 @@
   - "q": "Je li {app} besplatan?"
     "a": "Preuzimanje aplikacije {app} i pridruživanje igri prijatelja su besplatni. Za pokretanje vlastitih igara postoji jedna kupnja od {price}, jednom, bez pretplate i oglasa."
   - "q": "Moraju li moji prijatelji nešto preuzeti?"
-    "a": "Ne. Skeniraju vaš kod kamerom mobitela. Na iPhoneu se {app} odmah otvara kao App Clip, a na Androidu se kartica otvara u pregledniku. Ni u jednom slučaju ne treba ništa instalirati. Ako žele aplikaciju, besplatna je."
+    "a": "Ne. Skeniraju vaš kod kamerom mobitela. Na iPhoneu se {app} odmah otvara kao App Clip, a na Androidu se kartica otvara u pregledniku. Ni u jednom slučaju ne treba ništa instalirati. Ako žele aplikaciju na svom iPhoneu, besplatna je."
   - "q": "Mogu li igrači s iPhoneom i Androidom igrati zajedno?"
     "a": "Da. Svi vide istu karticu uživo, bez obzira na mobitel, a pridružiti se može svatko s mobitelom i preglednikom."
   - "q": "Moramo li ostati zajedno?"
@@ -131,7 +131,7 @@
   - "q": "Kako radi hendikep?"
     "a": "Dajte igraču bonus udarce i oduzimaju mu se od rezultata na svakoj rupi, ali nikad ispod 1. Pošten način da mali pobijede velike."
   - "q": "Kupio sam na drugom uređaju. Kako to vratiti?"
-    "a": "Otvorite {app}, idite u Postavke i dodirnite Vrati kupnju. Besplatno je na svim uređajima s istim Apple ili Google računom, a na iPhoneu i za obitelj putem Dijeljenja s obitelji."
+    "a": "Otvorite {app}, idite u Postavke i dodirnite Vrati kupnju. Besplatno je na svim uređajima s istim Apple računom, a i za obitelj putem Dijeljenja s obitelji."
 "cta":
   "title": "Sljedeća runda je na nama"
   "body": "Preuzmite {app} prije nego stignete na teren. Pokretanje igre traje deset sekundi."
@@ -140,7 +140,7 @@
   "support": "Pomoć i povratne informacije"
   "more_by": "Više aplikacija od {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, logotip Apple, iPhone, iPad i Apple Watch zaštitni su znakovi tvrtke Apple Inc. App Store je uslužni znak tvrtke Apple Inc. Google Play i logotip Google Play zaštitni su znakovi tvrtke Google LLC."
+  "trademark": "Apple, logotip Apple, iPhone, iPad i Apple Watch zaštitni su znakovi tvrtke Apple Inc. App Store je uslužni znak tvrtke Apple Inc. Android je zaštitni znak tvrtke Google LLC."
 "support":
   "title": "Pomoć i povratne informacije"
   "meta_description": "Dobijte pomoć s aplikacijom {app}, predložite poboljšanje ili prijavite problem. Čitamo svaku poruku."
@@ -163,7 +163,7 @@
   "in_app_title": "Iz aplikacije"
   "in_app_body": "U aplikaciji {app} dodirnite Postavke, zatim Pomoć i povratne informacije. Verzija aplikacije dodaje se automatski, što nam pomaže brže riješiti probleme."
   "restore_title": "Vraćanje kupnje"
-  "restore_body": "Na novom mobitelu otvorite {app}, idite u Postavke i dodirnite Vrati kupnju. Provjerite jeste li prijavljeni istim Apple ili Google računom s kojim ste kupili."
+  "restore_body": "Na novom mobitelu otvorite {app}, idite u Postavke i dodirnite Vrati kupnju. Provjerite jeste li prijavljeni istim Apple računom s kojim ste kupili."
   "join_title": "Pridruživanje igri"
   "join_body": "Zamolite organizatora da dodirne Pozovi, zatim usmjerite kameru na QR kod, upišite kod od 6 znakova u Pridruži se igri prijatelja ili otvorite {app} u blizini i pričekajte da se igra pojavi."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Poruke koje nam šaljete</h2>
     <p>Ako nam pišete iz aplikacije ili s ove stranice, primamo vašu poruku, adresu e-pošte koju navedete, verziju aplikacije i vrstu uređaja. Koristimo ih samo za odgovor.</p>
     <h2>Kupnje</h2>
-    <p>Kupnje obrađuju Apple ili Google. Nikad ne vidimo vaše podatke o plaćanju.</p>
+    <p>Kupnje obrađuje Apple. Nikad ne vidimo vaše podatke o plaćanju.</p>
     <h2>Djeca</h2>
     <p>{app} je prikladan za sve uzraste i ne prikuplja osobne podatke djece.</p>
 "join":

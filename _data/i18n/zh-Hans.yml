@@ -1,9 +1,9 @@
 "meta":
   "locale": "zh_CN"
-  "title": "迷你高尔夫记分卡应用（iPhone 和 Android） | {app}"
+  "title": "迷你高尔夫记分卡应用（iPhone 和 iPad） | {app}"
   "description": "打迷你高尔夫不用纸笔记分。大按钮好用，最多 6 位玩家，朋友扫码即可加入，Apple Watch 上也能看分数。"
   "og_title": "{app}：迷你高尔夫记分卡"
-  "og_description": "轻点记分，扫码加入，分享赢家。最简单的迷你高尔夫计分卡，支持 iPhone、Android、iPad 和 Apple Watch。"
+  "og_description": "轻点记分，扫码加入，分享赢家。最简单的迷你高尔夫计分卡，支持 iPhone、iPad 和 Apple Watch。"
   "og_image_alt": "手机上的 {app} 计分卡，旁边是一个微笑的高尔夫球"
 "nav":
   "skip": "跳到内容"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "在 App Store 下载"
   "play_badge_alt": "在 Google Play 上下载"
-  "platform": "iPhone、iPad、Apple Watch 和 Android"
+  "platform": "iPhone、iPad 和 Apple Watch"
   "language": "语言"
 "hero":
   "eyebrow": "迷你高尔夫 · 疯狂高尔夫 · 推杆高尔夫"
@@ -85,7 +85,7 @@
     "body": "手机放口袋，在手腕上记分。转动数码表冠切换球洞。"
   - "icon": "ipad"
     "title": "平板上的大表格"
-    "body": "把 iPad 或 Android 平板放在前台，一眼看到所有球洞的所有分数。"
+    "body": "把 iPad 放在前台，一眼看到所有球洞的所有分数。"
   - "icon": "share"
     "title": "分享冠军"
     "body": "结束后 {app} 会生成一张多彩记分卡，附带“一杆王”“手感火热”等奖项，直接发到群里。"
@@ -102,7 +102,7 @@
   "free_price": "¥0"
   "free_items":
   - "加入任何朋友的比赛"
-  - "在 iPhone、Android、iPad 和 Apple Watch 上记分"
+  - "在 iPhone、iPad 和 Apple Watch 上记分，其他手机可在浏览器里记分"
   - "保存并分享成绩"
   "host_title": "自己开局"
   "host_price": "一次性 {price}"
@@ -117,7 +117,7 @@
   - "q": "{app} 免费吗？"
     "a": "下载 {app} 和加入朋友的比赛都是免费的。想自己开局，只需一次性购买 {price}，没有订阅，没有广告。"
   - "q": "朋友需要下载什么吗？"
-    "a": "不需要。他们用手机相机扫描你的二维码。在 iPhone 上 {app} 会作为 App Clip 立即打开，在 Android 上会在浏览器里打开计分卡。两种方式都无需安装。如果他们想要 App，也是免费的。"
+    "a": "不需要。他们用手机相机扫描你的二维码。在 iPhone 上 {app} 会作为 App Clip 立即打开，在 Android 上会在浏览器里打开计分卡。两种方式都无需安装。如果他们想在 iPhone 上使用 App，也是免费的。"
   - "q": "iPhone 和 Android 玩家可以一起玩吗？"
     "a": "可以。无论用什么手机，大家都能实时看到同一张计分卡，只要有手机和浏览器就能加入。"
   - "q": "我们需要待在一起吗？"
@@ -131,7 +131,7 @@
   - "q": "让杆怎么算？"
     "a": "给某位球员设置让杆后，每洞都会从他的成绩中减去相应杆数，但最低为 1。让小朋友也能公平地赢大人。"
   - "q": "我在另一台设备上买过，怎么恢复？"
-    "a": "打开 {app}，进入设置，轻点「恢复购买」。在使用同一 Apple 账户或 Google 账号的所有设备上免费，在 iPhone 上还可通过家人共享给家人使用。"
+    "a": "打开 {app}，进入设置，轻点「恢复购买」。在使用同一 Apple 账户的所有设备上免费，还可通过家人共享给家人使用。"
 "cta":
   "title": "下一局我们请"
   "body": "到球场前先下载 {app}，十秒就能开局。"
@@ -140,7 +140,7 @@
   "support": "帮助与反馈"
   "more_by": "{developer} 的更多 App"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple、Apple 标志、iPhone、iPad 和 Apple Watch 是 Apple Inc. 的商标。App Store 是 Apple Inc. 的服务商标。 Google Play 和 Google Play 徽标是 Google LLC 的商标。"
+  "trademark": "Apple、Apple 标志、iPhone、iPad 和 Apple Watch 是 Apple Inc. 的商标。App Store 是 Apple Inc. 的服务商标。 Android 是 Google LLC 的商标。"
 "support":
   "title": "帮助与反馈"
   "meta_description": "获取 {app} 帮助、提出改进建议或报告问题。每条消息我们都会阅读。"
@@ -163,7 +163,7 @@
   "in_app_title": "在 App 中"
   "in_app_body": "在 {app} 中点“设置”，再点“帮助与反馈”。会自动附上 App 版本，帮我们更快修复问题。"
   "restore_title": "恢复购买"
-  "restore_body": "在新手机上打开 {app}，进入设置，轻点「恢复购买」。请确保登录的是购买时使用的同一 Apple 账户或 Google 账号。"
+  "restore_body": "在新手机上打开 {app}，进入设置，轻点「恢复购买」。请确保登录的是购买时使用的同一 Apple 账户。"
   "join_title": "加入比赛"
   "join_body": "请开局的人点“邀请”，然后用相机对准二维码，在“加入朋友的比赛”中输入 6 位代码，或在附近打开 {app} 等比赛出现。"
 "privacy":
@@ -188,7 +188,7 @@
     <h2>你发给我们的消息</h2>
     <p>如果你通过 App 或本网站联系我们，我们会收到你的留言、你提供的电子邮件地址、App 版本和设备类型，仅用于回复你。</p>
     <h2>购买</h2>
-    <p>购买由 Apple 或 Google 处理。我们永远看不到你的付款信息。</p>
+    <p>购买由 Apple 处理。我们永远看不到你的付款信息。</p>
     <h2>儿童</h2>
     <p>{app} 适合所有年龄，不收集儿童的任何个人信息。</p>
 "join":

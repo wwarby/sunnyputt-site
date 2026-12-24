@@ -1,9 +1,9 @@
 meta:
   locale: lt_LT
-  title: "Minigolfo taškų kortelė: iPhone ir Android | {app}"
+  title: "Minigolfo taškų kortelė: iPhone ir iPad | {app}"
   description: "Skaičiuokite minigolfo taškus be pieštuko. Dideli mygtukai, iki 6 žaidėjų, draugai prisijungia nuskenavę kodą bet kuriuo telefonu, rezultatai Apple Watch."
   og_title: "{app}: minigolfo rezultatų kortelė"
-  og_description: "Bakstelėkite ir užrašykite, nuskenuokite ir prisijunkite, pasidalinkite nugalėtoju. Paprasčiausia minigolfo rezultatų kortelė iPhone, Android, iPad ir Apple Watch."
+  og_description: "Bakstelėkite ir užrašykite, nuskenuokite ir prisijunkite, pasidalinkite nugalėtoju. Paprasčiausia minigolfo rezultatų kortelė iPhone, iPad ir Apple Watch."
   og_image_alt: "{app} rezultatų kortelė telefone su besišypsančiu golfo kamuoliuku"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Atsisiųskite iš App Store"
   play_badge_alt: "Gaukite „Google Play“"
-  platform: "iPhone, iPad, Apple Watch ir Android"
+  platform: "iPhone, iPad ir Apple Watch"
   language: "Kalba"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Skaičiuokite nuo riešo, o telefoną palikite kišenėje. Pasukite Digital Crown, kad pakeistumėte duobutę."
     - icon: ipad
       title: "Didelė lentelė planšetėse"
-      body: "Padėkite iPad ar Android planšetę prie prekystalio ir matykite visus visų duobučių rezultatus iškart."
+      body: "Padėkite iPad prie prekystalio ir matykite visus visų duobučių rezultatus iškart."
     - icon: share
       title: "Pasidalinkite nugalėtoju"
       body: "Pabaigoje {app} sukuria ryškų kortelės paveikslėlį su apdovanojimais, tokiais kaip Ace Machine ir Hot Streak, paruoštą grupės pokalbiui."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Prisijunkite prie bet kurio draugo žaidimo"
-    - "Skaičiuokite iPhone, Android, iPad ir Apple Watch"
+    - "Skaičiuokite iPhone, iPad ir Apple Watch arba naršyklėje bet kuriame kitame telefone"
     - "Saugokite ir dalinkitės rezultatais"
   host_title: "Rengkite savo žaidimus"
   host_price: "{price} vieną kartą"
@@ -122,7 +122,7 @@ faq:
     - q: "Ar {app} nemokamas?"
       a: "Atsisiųsti {app} ir prisijungti prie draugo žaidimo nemokama. Norint pradėti savo žaidimus, yra vienas {price} pirkimas, vieną kartą, be prenumeratos ir be reklamų."
     - q: "Ar mano draugams reikia ką nors atsisiųsti?"
-      a: "Ne. Jie nuskenuoja jūsų kodą telefono kamera. iPhone {app} atsidaro iš karto kaip App Clip, o Android naršyklėje atsidaro rezultatų kortelė. Bet kuriuo atveju nieko diegti nereikia. Jei nori programėlės, ji nemokama."
+      a: "Ne. Jie nuskenuoja jūsų kodą telefono kamera. iPhone {app} atsidaro iš karto kaip App Clip, o Android naršyklėje atsidaro rezultatų kortelė. Bet kuriuo atveju nieko diegti nereikia. Jei nori programėlės savo iPhone, ji nemokama."
     - q: "Ar iPhone ir Android žaidėjai gali žaisti kartu?"
       a: "Taip. Visi tiesiogiai mato tą pačią kortelę, kad ir koks jų telefonas, ir prisijungti gali bet kas, turintis telefoną ir naršyklę."
     - q: "Ar turime likti arti vienas kito?"
@@ -136,7 +136,7 @@ faq:
     - q: "Kaip veikia pranašumas?"
       a: "Duokite žaidėjui papildomų smūgių ir tiek bus atimta iš jo rezultato kiekvienoje duobutėje, bet niekada ne mažiau nei 1. Teisingas būdas mažiesiems įveikti suaugusiuosius."
     - q: "Pirkau kitame įrenginyje. Kaip jį susigrąžinti?"
-      a: "Atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Tai nemokama kiekviename įrenginyje su ta pačia Apple ar Google paskyra, o iPhone ir šeimai per Šeimos bendrinimą."
+      a: "Atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Tai nemokama kiekviename įrenginyje su ta pačia Apple paskyra, o taip pat ir šeimai per Šeimos bendrinimą."
 
 cta:
   title: "Kitas raundas mūsų sąskaita"
@@ -147,7 +147,7 @@ footer:
   support: "Pagalba ir atsiliepimai"
   more_by: "Daugiau {developer} programėlių"
   copyright: "© {year} {developer}"
-  trademark: "Apple, Apple logotipas, iPhone, iPad ir Apple Watch yra Apple Inc. prekių ženklai. App Store yra Apple Inc. paslaugų ženklas. „Google Play“ ir „Google Play“ logotipas yra Google LLC prekių ženklai."
+  trademark: "Apple, Apple logotipas, iPhone, iPad ir Apple Watch yra Apple Inc. prekių ženklai. App Store yra Apple Inc. paslaugų ženklas. Android yra Google LLC prekės ženklas."
 
 support:
   title: "Pagalba ir atsiliepimai"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Iš programėlės"
   in_app_body: "{app} bakstelėkite Nustatymai, tada Pagalba ir atsiliepimai. Programėlės versija pridedama automatiškai, todėl problemas taisome greičiau."
   restore_title: "Pirkinio atkūrimas"
-  restore_body: "Naujame telefone atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Įsitikinkite, kad esate prisijungę ta pačia Apple ar Google paskyra, kuria pirkote."
+  restore_body: "Naujame telefone atidarykite {app}, eikite į Nustatymus ir bakstelėkite Atkurti pirkinį. Įsitikinkite, kad esate prisijungę ta pačia Apple paskyra, kuria pirkote."
   join_title: "Prisijungimas prie žaidimo"
   join_body: "Paprašykite rengėjo bakstelėti Pakviesti ir nukreipkite kamerą į QR kodą, įveskite 6 raidžių kodą skiltyje Prisijungti prie draugo žaidimo arba tiesiog atidarykite {app} šalia ir palaukite, kol žaidimas atsiras."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Jūsų siunčiamos žinutės</h2>
     <p>Jei susisiekiate su mumis iš programėlės ar šios svetainės, gauname jūsų žinutę, nurodytą el. pašto adresą, programėlės versiją ir įrenginio tipą. Naudojame juos tik tam, kad jums atsakytume.</p>
     <h2>Pirkiniai</h2>
-    <p>Pirkinius tvarko Apple arba Google. Jūsų mokėjimo duomenų niekada nematome.</p>
+    <p>Pirkinius tvarko Apple. Jūsų mokėjimo duomenų niekada nematome.</p>
     <h2>Vaikai</h2>
     <p>{app} tinka visų amžių žmonėms ir nerenka jokios asmeninės vaikų informacijos.</p>
 

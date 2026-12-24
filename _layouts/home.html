@@ -63,7 +63,7 @@ layout: base
               <ol class="scorer__table" data-table></ol>
               <div class="scorer__actions">
                 <button class="btn btn--ghost btn--sm" type="button" data-again>{{ t.demo.again }}</button>
-                <a class="btn btn--sun btn--sm" href="{% include store-url.html store='apple' placement='bar' %}" rel="noopener" data-store-link data-placement="bar"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='bar' %}"{% endif %}>{{ t.nav.get }}</a>
+                <a class="btn btn--sun btn--sm" href="{% include store-url.html store='apple' placement='bar' %}" rel="noopener" data-store-link data-placement="bar"{% if site.store.play_url %} data-play-url="{% include store-url.html store='play' placement='bar' %}"{% else %} data-no-android{% endif %}>{{ t.nav.get }}</a>
               </div>
             </div>
             <canvas class="confetti" data-confetti aria-hidden="true"></canvas>

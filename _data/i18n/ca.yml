@@ -1,9 +1,9 @@
 meta:
   locale: ca_ES
-  title: "Puntuació de minigolf per a iPhone i Android | {app}"
+  title: "Puntuació de minigolf per a iPhone i iPad | {app}"
   description: "Porta la puntuació del minigolf sense llapis. Botons grans, fins a 6 jugadors, els amics s'hi uneixen amb un codi i els punts, a l'Apple Watch."
   og_title: "{app}: la targeta de minigolf"
-  og_description: "Toca per puntuar, escaneja per unir-te, comparteix el guanyador. La targeta de minigolf més senzilla per a iPhone, Android, iPad i Apple Watch."
+  og_description: "Toca per puntuar, escaneja per unir-te, comparteix el guanyador. La targeta de minigolf més senzilla per a iPhone, iPad i Apple Watch."
   og_image_alt: "La targeta de {app} en un mòbil, amb una pilota de golf somrient"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Baixa-la a l'App Store"
   play_badge_alt: "Disponible a Google Play"
-  platform: "iPhone, iPad, Apple Watch i Android"
+  platform: "iPhone, iPad i Apple Watch"
   language: "Idioma"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Puntua des del canell i deixa el mòbil a la butxaca. Gira la Digital Crown per canviar de forat."
     - icon: ipad
       title: "Taula gran a les tauletes"
-      body: "Posa un iPad o una tauleta Android al taulell i veu totes les puntuacions de tots els forats alhora."
+      body: "Posa un iPad al taulell i veu totes les puntuacions de tots els forats alhora."
     - icon: share
       title: "Comparteix el guanyador"
       body: "En acabar, {app} crea una imatge de la targeta ben acolorida, amb premis com Ace Machine i Hot Streak, a punt per al xat del grup."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Uneix-te a la partida de qualsevol amic"
-    - "Puntua a l'iPhone, Android, iPad i Apple Watch"
+    - "Puntua a l'iPhone, iPad i Apple Watch, o al navegador de qualsevol altre mòbil"
     - "Guarda i comparteix els resultats"
   host_title: "Organitza les teves partides"
   host_price: "{price} un sol cop"
@@ -122,7 +122,7 @@ faq:
     - q: "{app} és gratis?"
       a: "Baixar {app} i unir-te a la partida d'un amic és gratis. Per començar les teves partides hi ha una única compra de {price}, un sol cop, sense subscripció i sense anuncis."
     - q: "Els meus amics han de baixar alguna cosa?"
-      a: "No. Escanegen el teu codi amb la càmera del mòbil. A l'iPhone {app} s'obre a l'instant com a App Clip, i a Android s'obre una targeta al navegador. En cap cas cal instal·lar res. Si volen l'app, és gratis."
+      a: "No. Escanegen el teu codi amb la càmera del mòbil. A l'iPhone {app} s'obre a l'instant com a App Clip, i a Android s'obre una targeta al navegador. En cap cas cal instal·lar res. Si volen l'app al seu iPhone, és gratis."
     - q: "Poden jugar junts jugadors amb iPhone i amb Android?"
       a: "Sí. Tothom veu la mateixa targeta en directe, tingui el mòbil que tingui, i qualsevol amb un mòbil i un navegador s'hi pot unir."
     - q: "Hem d'estar a prop?"
@@ -136,7 +136,7 @@ faq:
     - q: "Com funciona l'avantatge?"
       a: "Dona cops de bonificació a un jugador i se li resten aquests cops a cada forat, però mai per sota d'1. És una manera justa que els petits guanyin als grans."
     - q: "La vaig comprar en un altre dispositiu. Com la recupero?"
-      a: "Obre {app}, ves a Configuració i toca Restaura la compra. És gratis a tots els dispositius amb el mateix compte d'Apple o de Google, i a l'iPhone per a la família amb En família."
+      a: "Obre {app}, ves a Configuració i toca Restaura la compra. És gratis a tots els dispositius amb el mateix compte d'Apple, i per a la família amb En família."
 
 cta:
   title: "La propera ronda la paguem nosaltres"
@@ -147,7 +147,7 @@ footer:
   support: "Ajuda i comentaris"
   more_by: "Més apps de {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, el logotip d'Apple, iPhone, iPad i Apple Watch són marques comercials d'Apple Inc. App Store és una marca de servei d'Apple Inc. Google Play i el logotip de Google Play són marques comercials de Google LLC."
+  trademark: "Apple, el logotip d'Apple, iPhone, iPad i Apple Watch són marques comercials d'Apple Inc. App Store és una marca de servei d'Apple Inc. Android és una marca comercial de Google LLC."
 
 support:
   title: "Ajuda i comentaris"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Des de l'app"
   in_app_body: "A {app}, toca Configuració i després Ajuda i comentaris. S'hi afegeix la versió de l'app, cosa que ens ajuda a resoldre els problemes més de pressa."
   restore_title: "Restaurar la compra"
-  restore_body: "En un mòbil nou, obre {app}, ves a Configuració i toca Restaura la compra. Comprova que has iniciat la sessió amb el mateix compte d'Apple o de Google amb què la vas comprar."
+  restore_body: "En un mòbil nou, obre {app}, ves a Configuració i toca Restaura la compra. Comprova que has iniciat la sessió amb el mateix compte d'Apple amb què la vas comprar."
   join_title: "Unir-se a una partida"
   join_body: "Demana a l'amfitrió que toqui Convida i apunta la càmera al codi QR, escriu el codi de 6 lletres a Uneix-te a la partida d'un amic, o simplement obre {app} a prop i espera que hi aparegui la partida."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Missatges que ens envies</h2>
     <p>Si ens contactes des de l'app o des d'aquest web, rebem el teu missatge, l'adreça electrònica que ens donis, la versió de l'app i el tipus de dispositiu. Només els fem servir per respondre't.</p>
     <h2>Compres</h2>
-    <p>Les compres les gestiona Apple o Google. Mai no veiem les teves dades de pagament.</p>
+    <p>Les compres les gestiona Apple. Mai no veiem les teves dades de pagament.</p>
     <h2>Infants</h2>
     <p>{app} és apta per a totes les edats i no recull cap informació personal dels infants.</p>
 

@@ -9,6 +9,17 @@
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* 1. Chrome ------------------------------------------------------------ */
+  /* On Android the one-button "Get Sunny Putt" links go to Google Play once the app is there
+     (play_url in _config.yml). Until then the one in the bar offers the demo, and the others go. */
+  if (/Android/i.test(navigator.userAgent)) {
+    document.querySelectorAll('[data-play-url]').forEach(function (a) { a.href = a.getAttribute('data-play-url'); });
+    document.querySelectorAll('[data-demo-url]').forEach(function (a) {
+      a.href = a.getAttribute('data-demo-url');
+      a.textContent = a.getAttribute('data-demo-text');
+    });
+    document.documentElement.classList.add('is-android'); // site.css hides what has data-no-android
+  }
+
   var nav = document.querySelector('[data-nav]');
   if (nav) {
     var onScroll = function () { nav.classList.toggle('is-scrolled', window.scrollY > 8); };
@@ -27,11 +38,6 @@
     fit();
     window.addEventListener('resize', fit);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-  }
-
-  /* One-button "Get Sunny Putt" links go to Google Play on Android (the badges stay as they are). */
-  if (/Android/i.test(navigator.userAgent)) {
-    document.querySelectorAll('[data-play-url]').forEach(function (a) { a.href = a.getAttribute('data-play-url'); });
   }
 
   /* The privacy page's "Don't count my visits": the analytics script keeps the choice;

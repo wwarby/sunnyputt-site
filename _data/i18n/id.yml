@@ -1,9 +1,9 @@
 meta:
   locale: id_ID
-  title: "Kartu skor mini golf untuk iPhone dan Android | {app}"
+  title: "Kartu skor mini golf untuk iPhone dan iPad | {app}"
   description: "Catat skor mini golf tanpa pensil. Tombol besar yang ramah, hingga 6 pemain, teman bergabung dengan memindai kode, dan skor di Apple Watch."
   og_title: "{app}: kartu skor mini golf"
-  og_description: "Ketuk untuk mencatat, pindai untuk bergabung, bagikan pemenangnya. Kartu skor mini golf paling sederhana untuk iPhone, Android, iPad, dan Apple Watch."
+  og_description: "Ketuk untuk mencatat, pindai untuk bergabung, bagikan pemenangnya. Kartu skor mini golf paling sederhana untuk iPhone, iPad, dan Apple Watch."
   og_image_alt: "Kartu skor {app} di ponsel, dengan bola golf yang tersenyum"
 
 nav:
@@ -20,7 +20,7 @@ nav:
 store:
   badge_alt: "Unduh di App Store"
   play_badge_alt: "Temukan di Google Play"
-  platform: "iPhone, iPad, Apple Watch, dan Android"
+  platform: "iPhone, iPad, dan Apple Watch"
   language: "Bahasa"
 
 hero:
@@ -88,7 +88,7 @@ features:
       body: "Catat skor dari pergelangan tangan dan biarkan ponsel di saku. Putar Digital Crown untuk ganti hole."
     - icon: ipad
       title: "Tabel besar di tablet"
-      body: "Letakkan iPad atau tablet Android di meja depan dan lihat semua skor dari semua hole sekaligus."
+      body: "Letakkan iPad di meja depan dan lihat semua skor dari semua hole sekaligus."
     - icon: share
       title: "Bagikan pemenangnya"
       body: "Selesai, dan {app} membuat gambar kartu skor yang cerah, dengan penghargaan seperti Ace Machine dan Hot Streak, siap untuk grup chat."
@@ -106,7 +106,7 @@ pricing:
   free_price: "$0"
   free_items:
     - "Bergabung ke permainan teman mana pun"
-    - "Catat skor di iPhone, Android, iPad, dan Apple Watch"
+    - "Catat skor di iPhone, iPad, dan Apple Watch, atau di browser di ponsel lain mana pun"
     - "Simpan dan bagikan hasilmu"
   host_title: "Jadi tuan rumah permainanmu"
   host_price: "{price} sekali"
@@ -122,7 +122,7 @@ faq:
     - q: "Apakah {app} gratis?"
       a: "Mengunduh {app} dan bergabung ke permainan teman itu gratis. Untuk memulai permainan sendiri, ada satu pembelian {price}, sekali saja, tanpa langganan dan tanpa iklan."
     - q: "Apakah temanku perlu mengunduh sesuatu?"
-      a: "Tidak. Mereka memindai kodemu dengan kamera ponsel. Di iPhone {app} langsung terbuka sebagai App Clip, dan di Android kartu skor terbuka di browser. Tidak ada yang perlu dipasang. Kalau mau aplikasinya, gratis."
+      a: "Tidak. Mereka memindai kodemu dengan kamera ponsel. Di iPhone {app} langsung terbuka sebagai App Clip, dan di Android kartu skor terbuka di browser. Tidak ada yang perlu dipasang. Kalau mau aplikasinya di iPhone mereka, gratis."
     - q: "Bisakah pemain iPhone dan Android main bersama?"
       a: "Bisa. Semua melihat kartu skor yang sama secara langsung, apa pun ponselnya, dan siapa pun yang punya ponsel dan browser bisa bergabung."
     - q: "Apakah kami harus tetap berdekatan?"
@@ -136,7 +136,7 @@ faq:
     - q: "Bagaimana cara kerja handicap?"
       a: "Beri pemain pukulan bonus dan sebanyak itu dikurangi dari skornya di setiap hole, tapi tidak pernah di bawah 1. Cara adil bagi si kecil untuk mengalahkan orang dewasa."
     - q: "Aku membelinya di perangkat lain. Bagaimana mengembalikannya?"
-      a: "Buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Gratis di setiap perangkat dengan Akun Apple atau Akun Google yang sama, dan di iPhone untuk keluargamu lewat Berbagi Keluarga."
+      a: "Buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Gratis di setiap perangkat dengan Akun Apple yang sama, dan untuk keluargamu lewat Berbagi Keluarga."
 
 cta:
   title: "Ronde berikutnya kami yang traktir"
@@ -147,7 +147,7 @@ footer:
   support: "Bantuan dan masukan"
   more_by: "Aplikasi lain dari {developer}"
   copyright: "© {year} {developer}"
-  trademark: "Apple, logo Apple, iPhone, iPad, dan Apple Watch adalah merek dagang Apple Inc. App Store adalah merek layanan Apple Inc. Google Play dan logo Google Play adalah merek dagang Google LLC."
+  trademark: "Apple, logo Apple, iPhone, iPad, dan Apple Watch adalah merek dagang Apple Inc. App Store adalah merek layanan Apple Inc. Android adalah merek dagang Google LLC."
 
 support:
   title: "Bantuan dan masukan"
@@ -171,7 +171,7 @@ support:
   in_app_title: "Dari aplikasi"
   in_app_body: "Di {app}, ketuk Pengaturan, lalu Bantuan dan masukan. Versi aplikasimu ditambahkan otomatis, sehingga kami bisa memperbaiki masalah lebih cepat."
   restore_title: "Memulihkan pembelian"
-  restore_body: "Di ponsel baru, buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Pastikan kamu masuk dengan Akun Apple atau Akun Google yang sama dengan saat membeli."
+  restore_body: "Di ponsel baru, buka {app}, masuk ke Pengaturan, lalu ketuk Pulihkan pembelian. Pastikan kamu masuk dengan Akun Apple yang sama dengan saat membeli."
   join_title: "Bergabung ke permainan"
   join_body: "Minta tuan rumah mengetuk Undang, lalu arahkan kamera ke kode QR, ketik kode 6 huruf di Gabung ke permainan teman, atau cukup buka {app} di dekatnya dan tunggu permainannya muncul."
 
@@ -197,7 +197,7 @@ privacy:
     <h2>Pesan yang kamu kirim</h2>
     <p>Jika kamu menghubungi kami dari aplikasi atau situs ini, kami menerima pesanmu, alamat email yang kamu berikan, serta versi aplikasi dan jenis perangkat. Kami hanya memakainya untuk membalasmu.</p>
     <h2>Pembelian</h2>
-    <p>Pembelian ditangani oleh Apple atau Google. Kami tidak pernah melihat detail pembayaranmu.</p>
+    <p>Pembelian ditangani oleh Apple. Kami tidak pernah melihat detail pembayaranmu.</p>
     <h2>Anak-anak</h2>
     <p>{app} cocok untuk segala usia dan tidak mengumpulkan informasi pribadi dari anak-anak.</p>
 

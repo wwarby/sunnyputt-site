@@ -1,9 +1,9 @@
 "meta":
   "locale": "de_DE"
-  "title": "Minigolf-Scorekarte: App für iPhone & Android | {app}"
+  "title": "Minigolf-Scorekarte: App für iPhone & iPad | {app}"
   "description": "Minigolf-Punkte zählen ohne Bleistift. Große Tasten, bis zu 6 Spieler, Freunde scannen einen Code, Punkte auf der Apple Watch und Scorekarte zum Teilen."
   "og_title": "{app}: die Minigolf-Punktekarte"
-  "og_description": "Tippen, scannen, mitspielen, den Sieger feiern. Die einfachste Minigolf-Scorekarte für iPhone, Android, iPad und Apple Watch."
+  "og_description": "Tippen, scannen, mitspielen, den Sieger feiern. Die einfachste Minigolf-Scorekarte für iPhone, iPad und Apple Watch."
   "og_image_alt": "Die {app}-Scorekarte auf einem Handy mit einem lächelnden Golfball"
 "nav":
   "skip": "Zum Inhalt springen"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Laden im App Store"
   "play_badge_alt": "Jetzt bei Google Play"
-  "platform": "iPhone, iPad, Apple Watch und Android"
+  "platform": "iPhone, iPad und Apple Watch"
   "language": "Sprache"
 "hero":
   "eyebrow": "Minigolf · Abenteuergolf · Crazy Golf"
@@ -85,7 +85,7 @@
     "body": "Zähl am Handgelenk und lass das iPhone in der Tasche. Mit der Digital Crown wechselst du die Bahn."
   - "icon": "ipad"
     "title": "Große Tabelle auf Tablets"
-    "body": "Stell ein iPad oder Android-Tablet ins Clubhaus und sieh alle Punkte aller Bahnen auf einen Blick."
+    "body": "Stell ein iPad ins Clubhaus und sieh alle Punkte aller Bahnen auf einen Blick."
   - "icon": "share"
     "title": "Den Sieger teilen"
     "body": "Am Ende macht {app} ein buntes Scorekarten-Bild mit Auszeichnungen wie Ass-Maschine und Heiße Serie, fertig für den Gruppenchat."
@@ -102,7 +102,7 @@
   "free_price": "0 €"
   "free_items":
   - "Bei jedem Spiel von Freunden mitmachen"
-  - "Punkte auf iPhone, Android, iPad und Apple Watch eintragen"
+  - "Punkte auf iPhone, iPad und Apple Watch eintragen oder im Browser auf jedem anderen Handy"
   - "Ergebnisse behalten und teilen"
   "host_title": "Eigene Spiele starten"
   "host_price": "{price} einmalig"
@@ -117,7 +117,7 @@
   - "q": "Ist {app} kostenlos?"
     "a": "{app} zu laden und bei Freunden mitzuspielen ist kostenlos. Um eigene Spiele zu starten, gibt es einen einzigen Kauf über {price}, einmalig, ohne Abo und ohne Werbung."
   - "q": "Müssen meine Freunde etwas herunterladen?"
-    "a": "Nein. Sie scannen deinen Code mit der Handykamera. Auf dem iPhone öffnet sich {app} sofort als App Clip, auf Android öffnet sich eine Scorekarte im Browser. So oder so muss nichts installiert werden. Wer die App möchte, lädt sie kostenlos."
+    "a": "Nein. Sie scannen deinen Code mit der Handykamera. Auf dem iPhone öffnet sich {app} sofort als App Clip, auf Android öffnet sich eine Scorekarte im Browser. So oder so muss nichts installiert werden. Wer die App auf dem iPhone möchte, lädt sie kostenlos."
   - "q": "Können iPhone- und Android-Spieler zusammen spielen?"
     "a": "Ja. Alle sehen live dieselbe Scorekarte, egal welches Handy sie haben, und jeder mit Handy und Browser kann mitmachen."
   - "q": "Müssen wir zusammenbleiben?"
@@ -131,7 +131,7 @@
   - "q": "Wie funktioniert die Vorgabe?"
     "a": "Gib einem Spieler Bonusschläge, und so viele werden auf jeder Bahn abgezogen, aber nie unter 1. So können die Kleinen die Großen fair schlagen."
   - "q": "Ich habe auf einem anderen Gerät gekauft. Wie bekomme ich es zurück?"
-    "a": "Öffne {app}, geh zu Einstellungen und tippe auf Kauf wiederherstellen. Das ist kostenlos auf jedem Gerät mit demselben Apple Account oder Google-Konto und auf dem iPhone mit der Familienfreigabe auch für die Familie."
+    "a": "Öffne {app}, geh zu Einstellungen und tippe auf Kauf wiederherstellen. Das ist kostenlos auf jedem Gerät mit demselben Apple Account und mit der Familienfreigabe auch für die Familie."
 "cta":
   "title": "Die nächste Runde geht auf uns"
   "body": "Lade {app}, bevor du zur Anlage kommst. Ein Spiel ist in zehn Sekunden gestartet."
@@ -140,7 +140,7 @@
   "support": "Hilfe und Feedback"
   "more_by": "Mehr Apps von {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, das Apple Logo, iPhone, iPad und Apple Watch sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc. Google Play und das Google Play-Logo sind Marken von Google LLC."
+  "trademark": "Apple, das Apple Logo, iPhone, iPad und Apple Watch sind Marken der Apple Inc. App Store ist eine Dienstleistungsmarke der Apple Inc. Android ist eine Marke von Google LLC."
 "support":
   "title": "Hilfe und Feedback"
   "meta_description": "Hilfe zu {app}, Verbesserungsvorschläge oder Fehler melden. Wir lesen jede Nachricht."
@@ -163,7 +163,7 @@
   "in_app_title": "Aus der App"
   "in_app_body": "Tippe in {app} auf Einstellungen und dann auf Hilfe und Feedback. Deine App-Version wird automatisch mitgeschickt, das hilft uns, Fehler schneller zu beheben."
   "restore_title": "Kauf wiederherstellen"
-  "restore_body": "Öffne {app} auf dem neuen Handy, geh zu Einstellungen und tippe auf Kauf wiederherstellen. Achte darauf, mit demselben Apple Account oder Google-Konto angemeldet zu sein, mit dem du gekauft hast."
+  "restore_body": "Öffne {app} auf dem neuen Handy, geh zu Einstellungen und tippe auf Kauf wiederherstellen. Achte darauf, mit demselben Apple Account angemeldet zu sein, mit dem du gekauft hast."
   "join_title": "Einem Spiel beitreten"
   "join_body": "Bitte den Gastgeber, auf Einladen zu tippen, und halte dann die Kamera auf den QR-Code, gib den 6-stelligen Code unter Bei Freunden mitspielen ein oder öffne {app} in der Nähe und warte, bis das Spiel erscheint."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Nachrichten an uns</h2>
     <p>Wenn du uns aus der App oder über diese Website schreibst, erhalten wir deine Nachricht, die angegebene E-Mail-Adresse sowie App-Version und Gerätetyp. Wir nutzen sie nur, um dir zu antworten.</p>
     <h2>Käufe</h2>
-    <p>Käufe werden von Apple oder Google abgewickelt. Deine Zahlungsdaten sehen wir nie.</p>
+    <p>Käufe werden von Apple abgewickelt. Deine Zahlungsdaten sehen wir nie.</p>
     <h2>Kinder</h2>
     <p>{app} ist für alle Altersgruppen geeignet und erhebt keine personenbezogenen Daten von Kindern.</p>
 "join":

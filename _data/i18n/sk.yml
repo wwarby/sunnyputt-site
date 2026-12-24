@@ -1,9 +1,9 @@
 "meta":
   "locale": "sk_SK"
-  "title": "Karta skóre na minigolf pre iPhone a Android | {app}"
+  "title": "Karta skóre na minigolf pre iPhone a iPad | {app}"
   "description": "Počítajte body v minigolfe bez ceruzky. Veľké tlačidlá, až 6 hráčov, priatelia sa pripoja naskenovaním kódu a skóre uvidíte aj na Apple Watch."
   "og_title": "{app}: karta skóre pre minigolf"
-  "og_description": "Ťuknite a zapíšte, naskenujte a pripojte sa, pochváľte sa víťazom. Najjednoduchšia skórkarta na minigolf pre iPhone, Android, iPad a Apple Watch."
+  "og_description": "Ťuknite a zapíšte, naskenujte a pripojte sa, pochváľte sa víťazom. Najjednoduchšia skórkarta na minigolf pre iPhone, iPad a Apple Watch."
   "og_image_alt": "Skórkarta {app} na telefóne s usmievavou golfovou loptičkou"
 "nav":
   "skip": "Prejsť na obsah"
@@ -18,7 +18,7 @@
 "store":
   "badge_alt": "Stiahnuť v App Store"
   "play_badge_alt": "Teraz na Google Play"
-  "platform": "iPhone, iPad, Apple Watch a Android"
+  "platform": "iPhone, iPad a Apple Watch"
   "language": "Jazyk"
 "hero":
   "eyebrow": "Minigolf · Crazy golf · Adventure golf"
@@ -85,7 +85,7 @@
     "body": "Zapisujte zo zápästia a telefón nechajte vo vrecku. Otáčaním Digital Crown meníte jamku."
   - "icon": "ipad"
     "title": "Veľká tabuľka na tabletoch"
-    "body": "Postavte iPad alebo tablet s Androidom k pokladnici a uvidíte všetky skóre zo všetkých jamiek naraz."
+    "body": "Postavte iPad k pokladnici a uvidíte všetky skóre zo všetkých jamiek naraz."
   - "icon": "share"
     "title": "Pochváľte sa víťazom"
     "body": "Na konci {app} vytvorí farebnú kartu s oceneniami ako Stroj na esá a Horúca séria, pripravenú do skupiny."
@@ -102,7 +102,7 @@
   "free_price": "0 €"
   "free_items":
   - "Pripojte sa k hre ktoréhokoľvek priateľa"
-  - "Počítajte na iPhone, Androide, iPade a Apple Watch"
+  - "Počítajte na iPhone, iPade a Apple Watch, alebo v prehliadači na akomkoľvek inom telefóne"
   - "Uchovávajte a zdieľajte výsledky"
   "host_title": "Vlastné hry"
   "host_price": "{price} raz"
@@ -117,7 +117,7 @@
   - "q": "Je {app} zadarmo?"
     "a": "Stiahnuť {app} a pripojiť sa k hre priateľa je zadarmo. Na zakladanie vlastných hier stačí jeden nákup za {price}, raz, bez predplatného a reklám."
   - "q": "Musia si priatelia niečo sťahovať?"
-    "a": "Nie. Naskenujú váš kód fotoaparátom telefónu. Na iPhone sa {app} hneď otvorí ako App Clip, na Androide sa karta otvorí v prehliadači. Nič sa inštalovať nemusí. Ak chcú aplikáciu, je zadarmo."
+    "a": "Nie. Naskenujú váš kód fotoaparátom telefónu. Na iPhone sa {app} hneď otvorí ako App Clip, na Androide sa karta otvorí v prehliadači. Nič sa inštalovať nemusí. Ak chcú aplikáciu na svoj iPhone, je zadarmo."
   - "q": "Môžu hráči s iPhonom a Androidom hrať spolu?"
     "a": "Áno. Všetci vidia rovnakú kartu naživo, nech majú akýkoľvek telefón, a pripojiť sa môže každý, kto má telefón a prehliadač."
   - "q": "Musíme zostať spolu?"
@@ -131,7 +131,7 @@
   - "q": "Ako funguje hendikep?"
     "a": "Dajte hráčovi bonusové údery a na každej jamke sa mu odpočítajú, ale nikdy pod 1. Férový spôsob, ako môžu malí poraziť veľkých."
   - "q": "Kúpil som to na inom zariadení. Ako to obnovím?"
-    "a": "Otvorte {app}, prejdite do Nastavení a ťuknite na Obnoviť nákup. Je to zadarmo na všetkých zariadeniach s rovnakým účtom Apple alebo Google a na iPhone aj pre rodinu cez Rodinné zdieľanie."
+    "a": "Otvorte {app}, prejdite do Nastavení a ťuknite na Obnoviť nákup. Je to zadarmo na všetkých zariadeniach s rovnakým účtom Apple a tiež pre rodinu cez Rodinné zdieľanie."
 "cta":
   "title": "Ďalšie kolo platíme my"
   "body": "Stiahnite si {app}, kým prídete na ihrisko. Založiť hru trvá desať sekúnd."
@@ -140,7 +140,7 @@
   "support": "Pomoc a spätná väzba"
   "more_by": "Ďalšie aplikácie od {developer}"
   "copyright": "© {year} {developer}"
-  "trademark": "Apple, logo Apple, iPhone, iPad a Apple Watch sú ochranné známky spoločnosti Apple Inc. App Store je servisná známka spoločnosti Apple Inc. Google Play a logo Google Play sú ochranné známky spoločnosti Google LLC."
+  "trademark": "Apple, logo Apple, iPhone, iPad a Apple Watch sú ochranné známky spoločnosti Apple Inc. App Store je servisná známka spoločnosti Apple Inc. Android je ochranná známka spoločnosti Google LLC."
 "support":
   "title": "Pomoc a spätná väzba"
   "meta_description": "Získajte pomoc s {app}, navrhnite vylepšenie alebo nahláste problém. Čítame každú správu."
@@ -163,7 +163,7 @@
   "in_app_title": "Z aplikácie"
   "in_app_body": "V {app} ťuknite na Nastavenia a potom na Pomoc a spätná väzba. Verzia aplikácie sa pridá sama, čo nám pomôže chyby opraviť rýchlejšie."
   "restore_title": "Obnovenie nákupu"
-  "restore_body": "Na novom telefóne otvorte {app}, prejdite do Nastavení a ťuknite na Obnoviť nákup. Uistite sa, že ste prihlásení do rovnakého účtu Apple alebo Google, z ktorého ste nakupovali."
+  "restore_body": "Na novom telefóne otvorte {app}, prejdite do Nastavení a ťuknite na Obnoviť nákup. Uistite sa, že ste prihlásení do rovnakého účtu Apple, z ktorého ste nakupovali."
   "join_title": "Pripojenie k hre"
   "join_body": "Požiadajte organizátora, nech ťukne na Pozvať, a namierte fotoaparát na QR kód, zadajte šesťznakový kód v Pripojiť sa k hre priateľa, alebo otvorte {app} nablízku a počkajte, kým sa hra objaví."
 "privacy":
@@ -188,7 +188,7 @@
     <h2>Správy, ktoré nám pošlete</h2>
     <p>Ak nám napíšete z aplikácie alebo z tohto webu, dostaneme vašu správu, zadaný e-mail, verziu aplikácie a typ zariadenia. Používame ich len na odpoveď.</p>
     <h2>Nákupy</h2>
-    <p>Nákupy vybavuje Apple alebo Google. Vaše platobné údaje nikdy nevidíme.</p>
+    <p>Nákupy vybavuje Apple. Vaše platobné údaje nikdy nevidíme.</p>
     <h2>Deti</h2>
     <p>{app} je vhodná pre všetky vekové kategórie a nezbiera osobné údaje detí.</p>
 "join":
