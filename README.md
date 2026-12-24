@@ -1,6 +1,6 @@
 # Sunny Putt website
 
-The marketing site for [Sunny Putt](https://sunnyputt.wwarby.com), the mini golf scorecard for iPhone, iPad, Apple Watch and Android. Plain Jekyll, tested in five browsers by `.github/workflows/site.yml` on every push, served at `sunnyputt.wwarby.com` (a Cloudflare CNAME to `wwarby.github.io`, DNS only).
+The marketing site for [Sunny Putt](https://sunnyputt.wwarby.com), the mini golf scorecard for iPhone, iPad, Apple Watch and Android. Plain Jekyll, built by GitHub Pages on every push to `main`, served at `sunnyputt.wwarby.com` (a Cloudflare CNAME to `wwarby.github.io`, DNS only).
 
 ```sh
 bundle install && bundle exec jekyll serve   # http://localhost:4000
@@ -29,4 +29,3 @@ RELAY_DIR=/path/to/relay npm run browser -- join.spec.mjs   # the web scorer aga
 - `tests/unit/`: the scorer's rules (with the merge and access fixtures the apps and the relay share), the language redirect, translations, and the built pages (titles, links, `hreflang`, sitemap, structured data, JavaScript old phones understand).
 - `tests/browser/`: every page in every language (found through the sitemap), the home page's scorecard, menus and prices, the support form, and the web scorer with several friends, lost signal and a host's phone. The built site is served at its real address and everything outside it is stood in for, so nothing reaches the live relay, the support inbox or the visit counts. Any script error, console error or missing file fails the test it happens in.
 - `tests/browser/relay.mjs` stands in for the relay. After changing how the scorer talks to it, run the tests with `RELAY_DIR` too.
-- The workflow deploys only what passed, when Settings > Pages > Source is "GitHub Actions". It also checks the live site after each deploy and every morning.
